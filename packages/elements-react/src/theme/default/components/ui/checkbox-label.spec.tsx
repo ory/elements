@@ -2,7 +2,7 @@
 // SPDX-License-Identifier: Apache-2.0
 
 import { render } from "@testing-library/react"
-import { CheckboxLabel } from "./checkbox-label"
+import { CheckboxLabel, computeLabelElements } from "./checkbox-label"
 import { IntlProvider } from "react-intl"
 import { PropsWithChildren } from "react"
 
@@ -68,5 +68,23 @@ describe("computeLabelElements", () => {
       wrapper,
     })
     expect(container).toMatchSnapshot()
+  })
+
+  const longLabels: [string, string][] = [
+    ["unterminated brackets", "[".repeat(1_000_000)],
+    [
+      "opening brackets that share one closing bracket",
+      "[".repeat(1_000_000) + "]",
+    ],
+    ["links with a missing closing parenthesis", "[a](".repeat(250_000)],
+  ]
+  longLabels.forEach(([name, labelText]) => {
+    test(`should compute a long label of ${name} in linear time`, () => {
+      const start = performance.now()
+      const elements = computeLabelElements(labelText)
+      const elapsed = performance.now() - start
+      expect(elements).toEqual([labelText])
+      expect(elapsed).toBeLessThan(500)
+    })
   })
 })
