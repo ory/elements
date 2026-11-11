@@ -119,7 +119,7 @@ describe("proxyRequest", () => {
 
     expect(response).toBeInstanceOf(NextResponse)
     expect(response?.headers.get("set-cookie")).toEqual(
-      "session=a; Domain=localhost; Path=/; HttpOnly",
+      "session=a; Path=/; HttpOnly",
     )
     expect(response?.headers.get("content-type")).toBe("application/json")
   })

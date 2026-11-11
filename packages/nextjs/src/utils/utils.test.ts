@@ -3,7 +3,6 @@
 
 // utils.test.ts
 
-import { OryMiddlewareOptions } from "src/middleware/middleware"
 import {
   onValidationError,
   toFlowParams,
@@ -41,129 +40,24 @@ describe("toFlowParams", () => {
 })
 
 describe("processSetCookieHeaders", () => {
-  ;[
-    {
-      name: "should respect forwarded headers",
-      protocol: "http",
-      forwardedProtocol: "https",
-      host: "console.ory.sh",
-      forwardedHost: "api.console.ory.sh",
-      headers: new Headers([
-        ["Set-Cookie", "sessionid=abc123; Path=/; HttpOnly"],
-      ]),
-    },
-    {
-      name: "should respect regular headers",
-      protocol: "https",
-      host: "console.ory.sh",
-      headers: new Headers([
-        ["set-cookie", "sessionid=abc123; Path=/; HttpOnly"],
-      ]),
-    },
-    {
-      name: "supports insecure",
-      protocol: "http",
-      host: "console.ory.sh",
-      headers: new Headers([
-        ["set-cookie", "sessionid=abc123; Path=/; HttpOnly"],
-      ]),
-    },
-    {
-      name: "supports multiple cookies comma separated",
-      protocol: "http",
-      host: "console.ory.sh",
+  it("rewrites the cookies Ory returns through @ory/ssr", () => {
+    const fetchResponse = new Response(null, {
       headers: new Headers([
         [
           "set-cookie",
-          "sessionid1=abc123; Path=/; HttpOnly, sessionid2=123abc; Path=/abc; HttpOnly",
+          "ory_session_abc=token; Domain=abc.projects.oryapis.com; Path=/; HttpOnly; Secure",
         ],
       ]),
-    },
-    {
-      name: "supports multiple cookies in record",
-      protocol: "http",
-      host: "console.ory.sh",
-      headers: new Headers([
-        ["set-cookie", "sessionid1=abc123; Path=/; HttpOnly"],
-        ["set-cookiE", "sessionid2=123abc; Path=/abc; HttpOnly"],
-      ]),
-    },
-  ].forEach(
-    ({
-      name,
-      protocol,
-      forwardedProtocol,
-      host,
-      forwardedHost,
-      headers,
-      forceCookieDomain,
-    }: {
-      name: string
-      protocol: string
-      forwardedProtocol?: string
-      host: string
-      forwardedHost?: string
-      headers: Headers
-      forceCookieDomain?: string
-    }) => {
-      test(name, () => {
-        const options: OryMiddlewareOptions = {
-          forceCookieDomain,
-        }
-        const requestHeaders = new Headers()
-        requestHeaders.set("host", host)
-        if (forwardedProtocol) {
-          requestHeaders.set("x-forwarded-proto", forwardedProtocol)
-        }
-        if (forwardedHost) {
-          requestHeaders.set("x-forwarded-host", forwardedHost)
-        }
+    })
 
-        const fetchResponse = new Response(null, {
-          headers,
-        })
-
-        const result = processSetCookieHeaders(
-          protocol,
-          fetchResponse,
-          options,
-          requestHeaders,
-        )
-
-        expect(result).toMatchSnapshot()
-      })
-    },
-  )
-  ;["https:", "http:"].forEach((protocol) => {
-    test(`keeps __Host- cookies host-only and secure over ${protocol}`, () => {
-      const requestHeaders = new Headers([["host", "app.example.com"]])
-      const fetchResponse = new Response(null, {
-        headers: new Headers([
-          [
-            "set-cookie",
-            "__Host-ory_kratos_browser_abc=secret; Path=/; Secure; HttpOnly; SameSite=Lax",
-          ],
-          ["set-cookie", "ory_kratos_session=abc123; Path=/; HttpOnly"],
-        ]),
-      })
-
-      const result = processSetCookieHeaders(
-        protocol,
+    expect(
+      processSetCookieHeaders(
+        "https:",
         fetchResponse,
         {},
-        requestHeaders,
-      )
-
-      const flow = result.find((c) => c.startsWith("__Host-"))
-      expect(flow).toBeDefined()
-      expect(flow).not.toMatch(/Domain=/i)
-      expect(flow).toMatch(/; Secure/)
-      expect(flow).toMatch(/Path=\//)
-      expect(flow).toMatch(/HttpOnly/)
-
-      const session = result.find((c) => c.startsWith("ory_kratos_session="))
-      expect(session).toMatch(/Domain=example\.com/)
-    })
+        new Headers({ host: "login.example.com" }),
+      ),
+    ).toEqual(["ory_session_abc=token; Path=/; HttpOnly; Secure"])
   })
 })
 

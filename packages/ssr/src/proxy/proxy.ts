@@ -50,7 +50,10 @@ export type OryProxyOptions = {
    */
   forwardAdditionalHeaders?: string[]
   /**
-   * If you want to force a specific cookie domain, you can set it here.
+   * The `Domain` attribute to set on the cookies Ory returns, for example
+   * `example.com` to share a session between `app.example.com` and
+   * `api.example.com`. Without it the cookies have no `Domain` attribute, so
+   * the browser sends them only to the host that set them.
    *
    * Cookies with the `__Host-` prefix never get a domain and stay bound to the
    * host that set them.
@@ -96,7 +99,7 @@ export function isOryProxyPath(pathname: string): boolean {
 
 /**
  * Proxies a request for an Ory path to Ory and rewrites the response so the
- * browser keeps talking to the app's origin: `Set-Cookie` domains, the
+ * browser keeps talking to the app's origin: the `Set-Cookie` attributes, the
  * `Location` header, and Ory URLs in text and JSON bodies.
  *
  * Use it for local development and preview deployments. Through the proxy,

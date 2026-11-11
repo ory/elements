@@ -63,7 +63,7 @@ export function getSession(req: Pick<OryRequest, "headers">, opts: {
     sdkUrl: string;
 }): Promise<Session | null>;
 
-// @internal
+// @internal @deprecated
 export function guessCookieDomain(url: string): string | undefined;
 
 // @public

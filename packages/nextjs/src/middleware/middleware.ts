@@ -43,7 +43,10 @@ export type OryMiddlewareOptions = {
    */
   forwardAdditionalHeaders?: string[]
   /**
-   * If you want to force a specific cookie domain, you can set it here.
+   * The `Domain` attribute to set on the cookies Ory returns, for example
+   * `example.com` to share a session between `app.example.com` and
+   * `api.example.com`. Without it the cookies have no `Domain` attribute, so
+   * the browser sends them only to the host that set them.
    *
    * Cookies with the `__Host-` prefix never get a domain and stay bound to the
    * host that set them.

@@ -89,7 +89,7 @@ describe("handleOryProxy", () => {
 
     expect(response).toBeInstanceOf(Response)
     expect(response?.headers.get("set-cookie")).toEqual(
-      "session=a; Domain=localhost; Path=/; HttpOnly",
+      "session=a; Path=/; HttpOnly",
     )
     expect(response?.headers.get("content-type")).toBe("application/json")
   })
@@ -105,9 +105,38 @@ describe("handleOryProxy", () => {
     const response = await handleOryProxy(createLoginRequest(), createOptions())
 
     expect(response?.headers.getSetCookie()).toEqual([
-      "a=1; Domain=localhost; Path=/; HttpOnly",
-      "b=2; Domain=localhost; Path=/; HttpOnly",
+      "a=1; Path=/; HttpOnly",
+      "b=2; Path=/; HttpOnly",
     ])
+  })
+
+  it("keeps Secure for a public host and drops it over plain HTTP to localhost", async () => {
+    const upstream = {
+      headers: {
+        "set-cookie":
+          "session=a; Domain=playground.projects.oryapis.com; Path=/; HttpOnly; Secure",
+      },
+    }
+
+    mockFetch(upstream)
+    const publicHost = await handleOryProxy(
+      new Request("https://app.example.com/self-service/login", {
+        headers: new Headers({ host: "app.example.com" }),
+      }),
+      createOptions(),
+    )
+    expect(publicHost?.headers.get("set-cookie")).toEqual(
+      "session=a; Path=/; HttpOnly; Secure",
+    )
+
+    mockFetch(upstream)
+    const localhost = await handleOryProxy(
+      createLoginRequest(),
+      createOptions(),
+    )
+    expect(localhost?.headers.get("set-cookie")).toEqual(
+      "session=a; Path=/; HttpOnly",
+    )
   })
 
   it("proxies a request and modifies the JSON response", async () => {

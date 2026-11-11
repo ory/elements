@@ -4,13 +4,42 @@
 import { serialize, SerializeOptions } from "cookie"
 import { parse, splitCookiesString } from "set-cookie-parser"
 
-import { guessCookieDomain } from "./cookie"
 import { defaultForwardedHeaders } from "./headers"
 import type { OryProxyOptions } from "./proxy"
 
+const loopbackHosts = ["localhost", "127.0.0.1", "[::1]"]
+
+function isLoopbackHost(hostHeader: string | null): boolean {
+  if (!hostHeader) {
+    return false
+  }
+  let hostname: string
+  try {
+    hostname = new URL(`http://${hostHeader}`).hostname
+  } catch {
+    return false
+  }
+  return loopbackHosts.includes(hostname) || hostname.endsWith(".localhost")
+}
+
+function forwardedProtocol(requestHeaders: Headers): string | undefined {
+  return requestHeaders
+    .get("x-forwarded-proto")
+    ?.split(",")[0]
+    .trim()
+    .toLowerCase()
+}
+
 /**
  * Rewrites the `Set-Cookie` headers of an Ory response so the browser stores
- * the cookies for the app's domain instead of Ory's.
+ * the cookies for the app's host instead of Ory's.
+ *
+ * The `Domain` attribute is removed, which keeps every cookie host-only,
+ * unless `forceCookieDomain` names the domain to share the cookies on. The
+ * `Secure` attribute is set over HTTPS, including when a proxy in front of the
+ * app reports HTTPS in `X-Forwarded-Proto`, and otherwise stays as Ory sent
+ * it, except over plain HTTP to a loopback host, where it is removed because
+ * Safari rejects a secure cookie from `http://localhost`.
  *
  * @param protocol - The protocol of the incoming request, for example `https:`.
  * @param fetchResponse - The response from Ory.
@@ -24,30 +53,29 @@ export function processSetCookieHeaders(
   fetchResponse: Response,
   options: Pick<OryProxyOptions, "forceCookieDomain">,
   requestHeaders: Headers,
-) {
+): string[] {
+  // `X-Forwarded-Proto` only ever adds `Secure`, because anyone can send the
+  // header and removing `Secure` on its word would downgrade a cookie meant
+  // for HTTPS.
   const isTls =
-    protocol === "https:" || requestHeaders.get("x-forwarded-proto") === "https"
-
-  const forwarded = requestHeaders.get("x-forwarded-host")
-  const host = forwarded ? forwarded : requestHeaders.get("host")
-  const domain =
-    host && !options.forceCookieDomain
-      ? guessCookieDomain(host ?? "")
-      : options.forceCookieDomain
+    protocol === "https:" || forwardedProtocol(requestHeaders) === "https"
+  const dropSecure =
+    protocol === "http:" && isLoopbackHost(requestHeaders.get("host"))
 
   return parse(
     splitCookiesString(fetchResponse.headers.get("set-cookie") || ""),
-  )
-    .map((cookie) =>
-      // Browsers reject a __Host- cookie that has a Domain attribute or lacks
-      // Secure (RFC 6265bis, section 4.1.3.2), so it is forwarded unchanged.
-      cookie.name.startsWith("__Host-")
-        ? { ...cookie, encode: (v: string) => v }
-        : { ...cookie, domain, secure: isTls, encode: (v: string) => v },
-    )
-    .map(({ value, name, ...options }) =>
-      serialize(name, value, options as SerializeOptions),
-    )
+    { decodeValues: false },
+  ).map(({ name, value, ...attributes }) => {
+    // Browsers reject a __Host- cookie that has a Domain attribute or lacks
+    // Secure (RFC 6265bis, section 4.1.3.2).
+    const hostPrefixed = name.startsWith("__Host-")
+    return serialize(name, value, {
+      ...attributes,
+      domain: hostPrefixed ? undefined : options.forceCookieDomain,
+      secure: isTls || (attributes.secure && (hostPrefixed || !dropSecure)),
+      encode: (v: string) => v,
+    } as SerializeOptions)
+  })
 }
 
 /**

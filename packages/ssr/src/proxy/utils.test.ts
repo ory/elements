@@ -9,129 +9,204 @@ import {
 } from "./utils"
 
 describe("processSetCookieHeaders", () => {
-  ;[
-    {
-      name: "should respect forwarded headers",
-      protocol: "http",
-      forwardedProtocol: "https",
-      host: "console.ory.sh",
-      forwardedHost: "api.console.ory.sh",
-      headers: new Headers([
-        ["Set-Cookie", "sessionid=abc123; Path=/; HttpOnly"],
-      ]),
-    },
-    {
-      name: "should respect regular headers",
-      protocol: "https",
-      host: "console.ory.sh",
-      headers: new Headers([
-        ["set-cookie", "sessionid=abc123; Path=/; HttpOnly"],
-      ]),
-    },
-    {
-      name: "supports insecure",
-      protocol: "http",
-      host: "console.ory.sh",
-      headers: new Headers([
-        ["set-cookie", "sessionid=abc123; Path=/; HttpOnly"],
-      ]),
-    },
-    {
-      name: "supports multiple cookies comma separated",
-      protocol: "http",
-      host: "console.ory.sh",
-      headers: new Headers([
-        [
-          "set-cookie",
-          "sessionid1=abc123; Path=/; HttpOnly, sessionid2=123abc; Path=/abc; HttpOnly",
-        ],
-      ]),
-    },
-    {
-      name: "supports multiple cookies in record",
-      protocol: "http",
-      host: "console.ory.sh",
-      headers: new Headers([
-        ["set-cookie", "sessionid1=abc123; Path=/; HttpOnly"],
-        ["set-cookiE", "sessionid2=123abc; Path=/abc; HttpOnly"],
-      ]),
-    },
-  ].forEach(
-    ({
-      name,
+  const sessionCookie =
+    "ory_session_abc=MTc1NzgwMDAwMHxwb2M; Domain=abc.projects.oryapis.com; Path=/; Expires=Tue, 13 Oct 2026 20:48:42 GMT; HttpOnly; Secure; SameSite=Lax"
+  const hostPrefixedCookie =
+    "__Host-ory_csrf=secret; Path=/; HttpOnly; Secure; SameSite=Lax"
+
+  function rewrite(
+    url: string,
+    cookies: string[],
+    options: Pick<OryProxyOptions, "forceCookieDomain"> = {},
+    requestHeaders: Headers = new Headers(),
+  ): string[] {
+    const { protocol, host } = new URL(url)
+    requestHeaders.set("host", host)
+    const fetchResponse = new Response(null, {
+      headers: new Headers(
+        cookies.map((cookie): [string, string] => ["set-cookie", cookie]),
+      ),
+    })
+    return processSetCookieHeaders(
       protocol,
-      forwardedProtocol,
-      host,
-      forwardedHost,
-      headers,
-      forceCookieDomain,
-    }: {
-      name: string
-      protocol: string
-      forwardedProtocol?: string
-      host: string
-      forwardedHost?: string
-      headers: Headers
-      forceCookieDomain?: string
-    }) => {
-      test(name, () => {
-        const options: Pick<OryProxyOptions, "forceCookieDomain"> = {
-          forceCookieDomain,
-        }
-        const requestHeaders = new Headers()
-        requestHeaders.set("host", host)
-        if (forwardedProtocol) {
-          requestHeaders.set("x-forwarded-proto", forwardedProtocol)
-        }
-        if (forwardedHost) {
-          requestHeaders.set("x-forwarded-host", forwardedHost)
-        }
+      fetchResponse,
+      options,
+      requestHeaders,
+    )
+  }
 
-        const fetchResponse = new Response(null, {
-          headers,
-        })
+  it("drops the Domain Ory set so the cookie is host-only", () => {
+    expect(
+      rewrite("https://login.example.com/self-service/login", [sessionCookie]),
+    ).toEqual([
+      "ory_session_abc=MTc1NzgwMDAwMHxwb2M; Path=/; Expires=Tue, 13 Oct 2026 20:48:42 GMT; HttpOnly; Secure; SameSite=Lax",
+    ])
+  })
 
-        const result = processSetCookieHeaders(
-          protocol,
-          fetchResponse,
-          options,
-          requestHeaders,
-        )
+  it("keeps a cookie without Domain host-only", () => {
+    const cookie = "ory_session_abc=token; Path=/; HttpOnly; Secure"
 
-        expect(result).toMatchSnapshot()
-      })
+    expect(
+      rewrite("https://login.example.com/self-service/login", [cookie]),
+    ).toEqual([cookie])
+  })
+
+  it("sets exactly forceCookieDomain when it is configured", () => {
+    const [cookie] = rewrite(
+      "https://login.example.com/self-service/login",
+      [sessionCookie],
+      { forceCookieDomain: "example.com" },
+    )
+
+    expect(cookie).toBe(
+      "ory_session_abc=MTc1NzgwMDAwMHxwb2M; Domain=example.com; Path=/; Expires=Tue, 13 Oct 2026 20:48:42 GMT; HttpOnly; Secure; SameSite=Lax",
+    )
+  })
+
+  it("never sets a Domain on a __Host- cookie", () => {
+    const [cookie] = rewrite(
+      "https://login.example.com/self-service/login",
+      [hostPrefixedCookie],
+      { forceCookieDomain: "example.com" },
+    )
+
+    expect(cookie).toBe(hostPrefixedCookie)
+  })
+
+  it("ignores forwarded request headers that would weaken a cookie", () => {
+    const [cookie] = rewrite(
+      "https://login.example.com/self-service/login",
+      [sessionCookie],
+      {},
+      new Headers({
+        "x-forwarded-host": "other.example",
+        "x-forwarded-proto": "http",
+      }),
+    )
+
+    expect(cookie).toBe(
+      "ory_session_abc=MTc1NzgwMDAwMHxwb2M; Path=/; Expires=Tue, 13 Oct 2026 20:48:42 GMT; HttpOnly; Secure; SameSite=Lax",
+    )
+  })
+
+  it("keeps Secure as Ory sent it over plain HTTP to a public host", () => {
+    const [cookie] = rewrite("http://login.example.com/self-service/login", [
+      sessionCookie,
+    ])
+
+    expect(cookie).toMatch(/; Secure/)
+  })
+
+  it("adds Secure over HTTPS to a cookie Ory sent without it", () => {
+    const cookie = "ory_session_abc=token; Path=/; HttpOnly"
+
+    expect(
+      rewrite("https://login.example.com/self-service/login", [cookie]),
+    ).toEqual([`${cookie}; Secure`])
+  })
+
+  it("does not add Secure over plain HTTP to a cookie Ory sent without it", () => {
+    const cookie = "ory_session_abc=token; Path=/; HttpOnly"
+
+    expect(
+      rewrite("http://login.example.com/self-service/login", [cookie]),
+    ).toEqual([cookie])
+  })
+
+  it("adds Secure when a proxy in front reports HTTPS in X-Forwarded-Proto", () => {
+    const cookie = "ory_session_abc=token; Path=/; HttpOnly"
+
+    expect(
+      rewrite(
+        "http://login.example.com/self-service/login",
+        [cookie],
+        {},
+        new Headers({ "x-forwarded-proto": "https" }),
+      ),
+    ).toEqual([`${cookie}; Secure`])
+  })
+
+  it("reads the first hop of a comma-separated X-Forwarded-Proto", () => {
+    const cookie = "ory_session_abc=token; Path=/; HttpOnly"
+
+    expect(
+      rewrite(
+        "http://login.example.com/self-service/login",
+        [cookie],
+        {},
+        new Headers({ "x-forwarded-proto": "HTTPS, http" }),
+      ),
+    ).toEqual([`${cookie}; Secure`])
+  })
+
+  it.each(["localhost", "app.localhost", "127.0.0.1", "[::1]"])(
+    "drops Secure over plain HTTP to %s",
+    (host) => {
+      const [cookie] = rewrite(`http://${host}:3000/self-service/login`, [
+        sessionCookie,
+      ])
+
+      expect(cookie).toBe(
+        "ory_session_abc=MTc1NzgwMDAwMHxwb2M; Path=/; Expires=Tue, 13 Oct 2026 20:48:42 GMT; HttpOnly; SameSite=Lax",
+      )
     },
   )
-  ;["https:", "http:"].forEach((protocol) => {
-    test(`keeps __Host- cookies host-only and secure over ${protocol}`, () => {
-      const requestHeaders = new Headers([["host", "app.example.com"]])
-      const fetchResponse = new Response(null, {
-        headers: new Headers([
-          [
-            "set-cookie",
-            "__Host-ory_kratos_browser_abc=secret; Path=/; Secure; HttpOnly; SameSite=Lax",
-          ],
-          ["set-cookie", "ory_kratos_session=abc123; Path=/; HttpOnly"],
-        ]),
-      })
 
-      const result = processSetCookieHeaders(
-        protocol,
+  it("keeps Secure over HTTPS to localhost", () => {
+    const [cookie] = rewrite("https://localhost:3000/self-service/login", [
+      sessionCookie,
+    ])
+
+    expect(cookie).toMatch(/; Secure/)
+  })
+
+  it("keeps Secure over plain HTTP to localhost when X-Forwarded-Proto is https", () => {
+    const [cookie] = rewrite(
+      "http://localhost:3000/self-service/login",
+      [sessionCookie],
+      {},
+      new Headers({ "x-forwarded-proto": "https" }),
+    )
+
+    expect(cookie).toMatch(/; Secure/)
+  })
+
+  it("keeps Secure on a __Host- cookie over plain HTTP to localhost", () => {
+    const [cookie] = rewrite("http://localhost:3000/self-service/login", [
+      hostPrefixedCookie,
+    ])
+
+    expect(cookie).toBe(hostPrefixedCookie)
+  })
+
+  it("splits cookies joined by commas and spread over several headers", () => {
+    const fetchResponse = new Response(null, {
+      headers: new Headers([
+        ["set-cookie", "a=1; Path=/; HttpOnly, b=2; Path=/abc; HttpOnly"],
+        ["set-cookiE", "c=3; Path=/; HttpOnly"],
+      ]),
+    })
+
+    expect(
+      processSetCookieHeaders(
+        "http:",
         fetchResponse,
         {},
-        requestHeaders,
-      )
+        new Headers({ host: "login.example.com" }),
+      ),
+    ).toEqual([
+      "a=1; Path=/; HttpOnly",
+      "b=2; Path=/abc; HttpOnly",
+      "c=3; Path=/; HttpOnly",
+    ])
+  })
 
-      const flow = result.find((c) => c.startsWith("__Host-"))
-      expect(flow).toBeDefined()
-      expect(flow).not.toMatch(/Domain=/i)
-      expect(flow).toMatch(/; Secure/)
-      expect(flow).toMatch(/Path=\//)
-      expect(flow).toMatch(/HttpOnly/)
+  it("keeps the cookie value verbatim", () => {
+    const cookie = "ory_session_abc=a%20b=; Path=/"
 
-      const session = result.find((c) => c.startsWith("ory_kratos_session="))
-      expect(session).toMatch(/Domain=example\.com/)
-    })
+    expect(
+      rewrite("http://login.example.com/self-service/login", [cookie]),
+    ).toEqual([cookie])
   })
 })
 

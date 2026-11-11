@@ -20,6 +20,8 @@ function isErrorResult(
  *
  * @param url - A URL or a bare host.
  * @returns The cookie domain.
+ * @deprecated Unused. The proxy keeps cookies host-only unless
+ * `forceCookieDomain` is set.
  * @internal
  */
 export function guessCookieDomain(url: string) {
