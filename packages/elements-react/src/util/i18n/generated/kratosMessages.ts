@@ -716,6 +716,12 @@ export const kratosMessages = defineMessages({
     description:
       "Error message shown to the user. Shown when a form field fails validation.",
   },
+  4000048: {
+    id: "identities.messages.4000048",
+    defaultMessage: `{min_properties, plural, =1 {Please fill in at least one {property} field.} other {Please fill in at least # {property} fields.}}`,
+    description:
+      "Error message shown to the user. Shown when a form field fails validation.",
+  },
   4010001: {
     id: "identities.messages.4010001",
     defaultMessage: `The interaction expired. Please try again.`,
