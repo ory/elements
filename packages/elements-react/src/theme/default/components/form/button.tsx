@@ -49,11 +49,15 @@ export const DefaultButton = ({
   node,
   buttonProps,
   isSubmitting,
+  intent,
 }: OryNodeButtonProps) => {
   const intl = useIntl()
   const label = getNodeLabel(node)
 
   const isPrimary = useMemo(() => {
+    if (intent) {
+      return intent === "primary"
+    }
     return (
       node.attributes.name === "method" ||
       node.attributes.name.includes("passkey") ||
@@ -62,7 +66,7 @@ export const DefaultButton = ({
       (node.attributes.name.includes("action") &&
         node.attributes.value === "accept")
     )
-  }, [node.attributes.name, node.attributes.value])
+  }, [intent, node.attributes.name, node.attributes.value])
 
   return (
     <button

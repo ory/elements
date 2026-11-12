@@ -82,6 +82,28 @@ const loginSubtitlesSms = defineMessages({
   },
 })
 
+const recoveryCodesReminderMessages = defineMessages({
+  title: {
+    id: "login.lookup_secret.reminder.title",
+    defaultMessage: "You're running low on backup codes",
+    description:
+      "Title of the reminder shown after a login with a backup recovery code, when few codes are left.",
+  },
+  titleLast: {
+    id: "login.lookup_secret.reminder.title-last",
+    defaultMessage: "That was your last backup code",
+    description:
+      "Title of the reminder shown after a login with the last backup recovery code.",
+  },
+  description: {
+    id: "login.lookup_secret.reminder.description",
+    defaultMessage:
+      "You have {remaining, plural, =0 {no backup recovery codes} one {# backup recovery code} other {# backup recovery codes}} left. Generate new ones so you don't get locked out of your account.",
+    description:
+      "Text of the reminder shown after a login with a backup recovery code. {remaining} is the number of codes left.",
+  },
+})
+
 /**
  * Constructs a title and a description for the card header.
  *
@@ -104,6 +126,25 @@ export function useCardHeaderText(
 ): { title: string; description: string; messageId?: string } {
   const nodes = container.nodes
   const intl = useIntl()
+
+  if (
+    "formState" in opts &&
+    opts.formState?.current === "recovery_codes_reminder"
+  ) {
+    const { remaining } = opts.formState.usage
+    return {
+      title: intl.formatMessage(
+        remaining === 0
+          ? recoveryCodesReminderMessages.titleLast
+          : recoveryCodesReminderMessages.title,
+      ),
+      description: intl.formatMessage(
+        recoveryCodesReminderMessages.description,
+        { remaining },
+      ),
+    }
+  }
+
   switch (opts.flowType) {
     case FlowType.Recovery: {
       const recoveryV2Message = container.messages?.find((m) =>

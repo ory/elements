@@ -2,6 +2,8 @@
 // SPDX-License-Identifier: Apache-2.0
 
 import { FlowType } from "@ory/client-fetch"
+import { RecoveryCodesReminderProvider } from "../../context/recovery-codes-reminder"
+import { OryRecoveryCodesReminderCard } from "./card-recovery-codes-reminder"
 import { MethodActiveForm } from "./two-step/state-method-active"
 import { ProvideIdentifierForm } from "./two-step/state-provide-identifier"
 import { SelectMethodForm } from "./two-step/state-select-method"
@@ -32,6 +34,14 @@ import { OrySettingsCard, useOryFlow } from "@ory/elements-react"
  * @group Components
  */
 export function OrySelfServiceFlowCard() {
+  return (
+    <RecoveryCodesReminderProvider>
+      <SelfServiceFlowCardContent />
+    </RecoveryCodesReminderProvider>
+  )
+}
+
+function SelfServiceFlowCardContent() {
   const { formState, flowType } = useOryFlow()
 
   if (flowType === FlowType.Settings) {
@@ -45,6 +55,8 @@ export function OrySelfServiceFlowCard() {
       return <SelectMethodForm />
     case "method_active":
       return <MethodActiveForm formState={formState} />
+    case "recovery_codes_reminder":
+      return <OryRecoveryCodesReminderCard formState={formState} />
   }
 
   return <>unknown form state: {formState.current}</>

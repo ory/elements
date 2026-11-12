@@ -5,6 +5,7 @@ import { FlowType, UiNode, UiNodeGroupEnum } from "@ory/client-fetch"
 import { Dispatch, useMemo, useReducer } from "react"
 import { isChoosingMethod } from "../components/card/two-step/utils"
 import { OryFlowContainer } from "../util"
+import { OryRecoveryCodesUsage } from "../util/recovery-codes"
 import { hasSingleSignOnNodes, visibleAuthMethodGroups } from "../util/ui"
 
 /**
@@ -36,11 +37,27 @@ export type FormStateMethodActive = {
   current: "method_active"
   method: UiNodeGroupEnum
 }
+/**
+ * Represents the state of the form after a login with a backup recovery code
+ * that left few codes. The login succeeded, and the user is reminded to
+ * generate new codes before the login's redirect is followed.
+ *
+ * The `usage` field holds how many codes are left. `onContinue` follows the
+ * login's redirect.
+ * @inline
+ * @hidden
+ */
+export type FormStateRecoveryCodesReminder = {
+  current: "recovery_codes_reminder"
+  usage: OryRecoveryCodesUsage
+  onContinue: () => void
+}
 
 type FlowFormState =
   | FormStateSelectMethod
   | FormStateProvideIdentifier
   | FormStateMethodActive
+  | FormStateRecoveryCodesReminder
   | { current: "success_screen" }
   | { current: "settings" }
 
@@ -57,6 +74,7 @@ type CommonFormStateProperties = {
  * - `select_method`: The user is selecting an authentication method.
  * - `provide_identifier`: The user is providing an identifier (e.g., email or username).
  * - `method_active`: An authentication method is active, and the user is interacting with it.
+ * - `recovery_codes_reminder`: A login with a backup recovery code succeeded, and few codes are left (only used in the login flow).
  * - `success_screen`: The flow has successfully completed (only used in the verification flow).
  * - `settings`: The user is in the settings flow.
  *
@@ -103,6 +121,22 @@ export type FormStateAction =
        * the method selection, or the identifier input of an identifier-first login.
        */
       type: "action_clear_active_method"
+    }
+  | {
+      /**
+       * Action to remind the user to generate new backup recovery codes.
+       * This action is dispatched after a login with a backup recovery code that left few codes,
+       * instead of following the login's redirect. It ends the submission.
+       */
+      type: "action_show_recovery_codes_reminder"
+      /**
+       * How many backup recovery codes are left.
+       */
+      usage: OryRecoveryCodesUsage
+      /**
+       * Follows the login's redirect.
+       */
+      onContinue: () => void
     }
   | {
       /**
@@ -301,6 +335,15 @@ export function formStateReducer(
         ...state,
         selectedMethod: undefined,
         screen: parseStateWithoutActiveMethod(state.flow),
+      }
+    case "action_show_recovery_codes_reminder":
+      return {
+        ...withLifecycle(state, { isSubmitting: false, isRedirecting: false }),
+        screen: {
+          current: "recovery_codes_reminder",
+          usage: action.usage,
+          onContinue: action.onContinue,
+        },
       }
     case "form_input_loading":
       if (state.lifecycle.loadingInputs.includes(action.group)) {

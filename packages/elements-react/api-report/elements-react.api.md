@@ -103,6 +103,10 @@ export type FormStateAction = {
 } | {
     type: "action_clear_active_method";
 } | {
+    type: "action_show_recovery_codes_reminder";
+    usage: OryRecoveryCodesUsage;
+    onContinue: () => void;
+} | {
     type: "form_input_loading";
     group: UiNodeGroupEnum;
 } | {
@@ -127,6 +131,13 @@ export type FormStateMethodActive = {
 // @public
 export type FormStateProvideIdentifier = {
     current: "provide_identifier";
+};
+
+// @public
+export type FormStateRecoveryCodesReminder = {
+    current: "recovery_codes_reminder";
+    usage: OryRecoveryCodesUsage;
+    onContinue: () => void;
 };
 
 // @public
@@ -475,6 +486,7 @@ export type OryNodeButtonProps = {
     node: UiNodeInput;
     isSubmitting: boolean;
     buttonProps: OryNodeButtonButtonProps;
+    intent?: "primary" | "secondary";
 };
 
 // @public (undocumented)
@@ -610,6 +622,21 @@ export type OryProviderProps = {
 } & OryFlowContainer & PropsWithChildren;
 
 // @public
+export type OryRecoveryCode = {
+    used: false;
+    code: string;
+} | {
+    used: true;
+    usedAt: Date | undefined;
+};
+
+// @public
+export type OryRecoveryCodesUsage = {
+    remaining: number;
+    total: number;
+};
+
+// @public
 export type OryRecoverySuccessEvent = {
     flowType: FlowType.Recovery;
     flow: RecoveryFlow;
@@ -650,9 +677,13 @@ export type OrySettingsPasskeyProps = {
     isSubmitting: boolean;
 };
 
-// @public (undocumented)
+// @public
 export type OrySettingsRecoveryCodesProps = {
     codes: string[];
+    recoveryCodes: (OryRecoveryCode & {
+        label: string;
+    })[];
+    usage: OryRecoveryCodesUsage | undefined;
     regenerateButton: UiNodeInput | undefined;
     revealButton: UiNodeInput | undefined;
     onRegenerate: () => void;
@@ -751,6 +782,9 @@ export type OryVerificationSuccessEvent = {
 };
 
 // @public
+export function parseRecoveryCodes(node: UiNodeText | undefined): OryRecoveryCode[];
+
+// @public
 export interface ProjectConfiguration {
     default_redirect_url: string;
     error_ui_url: string;
@@ -768,6 +802,9 @@ export interface ProjectConfiguration {
     verification_enabled: boolean;
     verification_ui_url: string;
 }
+
+// @public
+export function recoveryCodesUsage(nodes: UiNode[]): OryRecoveryCodesUsage | undefined;
 
 // @public
 export type RecoveryFlowContainer = {

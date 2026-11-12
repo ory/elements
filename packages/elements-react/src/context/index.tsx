@@ -13,6 +13,7 @@ export type {
   FormStateSelectMethod,
   FormStateProvideIdentifier,
   FormStateMethodActive,
+  FormStateRecoveryCodesReminder,
   FormState,
   FormStateAction,
 } from "./form-state"

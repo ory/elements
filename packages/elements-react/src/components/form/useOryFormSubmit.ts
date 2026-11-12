@@ -14,6 +14,7 @@ import {
 import { SubmitHandler, useFormContext } from "react-hook-form"
 import { useIntl } from "react-intl"
 import { useOryConfiguration, useOryFlow } from "../../context"
+import { useRecoveryCodesReminderEnabled } from "../../context/recovery-codes-reminder"
 import { useRunSubmitGates } from "../../context/submit-gate"
 import { FormValues } from "../../types"
 import { OryFlowContainer } from "../../util"
@@ -28,6 +29,7 @@ import {
   appendUiMessage,
   rateLimitedMessage,
 } from "../../util/rateLimitedMessage"
+import { OryRecoveryCodesUsage } from "../../util/recovery-codes"
 import { removeEmptyStrings } from "../../util/removeFalsyValues"
 import { resolveTransientPayload } from "../../util/transientPayload"
 import { computeDefaultValues } from "./form-helpers"
@@ -112,11 +114,21 @@ export function useOryFormSubmit(
   const methods = useFormContext()
   const config = useOryConfiguration()
   const runSubmitGates = useRunSubmitGates()
+  const recoveryCodesReminderEnabled = useRecoveryCodesReminderEnabled()
 
   const { onSuccess, onValidationError, onError, transientPayload } =
     flowContainer
 
   const intl = useIntl()
+
+  const onRecoveryCodesLow = recoveryCodesReminderEnabled
+    ? (usage: OryRecoveryCodesUsage, proceed: () => void) =>
+        flowContainer.dispatchFormState({
+          type: "action_show_recovery_codes_reminder",
+          usage,
+          onContinue: proceed,
+        })
+    : undefined
 
   // Wraps the integrator's onError so vanilla Elements shows feedback on a
   // rate limit instead of a silently frozen form. The integrator's handler is
@@ -228,6 +240,7 @@ export function useOryFormSubmit(
             onSuccess,
             onValidationError,
             onError: handleError,
+            onRecoveryCodesLow,
           })
           break
         }

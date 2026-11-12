@@ -16,6 +16,11 @@ import {
   settingsCardDescriptions,
   settingsCardTitles,
 } from "../../util/i18n/settingsCardMessages"
+import {
+  formatUsedRecoveryCode,
+  parseRecoveryCodes,
+  recoveryCodesUsage,
+} from "../../util/recovery-codes"
 
 const getRegenerateNode = (nodes: UiNode[]): UiNodeInput | undefined =>
   nodes.find(
@@ -74,13 +79,12 @@ export function OrySettingsRecoveryCodes({
   const confirmNode = getConfirmNode(nodes)
   const { setValue, formState } = useFormContext()
 
-  const codesContext =
-    (codesNode?.attributes?.text.context as {
-      secrets?: { text: string }[]
-    }) ?? {}
-  const secrets = codesContext.secrets
-    ? codesContext.secrets.map((i) => i.text)
-    : []
+  const recoveryCodes = parseRecoveryCodes(codesNode).map((code) => ({
+    ...code,
+    label: code.used ? formatUsedRecoveryCode(intl, code.usedAt) : code.code,
+  }))
+  const codes = recoveryCodes.map((code) => code.label)
+  const usage = recoveryCodesUsage(nodes)
 
   const onRegenerate = () => {
     if (regenerateNode?.attributes.node_type === "input") {
@@ -105,7 +109,9 @@ export function OrySettingsRecoveryCodes({
         description={intl.formatMessage(settingsCardDescriptions.lookup_secret)}
       >
         <Form.RecoveryCodesSettings
-          codes={secrets}
+          codes={codes}
+          recoveryCodes={recoveryCodes}
+          usage={usage}
           revealButton={revealNode}
           regenerateButton={regenerateNode}
           onRegenerate={onRegenerate}

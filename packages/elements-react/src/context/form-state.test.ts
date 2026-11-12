@@ -664,6 +664,44 @@ test("should end the submit and the redirect on page_redirect_end", () => {
   expect(result.current[0].isSubmitting).toBe(false)
 })
 
+test("should show the recovery codes reminder and end submitting", () => {
+  const { result } = renderHook(() => useFormStateReducer(init))
+  const onContinue = jest.fn()
+
+  act(() => {
+    result.current[1]({ type: "form_submit_start" })
+  })
+  act(() => {
+    result.current[1]({
+      type: "action_show_recovery_codes_reminder",
+      usage: { remaining: 2, total: 12 },
+      onContinue,
+    })
+  })
+
+  expect(result.current[0]).toEqual({
+    current: "recovery_codes_reminder",
+    usage: { remaining: 2, total: 12 },
+    onContinue,
+    isReady: true,
+    isSubmitting: false,
+  })
+
+  const redirecting = formStateReducer(
+    formStateReducer(initFormStateMachine(init), { type: "page_redirect" }),
+    {
+      type: "action_show_recovery_codes_reminder",
+      usage: { remaining: 0, total: 12 },
+      onContinue,
+    },
+  )
+  expect(redirecting.lifecycle).toEqual({
+    isSubmitting: false,
+    isRedirecting: false,
+    loadingInputs: [],
+  })
+})
+
 test("should set isReady to false on when input loading", () => {
   const { result } = renderHook(() => useFormStateReducer(init))
   const [, dispatch] = result.current

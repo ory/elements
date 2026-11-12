@@ -88,6 +88,7 @@ Used by `Node.Button`. Import it from `@ory/elements-react`.
 | --- | --- | --- |
 | `attributes` | `UiNodeInputAttributes` | Deprecated. Use node.attributes instead. |
 | `buttonProps` | `OryNodeButtonButtonProps` |  |
+| `intent?` | `"primary" \| "secondary"` | Whether the button is the primary or a secondary action. When undefined, the theme decides from the node. |
 | `isSubmitting` | `boolean` | Indicates whether the form is currently being submitted via this button. |
 | `node` | `UiNodeInput` |  |
 
@@ -372,12 +373,14 @@ Used by `Form.RecoveryCodesSettings`. Import it from `@ory/elements-react`.
 
 | Prop | Type | Description |
 | --- | --- | --- |
-| `codes` | `string[]` |  |
+| `codes` | `string[]` | Deprecated. Use the `label` of each entry in `recoveryCodes` instead. |
 | `isSubmitting` | `boolean` |  |
 | `onRegenerate` | `() => void` |  |
 | `onReveal` | `() => void` |  |
+| `recoveryCodes` | `(OryRecoveryCode & { label: string })[]` | The revealed recovery codes, spent and unspent, in display order. Empty until the user reveals or regenerates the codes. `label` is the text to show: the code itself, or a localized label such as "Used Aug 18" for a spent code. Labels are not unique, because codes spent on the same day share a label, so key rendered entries by index. |
 | `regenerateButton` | `UiNodeInput \| undefined` |  |
 | `revealButton` | `UiNodeInput \| undefined` |  |
+| `usage` | `OryRecoveryCodesUsage \| undefined` | How many codes are left. After the user reveals the codes, it is counted from them. Undefined while regenerated codes await confirmation, and before the user reveals the codes when Ory sends no count. |
 
 ### `OryMessageRootProps`
 

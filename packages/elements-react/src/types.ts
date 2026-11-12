@@ -42,6 +42,12 @@ export type OryNodeButtonProps = {
   isSubmitting: boolean
 
   buttonProps: OryNodeButtonButtonProps
+
+  /**
+   * Whether the button is the primary or a secondary action. When undefined,
+   * the theme decides from the node.
+   */
+  intent?: "primary" | "secondary"
 }
 
 /**

@@ -1,8 +1,9 @@
 // Copyright © 2024 Ory Corp
 // SPDX-License-Identifier: Apache-2.0
 
-import { FlowType, LoginFlow } from "@ory/client-fetch"
+import { FlowType, LoginFlow, loginUrl } from "@ory/client-fetch"
 import { OryElementsConfiguration } from "../context"
+import { fakeJsonResponse } from "../tests/jest/fake-response"
 import { onSubmitLogin } from "./onSubmitLogin"
 import { OrySuccessEvent, OryValidationErrorEvent } from "./events"
 import { LoginFlowContainer } from "./flowContainer"
@@ -376,6 +377,161 @@ describe("onSubmitLogin", () => {
       await submit({ method: "identifier_first" })
 
       expect(readLastIdentifier()).toBeUndefined()
+    })
+  })
+
+  describe("recovery codes reminder", () => {
+    const returnTo = "https://example.com/return-to"
+
+    function successBody(lookupSecret?: unknown) {
+      return {
+        session: { id: "s" },
+        continue_with: [
+          { action: "redirect_browser_to", redirect_browser_to: returnTo },
+        ],
+        ...(lookupSecret === undefined ? {} : { lookup_secret: lookupSecret }),
+      }
+    }
+
+    function remaining(remainingCodes: number) {
+      return successBody({ remaining_codes: remainingCodes, total_codes: 12 })
+    }
+
+    async function submit({
+      responseBody,
+      method = "lookup_secret",
+      onRecoveryCodesLow,
+    }: {
+      responseBody: unknown
+      method?: string
+      onRecoveryCodesLow?: jest.Mock
+    }) {
+      const raw = fakeJsonResponse(responseBody)
+      jest
+        .spyOn(await import("./client"), "frontendClient")
+        // eslint-disable-next-line @typescript-eslint/no-unsafe-argument
+        .mockReturnValue({
+          updateLoginFlowRaw: jest
+            .fn()
+            .mockResolvedValue({ raw, value: () => raw.json() }),
+        } as any)
+      const onRedirect = jest.fn()
+
+      await onSubmitLogin(mockFlow, mockConfig, {
+        body: { method, lookup_secret: "k3x9q2mf" } as any,
+        onRedirect,
+        setFlowContainer: jest.fn(),
+        onRecoveryCodesLow,
+      })
+
+      return onRedirect
+    }
+
+    test("should defer the redirect and report usage when 2 codes are left", async () => {
+      const onRecoveryCodesLow = jest.fn()
+
+      const onRedirect = await submit({
+        responseBody: remaining(2),
+        onRecoveryCodesLow,
+      })
+
+      expect(onRecoveryCodesLow).toHaveBeenCalledWith(
+        { remaining: 2, total: 12 },
+        expect.any(Function),
+      )
+      expect(onRedirect).not.toHaveBeenCalled()
+
+      const [, proceed] = onRecoveryCodesLow.mock.calls[0] as [
+        unknown,
+        () => void,
+      ]
+      proceed()
+
+      expect(onRedirect).toHaveBeenCalledTimes(1)
+      expect(onRedirect).toHaveBeenCalledWith(returnTo, true)
+    })
+
+    const deferredCounts = [
+      ["exactly 3", 3],
+      ["0", 0],
+    ] as const
+    deferredCounts.forEach(([name, count]) => {
+      test(`should defer at ${name} codes left`, async () => {
+        const onRecoveryCodesLow = jest.fn()
+
+        const onRedirect = await submit({
+          responseBody: remaining(count),
+          onRecoveryCodesLow,
+        })
+
+        expect(onRecoveryCodesLow).toHaveBeenCalledWith(
+          { remaining: count, total: 12 },
+          expect.any(Function),
+        )
+        expect(onRedirect).not.toHaveBeenCalled()
+      })
+    })
+
+    test("should redirect immediately when 4 codes are left", async () => {
+      const onRecoveryCodesLow = jest.fn()
+
+      const onRedirect = await submit({
+        responseBody: remaining(4),
+        onRecoveryCodesLow,
+      })
+
+      expect(onRecoveryCodesLow).not.toHaveBeenCalled()
+      expect(onRedirect).toHaveBeenCalledWith(returnTo, true)
+    })
+
+    test("should redirect immediately when no reminder callback is given", async () => {
+      const onRedirect = await submit({ responseBody: remaining(2) })
+
+      expect(onRedirect).toHaveBeenCalledWith(returnTo, true)
+    })
+
+    test("should redirect immediately when the method is not lookup_secret", async () => {
+      const onRecoveryCodesLow = jest.fn()
+
+      const onRedirect = await submit({
+        responseBody: remaining(2),
+        method: "totp",
+        onRecoveryCodesLow,
+      })
+
+      expect(onRecoveryCodesLow).not.toHaveBeenCalled()
+      expect(onRedirect).toHaveBeenCalledWith(returnTo, true)
+    })
+
+    test("should redirect immediately when the response has no lookup_secret field", async () => {
+      const onRecoveryCodesLow = jest.fn()
+
+      const onRedirect = await submit({
+        responseBody: successBody(),
+        onRecoveryCodesLow,
+      })
+
+      expect(onRecoveryCodesLow).not.toHaveBeenCalled()
+      expect(onRedirect).toHaveBeenCalledWith(returnTo, true)
+    })
+
+    test("should fall back to the login URL when proceed is called without continue_with", async () => {
+      const onRecoveryCodesLow = jest.fn()
+
+      const onRedirect = await submit({
+        responseBody: {
+          session: { id: "s" },
+          lookup_secret: { remaining_codes: 2, total_codes: 12 },
+        },
+        onRecoveryCodesLow,
+      })
+      const [, proceed] = onRecoveryCodesLow.mock.calls[0] as [
+        unknown,
+        () => void,
+      ]
+      proceed()
+
+      expect(onRedirect).toHaveBeenCalledWith(loginUrl(mockConfig), true)
     })
   })
 })

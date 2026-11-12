@@ -486,6 +486,58 @@ describe("constructCardHeaderText", () => {
     })
   })
 
+  describe("recovery codes reminder after a backup-code login", () => {
+    function reminderHeader(remaining: number) {
+      return renderHook(
+        () =>
+          useCardHeaderText(
+            {
+              nodes: [aal2Nodes.lookup_secret],
+              action: "",
+              method: "POST",
+              messages: [],
+            },
+            {
+              flowType: FlowType.Login,
+              flow: { refresh: false, requested_aal: "aal2" },
+              formState: {
+                current: "recovery_codes_reminder",
+                usage: { remaining, total: 12 },
+                onContinue: () => {},
+                isReady: true,
+                isSubmitting: false,
+              },
+            },
+          ),
+        { wrapper: wrapper("en") },
+      ).result.current
+    }
+
+    test("should warn about low backup codes with 2 codes left", () => {
+      expect(reminderHeader(2)).toEqual({
+        title: "You're running low on backup codes",
+        description:
+          "You have 2 backup recovery codes left. Generate new ones so you don't get locked out of your account.",
+      })
+    })
+
+    test("should use the singular with 1 code left", () => {
+      expect(reminderHeader(1)).toEqual({
+        title: "You're running low on backup codes",
+        description:
+          "You have 1 backup recovery code left. Generate new ones so you don't get locked out of your account.",
+      })
+    })
+
+    test("should say the last code was used with 0 codes left", () => {
+      expect(reminderHeader(0)).toEqual({
+        title: "That was your last backup code",
+        description:
+          "You have no backup recovery codes left. Generate new ones so you don't get locked out of your account.",
+      })
+    })
+  })
+
   describe("verification code-sent message follows the delivery channel", () => {
     test("should use the phone message when the SMS code-sent message is present", () => {
       const res = renderHook(
