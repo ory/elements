@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Siziň hasabyňyz gurama tarapyndan dolandyrylýar. Iltimas, guramaňyzyň SSO hyzmat berijisi arkaly giriň.",
   "identities.messages.4000047": "Dowam etmek üçin muny kabul etmelisiňiz.",
   "consent.resources.title": "Bu programma siziň adyňyzdan şu hyzmatlara girer:",
-  "identities.messages.4010012": "Ulgama girmek synanyşyklarynyň köpüsi şowsuz boldy. Haýyş edýäris, {retry_at_unix_until_relative} gaýtadan synanyşyň."
+  "identities.messages.4010012": "Ulgama girmek synanyşyklarynyň köpüsi şowsuz boldy. Haýyş edýäris, {retry_at_unix_until_relative} gaýtadan synanyşyň.",
+  "identities.messages.1050025": "Siziň {total_codes} ätiýaçlyk dikeltme koduňyzdan {remaining_codes}-si galdy.",
+  "login.lookup_secret.reminder.continue": "Dowam et",
+  "login.lookup_secret.reminder.generate": "Täze kodlary dörediň",
+  "login.lookup_secret.reminder.title": "Ätiýaçlyk dikeltme kodlaryňyz azalyp barýar",
+  "login.lookup_secret.reminder.title-last": "Bu siziň iň soňky ätiýaçlyk dikeltme koduňyzdy",
+  "settings.lookup_secret.used": "Ulanyldy",
+  "settings.lookup_secret.used-at": "{date} ulanyldy"
 }

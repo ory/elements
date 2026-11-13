@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Jūsu kontu pārvalda organizācija. Lūdzu, piesakieties, izmantojot savas organizācijas vienotās pieteikšanās (SSO) pakalpojumu sniedzēju.",
   "identities.messages.4000047": "Lai turpinātu, jums jāpiekrīt tam.",
   "consent.resources.title": "Šī lietotne jūsu vārdā piekļūs šiem pakalpojumiem:",
-  "identities.messages.4010012": "Pārāk daudz neveiksmīgu pieteikšanās mēģinājumu. Lūdzu, mēģiniet vēlreiz {retry_at_unix_until_relative}."
+  "identities.messages.4010012": "Pārāk daudz neveiksmīgu pieteikšanās mēģinājumu. Lūdzu, mēģiniet vēlreiz {retry_at_unix_until_relative}.",
+  "identities.messages.1050025": "Jums ir atlikuši {remaining_codes} no {total_codes} rezerves atjaunošanas kodiem.",
+  "login.lookup_secret.reminder.continue": "Turpināt",
+  "login.lookup_secret.reminder.generate": "Ģenerēt jaunus kodus",
+  "login.lookup_secret.reminder.title": "Jums drīz beigsies rezerves atjaunošanas kodi",
+  "login.lookup_secret.reminder.title-last": "Tas bija jūsu pēdējais rezerves atjaunošanas kods",
+  "settings.lookup_secret.used": "Izmantots",
+  "settings.lookup_secret.used-at": "Izmantots {date}"
 }

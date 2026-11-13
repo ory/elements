@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Koontadaada waxaa maamula hay’ad. Fadlan ku gal adigoo isticmaalaya bixiyaha SSO ee hay’addaada.",
   "identities.messages.4000047": "Waa inaad aqbaltaa si aad u sii wato.",
   "consent.resources.title": "Barnaamijkan ayaa adeegyada soo socda ku geli doona magacaaga:",
-  "identities.messages.4010012": "Isku dayo badan oo gelitaan ah ayaa fashilmay. Fadlan isku day mar kale {retry_at_unix_until_relative}."
+  "identities.messages.4010012": "Isku dayo badan oo gelitaan ah ayaa fashilmay. Fadlan isku day mar kale {retry_at_unix_until_relative}.",
+  "identities.messages.1050025": "Waxaa kuu haray {remaining_codes} ka mid ah {total_codes} kood oo soo celinta kaydka ah.",
+  "login.lookup_secret.reminder.continue": "Sii wad",
+  "login.lookup_secret.reminder.generate": "Samee koodad cusub",
+  "login.lookup_secret.reminder.title": "Koodadkaaga kaydka ah way sii yaraanayaan",
+  "login.lookup_secret.reminder.title-last": "Kaas wuxuu ahaa koodkii kaydka ahaa ee kuugu dambeeyay",
+  "settings.lookup_secret.used": "La isticmaalay",
+  "settings.lookup_secret.used-at": "La isticmaalay {date}"
 }

@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Akaunti yako inadhibitiwa na shirika. Tafadhali ingia kwa kutumia mtoa huduma wa SSO wa shirika lako.",
   "identities.messages.4000047": "Ni lazima ukubali hili ili uendelee.",
   "consent.resources.title": "Programu hii itafikia huduma hizi kwa niaba yako:",
-  "identities.messages.4010012": "Majaribio mengi ya kuingia yameshindwa. Tafadhali jaribu tena {retry_at_unix_until_relative}."
+  "identities.messages.4010012": "Majaribio mengi ya kuingia yameshindwa. Tafadhali jaribu tena {retry_at_unix_until_relative}.",
+  "identities.messages.1050025": "Umebakiza nambari {remaining_codes} kati ya {total_codes} za kurejesha za hifadhi.",
+  "login.lookup_secret.reminder.continue": "Endelea",
+  "login.lookup_secret.reminder.generate": "Tengeneza nambari mpya",
+  "login.lookup_secret.reminder.title": "Nambari zako za kurejesha za hifadhi zinakaribia kuisha",
+  "login.lookup_secret.reminder.title-last": "Hiyo ilikuwa nambari yako ya mwisho ya kurejesha ya hifadhi",
+  "settings.lookup_secret.used": "Imetumika",
+  "settings.lookup_secret.used-at": "Ilitumika {date}"
 }

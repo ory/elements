@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Эсебиңизди уюм башкарат. Сураныч, уюмуңуздун бирдиктүү кирүү (SSO) провайдери аркылуу кириңиз.",
   "identities.messages.4000047": "Улап калуу үчүн, муну кабыл алышыңыз керек.",
   "consent.resources.title": "Бул тиркеме сиздин атыңыздан төмөнкү кызматтарга кире алат:",
-  "identities.messages.4010012": "Кирүүгө өтө көп жолу ийгиликсиз аракет жасалды. Сураныч, {retry_at_unix_until_relative} кайра аракет кылыңыз."
+  "identities.messages.4010012": "Кирүүгө өтө көп жолу ийгиликсиз аракет жасалды. Сураныч, {retry_at_unix_until_relative} кайра аракет кылыңыз.",
+  "identities.messages.1050025": "Сизде {total_codes} камдык калыбына келтирүү кодунун {remaining_codes}у калды.",
+  "login.lookup_secret.reminder.continue": "Улантуу",
+  "login.lookup_secret.reminder.generate": "Жаңы коддорду түзүү",
+  "login.lookup_secret.reminder.title": "Камдык коддоруңуз аз калды",
+  "login.lookup_secret.reminder.title-last": "Бул сиздин акыркы камдык калыбына келтирүү кодуңуз эле",
+  "settings.lookup_secret.used": "Колдонулган",
+  "settings.lookup_secret.used-at": "{date} колдонулган"
 }

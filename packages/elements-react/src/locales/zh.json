@@ -273,5 +273,12 @@
   "identities.messages.1010026": "您的账户由组织管理。请使用您所在组织的单点登录 (SSO) 提供程序登录。",
   "identities.messages.4000047": "您必须同意此条款才能继续。",
   "consent.resources.title": "此应用将代表您访问以下服务：",
-  "identities.messages.4010012": "登录失败次数过多。请于{retry_at_unix_until_relative}后重试。"
+  "identities.messages.4010012": "登录失败次数过多。请于{retry_at_unix_until_relative}后重试。",
+  "identities.messages.1050025": "您还剩 {remaining_codes} 个备用恢复码，共 {total_codes} 个。",
+  "login.lookup_secret.reminder.continue": "继续",
+  "login.lookup_secret.reminder.generate": "生成新恢复码",
+  "login.lookup_secret.reminder.title": "您的备用恢复码所剩不多",
+  "login.lookup_secret.reminder.title-last": "这是您的最后一个备用恢复码",
+  "settings.lookup_secret.used": "已使用",
+  "settings.lookup_secret.used-at": "{date} 已使用"
 }

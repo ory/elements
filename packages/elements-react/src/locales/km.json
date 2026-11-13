@@ -273,5 +273,12 @@
   "identities.messages.1010026": "គណនីរបស់អ្នកត្រូវបានគ្រប់គ្រងដោយអង្គការមួយ។ សូមចូលដោយប្រើអ្នកផ្ដល់សេវា SSO របស់អង្គការអ្នក។",
   "identities.messages.4000047": "អ្នកត្រូវតែយល់ព្រមដើម្បីបន្ត។",
   "consent.resources.title": "កម្មវិធីនេះនឹងចូលប្រើសេវាកម្មទាំងនេះជំនួសអ្នក៖",
-  "identities.messages.4010012": "ការព្យាយាមចូលគណនីបានបរាជ័យច្រើនដងពេក។ សូមព្យាយាមម្តងទៀតនៅ {retry_at_unix_until_relative}។"
+  "identities.messages.4010012": "ការព្យាយាមចូលគណនីបានបរាជ័យច្រើនដងពេក។ សូមព្យាយាមម្តងទៀតនៅ {retry_at_unix_until_relative}។",
+  "identities.messages.1050025": "អ្នកនៅសល់លេខកូដស្តារបម្រុង {remaining_codes} ក្នុងចំណោម {total_codes}។",
+  "login.lookup_secret.reminder.continue": "បន្ត",
+  "login.lookup_secret.reminder.generate": "បង្កើតលេខកូដថ្មី",
+  "login.lookup_secret.reminder.title": "លេខកូដបម្រុងរបស់អ្នកនៅសល់តិចហើយ",
+  "login.lookup_secret.reminder.title-last": "នោះគឺជាលេខកូដបម្រុងចុងក្រោយរបស់អ្នក",
+  "settings.lookup_secret.used": "បានប្រើរួច",
+  "settings.lookup_secret.used-at": "បានប្រើនៅ {date}"
 }

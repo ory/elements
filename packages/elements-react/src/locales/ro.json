@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Contul dumneavoastră este gestionat de o organizație. Vă rugăm să vă autentificați folosind furnizorul SSO al organizației dumneavoastră.",
   "identities.messages.4000047": "Trebuie să acceptați acest lucru pentru a continua.",
   "consent.resources.title": "Această aplicație va accesa aceste servicii în numele dumneavoastră:",
-  "identities.messages.4010012": "Prea multe încercări de autentificare nereușite. Vă rugăm să încercați din nou {retry_at_unix_until_relative}."
+  "identities.messages.4010012": "Prea multe încercări de autentificare nereușite. Vă rugăm să încercați din nou {retry_at_unix_until_relative}.",
+  "identities.messages.1050025": "V-au rămas {remaining_codes} din {total_codes} coduri de recuperare de rezervă.",
+  "login.lookup_secret.reminder.continue": "Continuă",
+  "login.lookup_secret.reminder.generate": "Generează coduri noi",
+  "login.lookup_secret.reminder.title": "Mai aveți puține coduri de recuperare de rezervă",
+  "login.lookup_secret.reminder.title-last": "Acesta a fost ultimul tău cod de recuperare de rezervă",
+  "settings.lookup_secret.used": "Utilizat",
+  "settings.lookup_secret.used-at": "Utilizat la {date}"
 }

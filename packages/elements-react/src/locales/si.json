@@ -273,5 +273,12 @@
   "identities.messages.1010026": "ඔබේ ගිණුම සංවිධානයක් විසින් කළමනාකරණය කරනු ලැබේ. කරුණාකර ඔබේ සංවිධානයේ SSO (Single Sign-On) සේවා සපයන්නා හරහා පුරන්න.",
   "identities.messages.4000047": "ඉදිරියට යාමට ඔබ මෙය පිළිගත යුතුය.",
   "consent.resources.title": "මෙම යෙදුම ඔබ වෙනුවෙන් මෙම සේවාවන් වෙත ප්‍රවේශ වනු ඇත:",
-  "identities.messages.4010012": "පුරනය වීමට ගත් උත්සාහයන් බොහොමයක් අසාර්ථක වී ඇත. කරුණාකර {retry_at_unix_until_relative} නැවත උත්සාහ කරන්න."
+  "identities.messages.4010012": "පුරනය වීමට ගත් උත්සාහයන් බොහොමයක් අසාර්ථක වී ඇත. කරුණාකර {retry_at_unix_until_relative} නැවත උත්සාහ කරන්න.",
+  "identities.messages.1050025": "ඔබට උපස්ථ ප්‍රතිසාධන කේත {total_codes}කින් {remaining_codes}ක් ඉතිරිව ඇත.",
+  "login.lookup_secret.reminder.continue": "ඉදිරියට යන්න",
+  "login.lookup_secret.reminder.generate": "නව කේත සාදන්න",
+  "login.lookup_secret.reminder.title": "ඔබගේ උපස්ථ කේත ඉතිරිව ඇත්තේ ස්වල්පයකි",
+  "login.lookup_secret.reminder.title-last": "ඒ ඔබේ අවසන් උපස්ථ ප්‍රතිසාධන කේතයයි",
+  "settings.lookup_secret.used": "භාවිතා කර ඇත",
+  "settings.lookup_secret.used-at": "{date} දින භාවිතා කර ඇත"
 }

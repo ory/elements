@@ -273,5 +273,12 @@
   "identities.messages.1010026": "ستاسو حساب د یو سازمان لخوا اداره کیږي. مهرباني وکړئ د خپل سازمان د SSO چمتو کونکي په واسطه ننوځئ.",
   "identities.messages.4000047": "تاسو باید دا ومنئ تر څو کار ته دوام ورکړئ.",
   "consent.resources.title": "دا اپلیکیشن به ستاسو په استازیتوب دې خدماتو ته لاسرسی ولري:",
-  "identities.messages.4010012": "د ننوتلو ډېرې ناکامې هڅې شوې دي. مهرباني وکړئ {retry_at_unix_until_relative} بیا هڅه وکړئ."
+  "identities.messages.4010012": "د ننوتلو ډېرې ناکامې هڅې شوې دي. مهرباني وکړئ {retry_at_unix_until_relative} بیا هڅه وکړئ.",
+  "identities.messages.1050025": "ستاسو له {total_codes} بیک اپ بیارغونې کوډونو څخه {remaining_codes} پاتې دي.",
+  "login.lookup_secret.reminder.continue": "دوام ورکړئ",
+  "login.lookup_secret.reminder.generate": "نوي کوډونه جوړ کړئ",
+  "login.lookup_secret.reminder.title": "ستاسو د بیک اپ کوډونه د خلاصېدو په حال کې دي",
+  "login.lookup_secret.reminder.title-last": "دا ستاسو وروستی بیک اپ کوډ و",
+  "settings.lookup_secret.used": "کارول شوی",
+  "settings.lookup_secret.used-at": "په {date} کې کارول شوی"
 }

@@ -273,5 +273,12 @@
   "identities.messages.1010026": "บัญชีของคุณได้รับการจัดการโดยองค์กร โปรดลงชื่อเข้าใช้ผ่านผู้ให้บริการระบบยืนยันตัวตนแบบรวมศูนย์ (SSO) ขององค์กรของคุณ",
   "identities.messages.4000047": "คุณต้องยอมรับข้อกำหนดนี้เพื่อดำเนินการต่อ",
   "consent.resources.title": "แอปพลิเคชันนี้จะเข้าถึงบริการเหล่านี้ในนามของคุณ:",
-  "identities.messages.4010012": "มีการพยายามเข้าสู่ระบบไม่สำเร็จหลายครั้งเกินไป โปรดลองใหม่อีกครั้งในอีก {retry_at_unix_until_relative}"
+  "identities.messages.4010012": "มีการพยายามเข้าสู่ระบบไม่สำเร็จหลายครั้งเกินไป โปรดลองใหม่อีกครั้งในอีก {retry_at_unix_until_relative}",
+  "identities.messages.1050025": "คุณเหลือรหัสการกู้คืนสำรอง {remaining_codes} รหัสจากทั้งหมด {total_codes} รหัส",
+  "login.lookup_secret.reminder.continue": "ดำเนินการต่อ",
+  "login.lookup_secret.reminder.generate": "สร้างรหัสใหม่",
+  "login.lookup_secret.reminder.title": "รหัสสำรองของคุณใกล้หมดแล้ว",
+  "login.lookup_secret.reminder.title-last": "นั่นคือรหัสสำรองรหัสสุดท้ายของคุณ",
+  "settings.lookup_secret.used": "ใช้แล้ว",
+  "settings.lookup_secret.used-at": "ใช้แล้วเมื่อ {date}"
 }

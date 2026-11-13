@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Ο λογαριασμός σας διαχειρίζεται από έναν οργανισμό. Παρακαλούμε συνδεθείτε μέσω του παρόχου SSO του οργανισμού σας.",
   "identities.messages.4000047": "Πρέπει να αποδεχτείτε αυτό για να συνεχίσετε.",
   "consent.resources.title": "Αυτή η εφαρμογή θα αποκτήσει πρόσβαση στις ακόλουθες υπηρεσίες εκ μέρους σας:",
-  "identities.messages.4010012": "Πάρα πολλές αποτυχημένες προσπάθειες σύνδεσης. Παρακαλούμε δοκιμάστε ξανά {retry_at_unix_until_relative}."
+  "identities.messages.4010012": "Πάρα πολλές αποτυχημένες προσπάθειες σύνδεσης. Παρακαλούμε δοκιμάστε ξανά {retry_at_unix_until_relative}.",
+  "identities.messages.1050025": "Σας απομένουν {remaining_codes} από τους {total_codes} εφεδρικούς κωδικούς ανάκτησης.",
+  "login.lookup_secret.reminder.continue": "Συνέχεια",
+  "login.lookup_secret.reminder.generate": "Δημιουργία νέων κωδικών",
+  "login.lookup_secret.reminder.title": "Σας απομένουν λίγοι εφεδρικοί κωδικοί ανάκτησης",
+  "login.lookup_secret.reminder.title-last": "Αυτός ήταν ο τελευταίος εφεδρικός κωδικός σας",
+  "settings.lookup_secret.used": "Χρησιμοποιήθηκε",
+  "settings.lookup_secret.used-at": "Χρησιμοποιήθηκε στις {date}"
 }

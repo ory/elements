@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Hesabınız bir təşkilat tərəfindən idarə olunur. Zəhmət olmasa, təşkilatınızın SSO provayderi ilə daxil olun.",
   "identities.messages.4000047": "Davama keçmək üçün bunu qəbul etməlisiniz.",
   "consent.resources.title": "Bu tətbiq sizin adınızdan bu xidmətlərə giriş əldə edəcək:",
-  "identities.messages.4010012": "Uğursuz giriş cəhdlərinin sayı həddən artıqdır. Zəhmət olmasa, {retry_at_unix_until_relative} yenidən cəhd edin."
+  "identities.messages.4010012": "Uğursuz giriş cəhdlərinin sayı həddən artıqdır. Zəhmət olmasa, {retry_at_unix_until_relative} yenidən cəhd edin.",
+  "identities.messages.1050025": "{total_codes} ehtiyat bərpa kodundan {remaining_codes}-i qalıb.",
+  "login.lookup_secret.reminder.continue": "Davam et",
+  "login.lookup_secret.reminder.generate": "Yeni kodlar yarat",
+  "login.lookup_secret.reminder.title": "Ehtiyat bərpa kodlarınız azalır",
+  "login.lookup_secret.reminder.title-last": "Bu, son ehtiyat bərpa kodunuz idi",
+  "settings.lookup_secret.used": "İstifadə olunub",
+  "settings.lookup_secret.used-at": "{date} tarixində istifadə olunub"
 }

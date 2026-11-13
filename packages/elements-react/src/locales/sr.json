@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Вашим налогом управља организација. Молимо вас да се пријавите преко добављача услуге јединственог пријављивања (SSO) ваше организације.",
   "identities.messages.4000047": "Морате да прихватите ово да бисте наставили.",
   "consent.resources.title": "Ova aplikacija će u vaše ime pristupiti sledećim uslugama:",
-  "identities.messages.4010012": "Превише неуспешних покушаја пријављивања. Молимо покушајте поново {retry_at_unix_until_relative}."
+  "identities.messages.4010012": "Превише неуспешних покушаја пријављивања. Молимо покушајте поново {retry_at_unix_until_relative}.",
+  "identities.messages.1050025": "Preostalo vam je {remaining_codes} od {total_codes} rezervnih kodova za oporavak.",
+  "login.lookup_secret.reminder.continue": "Nastavi",
+  "login.lookup_secret.reminder.generate": "Generiši nove kodove",
+  "login.lookup_secret.reminder.title": "Ponestaje vam rezervnih kodova",
+  "login.lookup_secret.reminder.title-last": "To je bio vaš poslednji rezervni kod za oporavak",
+  "settings.lookup_secret.used": "Искоришћен",
+  "settings.lookup_secret.used-at": "Искоришћен {date}"
 }

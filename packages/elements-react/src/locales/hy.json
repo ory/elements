@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Ձեր հաշիվը կառավարում է կազմակերպությունը: Խնդրում ենք մուտք գործել ձեր կազմակերպության միասնական մուտքի (SSO) ծառայության մատակարարի միջոցով:",
   "identities.messages.4000047": "Դուք պետք է համաձայնեք դրա հետ, որպեսզի շարունակեք:",
   "consent.resources.title": "Այս հավելվածը ձեր անունից հասանելիություն կստանա հետևյալ ծառայություններին՝",
-  "identities.messages.4010012": "Մուտք գործելու անհաջող փորձերը չափազանց շատ են։ Խնդրում ենք կրկին փորձել {retry_at_unix_until_relative}։"
+  "identities.messages.4010012": "Մուտք գործելու անհաջող փորձերը չափազանց շատ են։ Խնդրում ենք կրկին փորձել {retry_at_unix_until_relative}։",
+  "identities.messages.1050025": "Ձեզ մնացել է {total_codes} պահուստային վերականգնման կոդերից {remaining_codes}-ը։",
+  "login.lookup_secret.reminder.continue": "Շարունակել",
+  "login.lookup_secret.reminder.generate": "Ստեղծել նոր կոդեր",
+  "login.lookup_secret.reminder.title": "Ձեր պահուստային կոդերը սպառվում են",
+  "login.lookup_secret.reminder.title-last": "Դա ձեր վերջին պահուստային վերականգնման կոդն էր",
+  "settings.lookup_secret.used": "Օգտագործված",
+  "settings.lookup_secret.used-at": "Օգտագործվել է {date}"
 }

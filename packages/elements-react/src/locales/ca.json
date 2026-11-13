@@ -273,5 +273,12 @@
   "identities.messages.1010026": "El vostre compte està gestionat per una organització. Inicieu la sessió amb el proveïdor d’inici de sessió únic (SSO) de la vostra organització.",
   "identities.messages.4000047": "Heu d’acceptar-ho per continuar.",
   "consent.resources.title": "Aquesta aplicació accedirà a aquests serveis en nom vostre:",
-  "identities.messages.4010012": "Hi ha hagut massa intents d’inici de sessió fallits. Torneu-ho a provar {retry_at_unix_until_relative}."
+  "identities.messages.4010012": "Hi ha hagut massa intents d’inici de sessió fallits. Torneu-ho a provar {retry_at_unix_until_relative}.",
+  "identities.messages.1050025": "Us queden {remaining_codes} de {total_codes} codis de recuperació de còpia de seguretat.",
+  "login.lookup_secret.reminder.continue": "Continua",
+  "login.lookup_secret.reminder.generate": "Generar codis nous",
+  "login.lookup_secret.reminder.title": "Us queden pocs codis de recuperació de còpia de seguretat",
+  "login.lookup_secret.reminder.title-last": "Aquest era el vostre últim codi de recuperació de còpia de seguretat",
+  "settings.lookup_secret.used": "Utilitzat",
+  "settings.lookup_secret.used-at": "Utilitzat el {date}"
 }

@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Su cuenta es gestionada por una organización. Inicie sesión con el proveedor de SSO de su organización.",
   "identities.messages.4000047": "Debe aceptar esto para continuar.",
   "consent.resources.title": "Esta aplicación accederá a estos servicios en tu nombre:",
-  "identities.messages.4010012": "Demasiados intentos de inicio de sesión fallidos. Por favor, inténtelo de nuevo {retry_at_unix_until_relative}."
+  "identities.messages.4010012": "Demasiados intentos de inicio de sesión fallidos. Por favor, inténtelo de nuevo {retry_at_unix_until_relative}.",
+  "identities.messages.1050025": "Le quedan {remaining_codes} de {total_codes} códigos de recuperación de respaldo.",
+  "login.lookup_secret.reminder.continue": "Continuar",
+  "login.lookup_secret.reminder.generate": "Generar nuevos códigos",
+  "login.lookup_secret.reminder.title": "Le quedan pocos códigos de recuperación de respaldo",
+  "login.lookup_secret.reminder.title-last": "Ese era tu último código de recuperación de respaldo",
+  "settings.lookup_secret.used": "Usado",
+  "settings.lookup_secret.used-at": "Usado el {date}"
 }

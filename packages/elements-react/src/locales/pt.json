@@ -273,5 +273,12 @@
   "identities.messages.1010026": "A sua conta é gerida por uma organização. Inicie sessão através do fornecedor SSO da sua organização.",
   "identities.messages.4000047": "Tem de aceitar para continuar.",
   "consent.resources.title": "Este aplicativo acessará estes serviços em seu nome:",
-  "identities.messages.4010012": "Demasiadas tentativas de início de sessão falhadas. Tente novamente {retry_at_unix_until_relative}."
+  "identities.messages.4010012": "Demasiadas tentativas de início de sessão falhadas. Tente novamente {retry_at_unix_until_relative}.",
+  "identities.messages.1050025": "Restam-lhe {remaining_codes} de {total_codes} códigos de recuperação de reserva.",
+  "login.lookup_secret.reminder.continue": "Continuar",
+  "login.lookup_secret.reminder.generate": "Gerar novos códigos",
+  "login.lookup_secret.reminder.title": "Tem poucos códigos de recuperação de backup",
+  "login.lookup_secret.reminder.title-last": "Esse era o seu último código de recuperação de backup",
+  "settings.lookup_secret.used": "Utilizado",
+  "settings.lookup_secret.used-at": "Usado em {date}"
 }

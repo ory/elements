@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Вашиот кориснички профил се управува од организација. Ве молиме, најавете се преку провајдерот за еднократно најавување (SSO) на вашата организација.",
   "identities.messages.4000047": "Морате да го прифатите ова за да продолжите.",
   "consent.resources.title": "Оваа апликација ќе пристапи до овие услуги во ваше име:",
-  "identities.messages.4010012": "Премногу неуспешни обиди за најавување. Ве молиме, обидете се повторно {retry_at_unix_until_relative}."
+  "identities.messages.4010012": "Премногу неуспешни обиди за најавување. Ве молиме, обидете се повторно {retry_at_unix_until_relative}.",
+  "identities.messages.1050025": "Ви преостануваат {remaining_codes} од {total_codes} резервни кодови за обновување.",
+  "login.lookup_secret.reminder.continue": "Продолжи",
+  "login.lookup_secret.reminder.generate": "Генерирај нови кодови",
+  "login.lookup_secret.reminder.title": "Ви преостануваат малку резервни кодови",
+  "login.lookup_secret.reminder.title-last": "Тоа беше вашиот последен резервен код",
+  "settings.lookup_secret.used": "Искористен",
+  "settings.lookup_secret.used-at": "Искористен на {date}"
 }

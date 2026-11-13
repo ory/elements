@@ -273,5 +273,12 @@
   "identities.messages.1010026": "يتم إدارة حسابك من قبل مؤسسة. يرجى تسجيل الدخول باستخدام مزود تسجيل الدخول الموحد (SSO) الخاص بمؤسستك.",
   "identities.messages.4000047": "يجب عليك الموافقة على ذلك للمتابعة.",
   "consent.resources.title": "سيصل هذا التطبيق إلى هذه الخدمات نيابةً عنك:",
-  "identities.messages.4010012": "لقد تجاوزت عدد محاولات تسجيل الدخول الفاشلة المسموح به. يُرجى المحاولة مرة أخرى {retry_at_unix_until_relative}."
+  "identities.messages.4010012": "لقد تجاوزت عدد محاولات تسجيل الدخول الفاشلة المسموح به. يُرجى المحاولة مرة أخرى {retry_at_unix_until_relative}.",
+  "identities.messages.1050025": "تبقّى لديك {remaining_codes} من أصل {total_codes} من رموز الاسترداد الاحتياطية.",
+  "login.lookup_secret.reminder.continue": "متابعة",
+  "login.lookup_secret.reminder.generate": "إنشاء رموز جديدة",
+  "login.lookup_secret.reminder.title": "لم يتبقَّ لديك سوى القليل من رموز الاسترداد الاحتياطية",
+  "login.lookup_secret.reminder.title-last": "كان ذلك آخر رمز استرداد احتياطي لديك",
+  "settings.lookup_secret.used": "مُستخدَم",
+  "settings.lookup_secret.used-at": "استُخدم في {date}"
 }

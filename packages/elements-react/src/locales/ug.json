@@ -273,5 +273,12 @@
   "identities.messages.1010026": "ھېساباتىڭىزنى بىر تەشكىلات باشقۇرىدۇ. مېھربان بولۇپ، تەشكىلاتىڭىزنىڭ SSO تەمىنلىگۈچىسى ئارقىلىق كىرىڭ.",
   "identities.messages.4000047": "داۋام قىلىش ئۈچۈن بۇنى قوبۇل قىلىشىڭىز كېرەك.",
   "consent.resources.title": "بۇ ئەپ سىزگە ۋاكالىتەن تۆۋەندىكى مۇلازىمەتلەرنى ئىشلىتىدۇ:",
-  "identities.messages.4010012": "كىرىش سىنىقىڭىز كۆپ قېتىم مەغلۇپ بولدى. {retry_at_unix_until_relative} قايتا سىناڭ."
+  "identities.messages.4010012": "كىرىش سىنىقىڭىز كۆپ قېتىم مەغلۇپ بولدى. {retry_at_unix_until_relative} قايتا سىناڭ.",
+  "identities.messages.1050025": "سىزدە {total_codes} زاپاس ئەسلىگە كەلتۈرۈش كودىنىڭ {remaining_codes} سى قالدى.",
+  "login.lookup_secret.reminder.continue": "داۋاملاشتۇرۇش",
+  "login.lookup_secret.reminder.generate": "يېڭى كودلارنى ھاسىل قىلىش",
+  "login.lookup_secret.reminder.title": "زاپاس كودلىرىڭىز ئاز قالدى",
+  "login.lookup_secret.reminder.title-last": "بۇ سىزنىڭ ئەڭ ئاخىرقى زاپاس ئەسلىگە كەلتۈرۈش كودىڭىز ئىدى",
+  "settings.lookup_secret.used": "ئىشلىتىلگەن",
+  "settings.lookup_secret.used-at": "{date} دا ئىشلىتىلگەن"
 }

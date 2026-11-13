@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Vaš račun upravlja organizacija. Prijavite se s ponudnikom enotne prijave (SSO) vaše organizacije.",
   "identities.messages.4000047": "To, da boste lahko nadaljevali, morate s tem soglasiti.",
   "consent.resources.title": "Ta aplikacija bo v vašem imenu dostopala do naslednjih storitev:",
-  "identities.messages.4010012": "Preveč neuspelih poskusov prijave. Poskusite znova {retry_at_unix_until_relative}."
+  "identities.messages.4010012": "Preveč neuspelih poskusov prijave. Poskusite znova {retry_at_unix_until_relative}.",
+  "identities.messages.1050025": "Na voljo imate še {remaining_codes} od {total_codes} varnostnih kod za obnovitev.",
+  "login.lookup_secret.reminder.continue": "Nadaljuj",
+  "login.lookup_secret.reminder.generate": "Ustvari nove kode",
+  "login.lookup_secret.reminder.title": "Zmanjkuje vam varnostnih kod za obnovitev",
+  "login.lookup_secret.reminder.title-last": "To je bila vaša zadnja rezervna koda za obnovitev",
+  "settings.lookup_secret.used": "Uporabljeno",
+  "settings.lookup_secret.used-at": "Uporabljeno {date}"
 }

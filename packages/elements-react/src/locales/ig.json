@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Otu na-elekọta akaụntụ gị. Biko jiri onye na-enye ọrụ SSO nke otu gị banye.",
   "identities.messages.4000047": "Ị ga-ekwe ka ị gaa n'ihu.",
   "consent.resources.title": "Ngwa a ga-eji ọrụ ndị a n'aha gị:",
-  "identities.messages.4010012": "Ị nwara ịbanye ọtụtụ ugboro mana ọ gara n’ihu daa. Biko gbalịa ọzọ {retry_at_unix_until_relative}."
+  "identities.messages.4010012": "Ị nwara ịbanye ọtụtụ ugboro mana ọ gara n’ihu daa. Biko gbalịa ọzọ {retry_at_unix_until_relative}.",
+  "identities.messages.1050025": "Ị ka nwere {remaining_codes} n'ime {total_codes} koodu mweghachi ndabere fọdụrụ.",
+  "login.lookup_secret.reminder.continue": "Gaa n'ihu",
+  "login.lookup_secret.reminder.generate": "Mepụta koodu ọhụrụ",
+  "login.lookup_secret.reminder.title": "Koodu ndabere gị na-agwụ agwụ",
+  "login.lookup_secret.reminder.title-last": "Nke ahụ bụ koodu ndabere ikpeazụ gị",
+  "settings.lookup_secret.used": "Ejirila ya",
+  "settings.lookup_secret.used-at": "Ejiri ya na {date}"
 }

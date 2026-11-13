@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Ihr Konto wird von einer Organisation verwaltet. Bitte melden Sie sich über den SSO-Anbieter Ihrer Organisation an.",
   "identities.messages.4000047": "Sie müssen dies akzeptieren, um fortzufahren.",
   "consent.resources.title": "Diese Anwendung wird in Ihrem Namen auf folgende Dienste zugreifen:",
-  "identities.messages.4010012": "Zu viele fehlgeschlagene Anmeldeversuche. Bitte versuchen Sie es {retry_at_unix_until_relative} erneut."
+  "identities.messages.4010012": "Zu viele fehlgeschlagene Anmeldeversuche. Bitte versuchen Sie es {retry_at_unix_until_relative} erneut.",
+  "identities.messages.1050025": "Sie haben noch {remaining_codes} von {total_codes} Backup-Wiederherstellungscodes übrig.",
+  "login.lookup_secret.reminder.continue": "Weiter",
+  "login.lookup_secret.reminder.generate": "Neue Codes generieren",
+  "login.lookup_secret.reminder.title": "Ihre Backup-Wiederherstellungscodes werden knapp",
+  "login.lookup_secret.reminder.title-last": "Das war Ihr letzter Backup-Wiederherstellungscode",
+  "settings.lookup_secret.used": "Verwendet",
+  "settings.lookup_secret.used-at": "Verwendet am {date}"
 }

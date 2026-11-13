@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Asusunka na karkashin kulawar wata kungiya. Da fatan za a shiga ta amfani da mai ba da sabis na SSO na kungiyarka.",
   "identities.messages.4000047": "Dole ne ku amince da wannan don ku ci gaba.",
   "consent.resources.title": "Wannan manhaja za ta yi amfani da waɗannan ayyuka a madadinka:",
-  "identities.messages.4010012": "An yi ƙoƙarin shiga da bai yi nasara ba sau da yawa. Da fatan za a sake gwadawa {retry_at_unix_until_relative}."
+  "identities.messages.4010012": "An yi ƙoƙarin shiga da bai yi nasara ba sau da yawa. Da fatan za a sake gwadawa {retry_at_unix_until_relative}.",
+  "identities.messages.1050025": "Kana da sauran lambobin dawo da baya {remaining_codes} cikin {total_codes}.",
+  "login.lookup_secret.reminder.continue": "Ci gaba",
+  "login.lookup_secret.reminder.generate": "Ƙirƙiri sabbin lambobi",
+  "login.lookup_secret.reminder.title": "Lambobin ajiyarka na dawo da asusu sun kusa ƙarewa",
+  "login.lookup_secret.reminder.title-last": "Wannan ita ce lambar dawo da asusunka ta ƙarshe",
+  "settings.lookup_secret.used": "An yi amfani da shi",
+  "settings.lookup_secret.used-at": "An yi amfani da shi {date}"
 }

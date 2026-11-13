@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Il tuo account è gestito da un’organizzazione. Accedi utilizzando il provider SSO della tua organizzazione.",
   "identities.messages.4000047": "È necessario accettare questa condizione per poter proseguire.",
   "consent.resources.title": "Questa applicazione accederà ai seguenti servizi per tuo conto:",
-  "identities.messages.4010012": "Troppi tentativi di accesso non riusciti. Riprova {retry_at_unix_until_relative}."
+  "identities.messages.4010012": "Troppi tentativi di accesso non riusciti. Riprova {retry_at_unix_until_relative}.",
+  "identities.messages.1050025": "Ti rimangono {remaining_codes} codici di recupero di backup su {total_codes}.",
+  "login.lookup_secret.reminder.continue": "Continua",
+  "login.lookup_secret.reminder.generate": "Genera nuovi codici",
+  "login.lookup_secret.reminder.title": "Ti rimangono pochi codici di recupero",
+  "login.lookup_secret.reminder.title-last": "Era il tuo ultimo codice di recupero di backup",
+  "settings.lookup_secret.used": "Utilizzato",
+  "settings.lookup_secret.used-at": "Utilizzato il {date}"
 }

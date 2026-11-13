@@ -273,5 +273,12 @@
   "identities.messages.1010026": "ನಿಮ್ಮ ಖಾತೆಯನ್ನು ಸಂಸ್ಥೆಯೊಂದು ನಿರ್ವಹಿಸುತ್ತದೆ. ದಯವಿಟ್ಟು ನಿಮ್ಮ ಸಂಸ್ಥೆಯ ಸಿಂಗಲ್ ಸೈನ್-ಆನ್ (SSO) ಒದಗಿಸುವವರ ಮೂಲಕ ಸೈನ್ ಇನ್ ಮಾಡಿ.",
   "identities.messages.4000047": "ಮುಂದುವರಿಯಲು ನೀವು ಇದನ್ನು ಒಪ್ಪಿಕೊಳ್ಳಬೇಕು.",
   "consent.resources.title": "ಈ ಅಪ್ಲಿಕೇಶನ್ ನಿಮ್ಮ ಪರವಾಗಿ ಈ ಸೇವೆಗಳನ್ನು ಪ್ರವೇಶಿಸುತ್ತದೆ:",
-  "identities.messages.4010012": "ಲಾಗಿನ್ ಮಾಡಲು ಹಲವು ಬಾರಿ ಪ್ರಯತ್ನಿಸಿದರೂ ವಿಫಲವಾಗಿದೆ. ದಯವಿಟ್ಟು {retry_at_unix_until_relative} ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+  "identities.messages.4010012": "ಲಾಗಿನ್ ಮಾಡಲು ಹಲವು ಬಾರಿ ಪ್ರಯತ್ನಿಸಿದರೂ ವಿಫಲವಾಗಿದೆ. ದಯವಿಟ್ಟು {retry_at_unix_until_relative} ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+  "identities.messages.1050025": "ನಿಮ್ಮ {total_codes} ಬ್ಯಾಕಪ್ ಮರುಪಡೆಯುವಿಕೆ ಕೋಡ್‌ಗಳಲ್ಲಿ {remaining_codes} ಕೋಡ್‌ಗಳು ಉಳಿದಿವೆ.",
+  "login.lookup_secret.reminder.continue": "ಮುಂದುವರಿಸಿ",
+  "login.lookup_secret.reminder.generate": "ಹೊಸ ಕೋಡ್‌ಗಳನ್ನು ರಚಿಸಿ",
+  "login.lookup_secret.reminder.title": "ನಿಮ್ಮ ಬ್ಯಾಕಪ್ ಕೋಡ್‌ಗಳು ಮುಗಿಯುತ್ತಿವೆ",
+  "login.lookup_secret.reminder.title-last": "ಅದು ನಿಮ್ಮ ಕೊನೆಯ ಬ್ಯಾಕಪ್ ಕೋಡ್ ಆಗಿತ್ತು",
+  "settings.lookup_secret.used": "ಬಳಸಲಾಗಿದೆ",
+  "settings.lookup_secret.used-at": "{date} ರಂದು ಬಳಸಲಾಗಿದೆ"
 }

@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Вашым акаўнтам кіруе арганізацыя. Калі ласка, увайдзіце праз правайдэра адзінай сістэмы ўваходу (SSO) вашай арганізацыі.",
   "identities.messages.4000047": "Вы павінны пацвердзіць гэта, каб працягнуць.",
   "consent.resources.title": "Гэта праграма атрымае доступ да гэтых сэрвісаў ад вашага імя:",
-  "identities.messages.4010012": "Занадта шмат няўдалых спроб уваходу. Калі ласка, паспрабуйце яшчэ раз {retry_at_unix_until_relative}."
+  "identities.messages.4010012": "Занадта шмат няўдалых спроб уваходу. Калі ласка, паспрабуйце яшчэ раз {retry_at_unix_until_relative}.",
+  "identities.messages.1050025": "У вас засталося {remaining_codes} з {total_codes} рэзервовых кодаў аднаўлення.",
+  "login.lookup_secret.reminder.continue": "Працягнуць",
+  "login.lookup_secret.reminder.generate": "Стварыць новыя коды",
+  "login.lookup_secret.reminder.title": "У вас засталося мала рэзервовых кодаў",
+  "login.lookup_secret.reminder.title-last": "Гэта быў ваш апошні рэзервовы код",
+  "settings.lookup_secret.used": "Выкарыстаны",
+  "settings.lookup_secret.used-at": "Выкарыстаны {date}"
 }

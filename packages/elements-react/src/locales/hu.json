@@ -273,5 +273,12 @@
   "identities.messages.1010026": "A felhasználói fiókját egy szervezet kezeli. Kérjük, jelentkezzen be a szervezete egyszeri bejelentkezési (SSO) szolgáltatóján keresztül.",
   "identities.messages.4000047": "A folytatáshoz ezt el kell fogadnia.",
   "consent.resources.title": "Ez az alkalmazás az Ön nevében fog hozzáférni ezekhez a szolgáltatásokhoz:",
-  "identities.messages.4010012": "Túl sok sikertelen bejelentkezési kísérlet történt. Kérjük, próbálja meg újra {retry_at_unix_until_relative}."
+  "identities.messages.4010012": "Túl sok sikertelen bejelentkezési kísérlet történt. Kérjük, próbálja meg újra {retry_at_unix_until_relative}.",
+  "identities.messages.1050025": "A(z) {total_codes} biztonsági mentési helyreállítási kódból {remaining_codes} maradt.",
+  "login.lookup_secret.reminder.continue": "Folytatás",
+  "login.lookup_secret.reminder.generate": "Új kódok létrehozása",
+  "login.lookup_secret.reminder.title": "Kevés biztonsági helyreállítási kódja maradt",
+  "login.lookup_secret.reminder.title-last": "Ez volt az utolsó tartalék helyreállítási kódja",
+  "settings.lookup_secret.used": "Felhasználva",
+  "settings.lookup_secret.used-at": "Felhasználva: {date}"
 }

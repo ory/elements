@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Akaun anda diurus oleh sebuah organisasi. Sila log masuk menggunakan penyedia SSO organisasi anda.",
   "identities.messages.4000047": "Anda mesti bersetuju dengan ini untuk meneruskan.",
   "consent.resources.title": "Aplikasi ini akan mengakses perkhidmatan ini bagi pihak anda:",
-  "identities.messages.4010012": "Terlalu banyak percubaan log masuk yang gagal. Sila cuba lagi {retry_at_unix_until_relative}."
+  "identities.messages.4010012": "Terlalu banyak percubaan log masuk yang gagal. Sila cuba lagi {retry_at_unix_until_relative}.",
+  "identities.messages.1050025": "Anda masih mempunyai {remaining_codes} daripada {total_codes} kod pemulihan sandaran.",
+  "login.lookup_secret.reminder.continue": "Teruskan",
+  "login.lookup_secret.reminder.generate": "Jana kod baharu",
+  "login.lookup_secret.reminder.title": "Kod sandaran anda hampir habis",
+  "login.lookup_secret.reminder.title-last": "Itu kod pemulihan sandaran terakhir anda",
+  "settings.lookup_secret.used": "Telah digunakan",
+  "settings.lookup_secret.used-at": "Digunakan pada {date}"
 }

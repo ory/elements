@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Wo akawnt no, kuw bi na ɛhwɛ so. Yɛsrɛ wo, fa wo kuw no SSO so hyɛn mu.",
   "identities.messages.4000047": "Ɛsɛ sɛ wogye eyi to mu ansa na woakɔ so.",
   "consent.resources.title": "Aplikehyɛn yi bɛfa wo ananmu akɔ saa dwumadi ahorow yi so:",
-  "identities.messages.4010012": "Woabɔ mmɔden sɛ wobɛkɔ wo akontaabu mu mpɛn pii nanso antumi anyɛ yiye. Yɛsrɛ wo san yɛ bio {retry_at_unix_until_relative}."
+  "identities.messages.4010012": "Woabɔ mmɔden sɛ wobɛkɔ wo akontaabu mu mpɛn pii nanso antumi anyɛ yiye. Yɛsrɛ wo san yɛ bio {retry_at_unix_until_relative}.",
+  "identities.messages.1050025": "Wo backup recovery codes {total_codes} no mu, {remaining_codes} na aka wo.",
+  "login.lookup_secret.reminder.continue": "Kɔ so",
+  "login.lookup_secret.reminder.generate": "Yɛ koodu foforo",
+  "login.lookup_secret.reminder.title": "Wo backup koodu reyɛ asa",
+  "login.lookup_secret.reminder.title-last": "Ɛno ne wo backup koodu a etwa to",
+  "settings.lookup_secret.used": "Wɔde adi dwuma",
+  "settings.lookup_secret.used-at": "Wɔde dii dwuma {date}"
 }

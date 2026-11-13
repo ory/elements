@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Вашият акаунт се управлява от организация. Моля, влезте чрез SSO доставчика на вашата организация.",
   "identities.messages.4000047": "Трябва да приемете това, за да продължите.",
   "consent.resources.title": "Това приложение ще има достъп до следните услуги от ваше име:",
-  "identities.messages.4010012": "Твърде много неуспешни опити за вход. Моля, опитайте отново {retry_at_unix_until_relative}."
+  "identities.messages.4010012": "Твърде много неуспешни опити за вход. Моля, опитайте отново {retry_at_unix_until_relative}.",
+  "identities.messages.1050025": "Остават ви {remaining_codes} от {total_codes} резервни кодове за възстановяване.",
+  "login.lookup_secret.reminder.continue": "Продължи",
+  "login.lookup_secret.reminder.generate": "Генериране на нови кодове",
+  "login.lookup_secret.reminder.title": "Остават ви малко резервни кодове",
+  "login.lookup_secret.reminder.title-last": "Това беше последният ви резервен код за възстановяване",
+  "settings.lookup_secret.used": "Използван",
+  "settings.lookup_secret.used-at": "Използван на {date}"
 }

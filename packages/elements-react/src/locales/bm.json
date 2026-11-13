@@ -273,5 +273,12 @@
   "identities.messages.1010026": "I ka jate bɛ tɔn dɔ bolo. I ka don ni i ka tɔn ka SSO baarakɛla ye.",
   "identities.messages.4000047": "I ka kan ka sɔn nin ma walasa ka taa ɲɛ.",
   "consent.resources.title": "Nin porogaramu bɛna se ka nin baaraw sɔrɔ i tɔgɔ la:",
-  "identities.messages.4010012": "I ye i ka donni kɔrɔbɔ siɲɛ caman, nka olu ma ɲɛ. I ka segin k'a lajɛ {retry_at_unix_until_relative}."
+  "identities.messages.4010012": "I ye i ka donni kɔrɔbɔ siɲɛ caman, nka olu ma ɲɛ. I ka segin k'a lajɛ {retry_at_unix_until_relative}.",
+  "identities.messages.1050025": "Kope seginni kode {remaining_codes} bɛ i bolo hali bi, {total_codes} kɔnɔ.",
+  "login.lookup_secret.reminder.continue": "Taa fɛ",
+  "login.lookup_secret.reminder.generate": "Kode kura(w) labɔ",
+  "login.lookup_secret.reminder.title": "I ka kope kodew dɔɔnin dɔrɔn de tɔlen bɛ i bolo",
+  "login.lookup_secret.reminder.title-last": "O tun ye i ka kope seginni kode laban ye",
+  "settings.lookup_secret.used": "Kɛlen baara la",
+  "settings.lookup_secret.used-at": "Kɛlen baara la {date}"
 }

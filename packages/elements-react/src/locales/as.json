@@ -273,5 +273,12 @@
   "identities.messages.1010026": "আপোনাৰ একাউণ্টটো এটা সংস্থাৰ দ্বাৰা পৰিচালিত হয়। অনুগ্ৰহ কৰি আপোনাৰ সংস্থাৰ এছএছও (SSO) প্ৰদানকাৰী ব্যৱহাৰ কৰি ছাইন ইন কৰক।",
   "identities.messages.4000047": "এইটো স্বীকাৰ কৰিবলৈ হ’লেহে আপুনি আগুৱাই যাব পাৰিব।",
   "consent.resources.title": "এই এপ্লিকেশ্বনে আপোনাৰ হৈ এই সেৱাসমূহ ব্যৱহাৰ কৰিব:",
-  "identities.messages.4010012": "লগইন কৰাৰ বহুতো চেষ্টা বিফল হৈছে। অনুগ্ৰহ কৰি {retry_at_unix_until_relative} পুনৰ চেষ্টা কৰক।"
+  "identities.messages.4010012": "লগইন কৰাৰ বহুতো চেষ্টা বিফল হৈছে। অনুগ্ৰহ কৰি {retry_at_unix_until_relative} পুনৰ চেষ্টা কৰক।",
+  "identities.messages.1050025": "আপোনাৰ {total_codes}টা বেকআপ পুনৰুদ্ধাৰ ক'ডৰ ভিতৰত {remaining_codes}টা বাকী আছে।",
+  "login.lookup_secret.reminder.continue": "অব্যাহত ৰাখক",
+  "login.lookup_secret.reminder.generate": "নতুন ক'ড সৃষ্টি কৰক",
+  "login.lookup_secret.reminder.title": "আপোনাৰ বেকআপ ক'ড কমি আহিছে",
+  "login.lookup_secret.reminder.title-last": "সেয়া আপোনাৰ শেষ বেকআপ ক'ড আছিল",
+  "settings.lookup_secret.used": "ব্যৱহৃত",
+  "settings.lookup_secret.used-at": "{date}ত ব্যৱহৃত"
 }

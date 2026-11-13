@@ -273,5 +273,12 @@
   "identities.messages.1010026": "حساب کاربری شما توسط یک سازمان مدیریت می‌شود. لطفاً با استفاده از ارائه‌دهنده ورود یکپارچه (SSO) سازمان خود وارد شوید.",
   "identities.messages.4000047": "برای ادامه، باید این موضوع را بپذیرید.",
   "consent.resources.title": "این برنامه از طرف شما به این سرویس‌ها دسترسی خواهد داشت:",
-  "identities.messages.4010012": "تعداد تلاش‌های ناموفق برای ورود بیش از حد مجاز است. لطفاً {retry_at_unix_until_relative} دوباره تلاش کنید."
+  "identities.messages.4010012": "تعداد تلاش‌های ناموفق برای ورود بیش از حد مجاز است. لطفاً {retry_at_unix_until_relative} دوباره تلاش کنید.",
+  "identities.messages.1050025": "از {total_codes} کد بازیابی پشتیبان، {remaining_codes} کد برایتان باقی مانده است.",
+  "login.lookup_secret.reminder.continue": "ادامه",
+  "login.lookup_secret.reminder.generate": "ایجاد کدهای جدید",
+  "login.lookup_secret.reminder.title": "کدهای بازیابی پشتیبان‌تان رو به اتمام است",
+  "login.lookup_secret.reminder.title-last": "آن آخرین کد بازیابی پشتیبان شما بود",
+  "settings.lookup_secret.used": "استفاده‌شده",
+  "settings.lookup_secret.used-at": "استفاده‌شده در {date}"
 }

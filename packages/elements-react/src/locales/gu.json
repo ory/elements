@@ -273,5 +273,12 @@
   "identities.messages.1010026": "તમારા ખાતાનું સંચાલન એક સંસ્થા દ્વારા કરવામાં આવે છે. કૃપા કરીને તમારી સંસ્થાના સિંગલ સાઇન-ઓન (SSO) પ્રદાતા વડે સાઇન ઇન કરો.",
   "identities.messages.4000047": "આગળ વધવા માટે તમારે આ સ્વીકારવું પડશે.",
   "consent.resources.title": "આ એપ્લિકેશન તમારા વતી આ સેવાઓનો ઉપયોગ કરશે:",
-  "identities.messages.4010012": "લૉગિનના ઘણા પ્રયાસો નિષ્ફળ ગયા છે. કૃપા કરીને {retry_at_unix_until_relative} ફરી પ્રયાસ કરો."
+  "identities.messages.4010012": "લૉગિનના ઘણા પ્રયાસો નિષ્ફળ ગયા છે. કૃપા કરીને {retry_at_unix_until_relative} ફરી પ્રયાસ કરો.",
+  "identities.messages.1050025": "તમારા {total_codes} બેકઅપ પુનઃપ્રાપ્તિ કોડ્સમાંથી {remaining_codes} બાકી છે.",
+  "login.lookup_secret.reminder.continue": "ચાલુ રાખો",
+  "login.lookup_secret.reminder.generate": "નવા કોડ્સ બનાવો",
+  "login.lookup_secret.reminder.title": "તમારા બેકઅપ કોડ્સ ઓછા બચ્યા છે",
+  "login.lookup_secret.reminder.title-last": "એ તમારો છેલ્લો બેકઅપ કોડ હતો",
+  "settings.lookup_secret.used": "વપરાયેલ",
+  "settings.lookup_secret.used-at": "{date}ના રોજ વપરાયેલ"
 }

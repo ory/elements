@@ -273,5 +273,12 @@
   "identities.messages.1010026": "თქვენს ანგარიშს მართავს ორგანიზაცია. გთხოვთ, შეხვიდეთ თქვენი ორგანიზაციის ერთიანი შესვლის (SSO) პროვაიდერის მეშვეობით.",
   "identities.messages.4000047": "იმისათვის, რომ პროცესი გააგრძელოთ, უნდა დაეთანხმოთ ამ პირობას.",
   "consent.resources.title": "ამ აპლიკაციას თქვენი სახელით ექნება წვდომა შემდეგ სერვისებზე:",
-  "identities.messages.4010012": "სისტემაში შესვლის ძალიან ბევრი წარუმატებელი მცდელობა იყო. გთხოვთ, სცადოთ ხელახლა {retry_at_unix_until_relative}."
+  "identities.messages.4010012": "სისტემაში შესვლის ძალიან ბევრი წარუმატებელი მცდელობა იყო. გთხოვთ, სცადოთ ხელახლა {retry_at_unix_until_relative}.",
+  "identities.messages.1050025": "თქვენ დაგრჩათ {remaining_codes} სარეზერვო აღდგენის კოდი {total_codes}-დან.",
+  "login.lookup_secret.reminder.continue": "გაგრძელება",
+  "login.lookup_secret.reminder.generate": "ახალი კოდების გენერირება",
+  "login.lookup_secret.reminder.title": "სარეზერვო კოდები გითავდებათ",
+  "login.lookup_secret.reminder.title-last": "ეს თქვენი ბოლო სარეზერვო აღდგენის კოდი იყო",
+  "settings.lookup_secret.used": "გამოყენებულია",
+  "settings.lookup_secret.used-at": "გამოყენებულია {date}"
 }

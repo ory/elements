@@ -273,5 +273,12 @@
   "identities.messages.1010026": "החשבון שלך מנוהל על ידי ארגון. אנא היכנס באמצעות ספק ה-SSO של הארגון שלך.",
   "identities.messages.4000047": "עליך לאשר זאת כדי להמשיך.",
   "consent.resources.title": "אפליקציה זו תיגש לשירותים האלה בשמך:",
-  "identities.messages.4010012": "בוצעו יותר מדי ניסיונות התחברות כושלים. נא לנסות שוב {retry_at_unix_until_relative}."
+  "identities.messages.4010012": "בוצעו יותר מדי ניסיונות התחברות כושלים. נא לנסות שוב {retry_at_unix_until_relative}.",
+  "identities.messages.1050025": "נותרו לך {remaining_codes} מתוך {total_codes} קודי שחזור גיבוי.",
+  "login.lookup_secret.reminder.continue": "המשך",
+  "login.lookup_secret.reminder.generate": "יצירת קודים חדשים",
+  "login.lookup_secret.reminder.title": "נותרו לך מעט קודי גיבוי",
+  "login.lookup_secret.reminder.title-last": "זה היה קוד השחזור האחרון שלך לגיבוי",
+  "settings.lookup_secret.used": "נעשה בו שימוש",
+  "settings.lookup_secret.used-at": "נעשה בו שימוש ב-{date}"
 }

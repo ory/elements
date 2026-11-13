@@ -273,5 +273,12 @@
   "identities.messages.1010026": "तुमच्या खात्याचे व्यवस्थापन एका संस्थेद्वारे केले जाते. कृपया तुमच्या संस्थेच्या ‘सिंगल साइन-ऑन’ (SSO) पुरवठादाराद्वारे साइन इन करा.",
   "identities.messages.4000047": "पुढे जाण्यासाठी तुम्हाला हे मान्य करावे लागेल.",
   "consent.resources.title": "हे ॲप्लिकेशन तुमच्या वतीने या सेवांमध्ये प्रवेश करेल:",
-  "identities.messages.4010012": "लॉगिन करण्याचे खूप प्रयत्न अयशस्वी झाले आहेत. कृपया {retry_at_unix_until_relative} पुन्हा प्रयत्न करा."
+  "identities.messages.4010012": "लॉगिन करण्याचे खूप प्रयत्न अयशस्वी झाले आहेत. कृपया {retry_at_unix_until_relative} पुन्हा प्रयत्न करा.",
+  "identities.messages.1050025": "आपल्या {total_codes} राखीव पुनर्प्राप्ती कोडपैकी {remaining_codes} कोड शिल्लक आहेत.",
+  "login.lookup_secret.reminder.continue": "पुढे जा",
+  "login.lookup_secret.reminder.generate": "नवीन कोड तयार करा",
+  "login.lookup_secret.reminder.title": "तुमचे राखीव पुनर्प्राप्ती कोड कमी उरले आहेत",
+  "login.lookup_secret.reminder.title-last": "तो तुमचा शेवटचा बॅकअप कोड होता",
+  "settings.lookup_secret.used": "वापरलेले",
+  "settings.lookup_secret.used-at": "{date} रोजी वापरला"
 }

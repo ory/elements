@@ -273,5 +273,12 @@
   "identities.messages.1010026": "നിങ്ങളുടെ അക്കൗണ്ട് ഒരു സ്ഥാപനമാണ് നിയന്ത്രിക്കുന്നത്. ദയവായി നിങ്ങളുടെ സ്ഥാപനത്തിന്റെ സിംഗിൾ സൈൻ-ഓൺ (SSO) സേവനദാതാവ് ഉപയോഗിച്ച് സൈൻ ഇൻ ചെയ്യുക.",
   "identities.messages.4000047": "തുടരാൻ നിങ്ങൾ ഇത് അംഗീകരിക്കണം.",
   "consent.resources.title": "ഈ ആപ്ലിക്കേഷൻ നിങ്ങൾക്കുവേണ്ടി ഈ സേവനങ്ങൾ ആക്സസ് ചെയ്യും:",
-  "identities.messages.4010012": "ലോഗിൻ ചെയ്യാനുള്ള നിരവധി ശ്രമങ്ങൾ പരാജയപ്പെട്ടു. ദയവായി {retry_at_unix_until_relative} വീണ്ടും ശ്രമിക്കുക."
+  "identities.messages.4010012": "ലോഗിൻ ചെയ്യാനുള്ള നിരവധി ശ്രമങ്ങൾ പരാജയപ്പെട്ടു. ദയവായി {retry_at_unix_until_relative} വീണ്ടും ശ്രമിക്കുക.",
+  "identities.messages.1050025": "നിങ്ങളുടെ {total_codes} ബാക്കപ്പ് റിക്കവറി കോഡുകളിൽ {remaining_codes} എണ്ണം ശേഷിക്കുന്നു.",
+  "login.lookup_secret.reminder.continue": "തുടരുക",
+  "login.lookup_secret.reminder.generate": "പുതിയ കോഡുകൾ സൃഷ്ടിക്കുക",
+  "login.lookup_secret.reminder.title": "നിങ്ങളുടെ ബാക്കപ്പ് റിക്കവറി കോഡുകൾ തീരാറായി",
+  "login.lookup_secret.reminder.title-last": "അത് നിങ്ങളുടെ അവസാനത്തെ ബാക്കപ്പ് കോഡായിരുന്നു",
+  "settings.lookup_secret.used": "ഉപയോഗിച്ചു",
+  "settings.lookup_secret.used-at": "{date}-ന് ഉപയോഗിച്ചു"
 }

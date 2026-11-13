@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Аккаунтыңызды ұйым басқарады. Ұйымыңыздың бір реттік кіру (SSO) провайдері арқылы кіріңіз.",
   "identities.messages.4000047": "Жалғастыру үшін осыған келісуіңіз керек.",
   "consent.resources.title": "Бұл қолданба сіздің атыңыздан мына қызметтерге қол жеткізеді:",
-  "identities.messages.4010012": "Жүйеге кіру әрекеттері тым көп рет сәтсіз аяқталды. {retry_at_unix_until_relative} қайта көріңіз."
+  "identities.messages.4010012": "Жүйеге кіру әрекеттері тым көп рет сәтсіз аяқталды. {retry_at_unix_until_relative} қайта көріңіз.",
+  "identities.messages.1050025": "{total_codes} сақтық қалпына келтіру кодының {remaining_codes}-і қалды.",
+  "login.lookup_secret.reminder.continue": "Жалғастыру",
+  "login.lookup_secret.reminder.generate": "Жаңа кодтар жасау",
+  "login.lookup_secret.reminder.title": "Сақтық кодтарыңыз аз қалды",
+  "login.lookup_secret.reminder.title-last": "Бұл сіздің соңғы сақтық қалпына келтіру кодыңыз еді",
+  "settings.lookup_secret.used": "Пайдаланылған",
+  "settings.lookup_secret.used-at": "{date} күні пайдаланылды"
 }

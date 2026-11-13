@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Akun anjeun diatur ku hiji organisasi. Mangga lebet nganggo panyadia SSO organisasi anjeun.",
   "identities.messages.4000047": "Anjeun kedah narima ieu kanggo diteraskeun.",
   "consent.resources.title": "Aplikasi ieu bakal ngaksés jasa-jasa ieu atas nami anjeun:",
-  "identities.messages.4010012": "Usaha asup anu gagal geus loba teuing. Mangga cobian deui {retry_at_unix_until_relative}."
+  "identities.messages.4010012": "Usaha asup anu gagal geus loba teuing. Mangga cobian deui {retry_at_unix_until_relative}.",
+  "identities.messages.1050025": "Anjeun masih gaduh {remaining_codes} tina {total_codes} kode pamulihan cadangan.",
+  "login.lookup_secret.reminder.continue": "Teraskeun",
+  "login.lookup_secret.reminder.generate": "Jieun kode anyar",
+  "login.lookup_secret.reminder.title": "Kode cadangan anjeun kari saeutik",
+  "login.lookup_secret.reminder.title-last": "Éta kode pamulihan cadangan anjeun anu pangahirna",
+  "settings.lookup_secret.used": "Geus dianggo",
+  "settings.lookup_secret.used-at": "Dianggo {date}"
 }

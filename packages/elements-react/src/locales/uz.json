@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Akkauntingizni tashkilot boshqaradi. Iltimos, tashkilotingizning bitta kirish nuqtasi (SSO) provayderi orqali kiring.",
   "identities.messages.4000047": "Davom etish uchun buni tasdiqlashingiz kerak.",
   "consent.resources.title": "Bu ilova sizning nomingizdan quyidagi xizmatlardan foydalanadi:",
-  "identities.messages.4010012": "Tizimga kirishga juda ko‘p muvaffaqiyatsiz urinish bo‘ldi. Iltimos, {retry_at_unix_until_relative} qayta urinib ko‘ring."
+  "identities.messages.4010012": "Tizimga kirishga juda ko‘p muvaffaqiyatsiz urinish bo‘ldi. Iltimos, {retry_at_unix_until_relative} qayta urinib ko‘ring.",
+  "identities.messages.1050025": "Sizda {total_codes} ta zaxira tiklash kodidan {remaining_codes} tasi qoldi.",
+  "login.lookup_secret.reminder.continue": "Davom etish",
+  "login.lookup_secret.reminder.generate": "Yangi kodlar yaratish",
+  "login.lookup_secret.reminder.title": "Zaxira tiklash kodlaringiz kamayib qoldi",
+  "login.lookup_secret.reminder.title-last": "Bu sizning oxirgi zaxira tiklash kodingiz edi",
+  "settings.lookup_secret.used": "Ishlatilgan",
+  "settings.lookup_secret.used-at": "{date} da ishlatilgan"
 }

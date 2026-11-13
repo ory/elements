@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Teie kontot haldab organisatsioon. Palun logige sisse oma organisatsiooni ühtse sisselogimise (SSO) teenusepakkuja kaudu.",
   "identities.messages.4000047": "Jätkamiseks peate selle heaks kiitma.",
   "consent.resources.title": "See rakendus pääseb teie nimel juurde järgmistele teenustele:",
-  "identities.messages.4010012": "Liiga palju ebaõnnestunud sisselogimiskatseid. Palun proovige uuesti {retry_at_unix_until_relative}."
+  "identities.messages.4010012": "Liiga palju ebaõnnestunud sisselogimiskatseid. Palun proovige uuesti {retry_at_unix_until_relative}.",
+  "identities.messages.1050025": "Teil on alles {remaining_codes} taastamise varukoodi {total_codes}-st.",
+  "login.lookup_secret.reminder.continue": "Jätka",
+  "login.lookup_secret.reminder.generate": "Loo uued koodid",
+  "login.lookup_secret.reminder.title": "Teie varukoodid on otsakorral",
+  "login.lookup_secret.reminder.title-last": "See oli sinu viimane taastamise varukood",
+  "settings.lookup_secret.used": "Kasutatud",
+  "settings.lookup_secret.used-at": "Kasutatud {date}"
 }

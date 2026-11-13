@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Llogaria juaj menaxhohet nga një organizatë. Ju lutemi, identifikohuni me furnizuesin SSO të organizatës suaj.",
   "identities.messages.4000047": "Duhet ta pranoni këtë për të vazhduar.",
   "consent.resources.title": "Ky aplikacion do të ketë qasje në këto shërbime në emrin tuaj:",
-  "identities.messages.4010012": "Ka pasur shumë përpjekje të pasuksesshme për t’u identifikuar. Ju lutemi, provoni përsëri {retry_at_unix_until_relative}."
+  "identities.messages.4010012": "Ka pasur shumë përpjekje të pasuksesshme për t’u identifikuar. Ju lutemi, provoni përsëri {retry_at_unix_until_relative}.",
+  "identities.messages.1050025": "Ju kanë mbetur {remaining_codes} nga {total_codes} kode rezervë rikuperimi.",
+  "login.lookup_secret.reminder.continue": "Vazhdo",
+  "login.lookup_secret.reminder.generate": "Gjenero kode të reja",
+  "login.lookup_secret.reminder.title": "Ju kanë mbetur pak kode rezervë",
+  "login.lookup_secret.reminder.title-last": "Ky ishte kodi yt i fundit rezervë",
+  "settings.lookup_secret.used": "I përdorur",
+  "settings.lookup_secret.used-at": "Përdorur më {date}"
 }

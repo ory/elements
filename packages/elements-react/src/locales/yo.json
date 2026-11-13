@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Àkọ́ọ́ntì rẹ ni àjọ kan ń ṣakóso. Jọ̀wọ́ wọlé nípa lílo olùpèsè SSO ti àjọ rẹ.",
   "identities.messages.4000047": "O gbọ́dọ̀ gbá pẹ́lú èyí kí o tó lè tẹ̀síwájú.",
   "consent.resources.title": "Ohun èlò yìí yóò lo àwọn iṣẹ́ wọ̀nyí fún ọ:",
-  "identities.messages.4010012": "O ti gbìyànjú láti wọlé lọ́pọ̀ ìgbà láì ṣàṣeyọrí. Jọ̀wọ́, tún gbìyànjú {retry_at_unix_until_relative}."
+  "identities.messages.4010012": "O ti gbìyànjú láti wọlé lọ́pọ̀ ìgbà láì ṣàṣeyọrí. Jọ̀wọ́, tún gbìyànjú {retry_at_unix_until_relative}.",
+  "identities.messages.1050025": "O ní {remaining_codes} nínú {total_codes} àwọn kóòdù ìgbàpadà àtúnbẹ̀rẹ̀ tó kù.",
+  "login.lookup_secret.reminder.continue": "Tẹ̀síwájú",
+  "login.lookup_secret.reminder.generate": "Ṣẹ̀dá àwọn kóòdù tuntun",
+  "login.lookup_secret.reminder.title": "Àwọn kóòdù àtúnbẹ̀rẹ̀ rẹ ti fẹ́rẹ̀ẹ́ tán",
+  "login.lookup_secret.reminder.title-last": "Ìyẹn ni kóòdù àfipamọ́ tó kẹ́yìn rẹ",
+  "settings.lookup_secret.used": "Ti lò tẹ́lẹ̀",
+  "settings.lookup_secret.used-at": "A lò ó ní {date}"
 }

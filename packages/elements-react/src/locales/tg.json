@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Ҳисоби шумо аз ҷониби ташкилот идора карда мешавад. Лутфан, тавассути провайдери воридшавии ягона (SSO)-и ташкилоти худ ворид шавед.",
   "identities.messages.4000047": "Барои идома додани кор, шумо бояд инро қабул кунед.",
   "consent.resources.title": "Ин барнома аз номи шумо ба ин хидматҳо дастрасӣ пайдо мекунад:",
-  "identities.messages.4010012": "Кӯшишҳои номуваффақи воридшавӣ хеле зиёд буданд. Лутфан {retry_at_unix_until_relative} дубора кӯшиш кунед."
+  "identities.messages.4010012": "Кӯшишҳои номуваффақи воридшавӣ хеле зиёд буданд. Лутфан {retry_at_unix_until_relative} дубора кӯшиш кунед.",
+  "identities.messages.1050025": "Аз {total_codes} рамзи барқароркунии эҳтиётӣ {remaining_codes} рамз боқӣ мондааст.",
+  "login.lookup_secret.reminder.continue": "Давом додан",
+  "login.lookup_secret.reminder.generate": "Эҷод кардани рамзҳои нав",
+  "login.lookup_secret.reminder.title": "Рамзҳои эҳтиётии шумо кам мондаанд",
+  "login.lookup_secret.reminder.title-last": "Ин охирин рамзи эҳтиётии шумо буд",
+  "settings.lookup_secret.used": "Истифодашуда",
+  "settings.lookup_secret.used-at": "Истифодашуда: {date}"
 }

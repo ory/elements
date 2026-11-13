@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Jūsų paskyrą administruoja organizacija. Prisijunkite naudodami savo organizacijos vienkartinio prisijungimo (SSO) paslaugos teikėją.",
   "identities.messages.4000047": "Norėdami tęsti, turite su tuo sutikti.",
   "consent.resources.title": "Ši programa jūsų vardu pasieks šias paslaugas:",
-  "identities.messages.4010012": "Per daug nesėkmingų bandymų prisijungti. Bandykite dar kartą {retry_at_unix_until_relative}."
+  "identities.messages.4010012": "Per daug nesėkmingų bandymų prisijungti. Bandykite dar kartą {retry_at_unix_until_relative}.",
+  "identities.messages.1050025": "Jums liko {remaining_codes} iš {total_codes} atsarginių atkūrimo kodų.",
+  "login.lookup_secret.reminder.continue": "Tęsti",
+  "login.lookup_secret.reminder.generate": "Generuoti naujus kodus",
+  "login.lookup_secret.reminder.title": "Jums liko mažai atsarginių atkūrimo kodų",
+  "login.lookup_secret.reminder.title-last": "Tai buvo paskutinis jūsų atsarginis atkūrimo kodas",
+  "settings.lookup_secret.used": "Panaudotas",
+  "settings.lookup_secret.used-at": "Panaudotas {date}"
 }

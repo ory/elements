@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Вашей учётной записью управляет организация. Пожалуйста, войдите через поставщика единой системы входа (SSO) вашей организации.",
   "identities.messages.4000047": "Вы должны согласиться с этим, чтобы продолжить.",
   "consent.resources.title": "Это приложение получит доступ к следующим сервисам от вашего имени:",
-  "identities.messages.4010012": "Слишком много неудачных попыток входа. Пожалуйста, повторите попытку {retry_at_unix_until_relative}."
+  "identities.messages.4010012": "Слишком много неудачных попыток входа. Пожалуйста, повторите попытку {retry_at_unix_until_relative}.",
+  "identities.messages.1050025": "У вас осталось {remaining_codes} из {total_codes} резервных кодов восстановления.",
+  "login.lookup_secret.reminder.continue": "Продолжить",
+  "login.lookup_secret.reminder.generate": "Создать новые коды",
+  "login.lookup_secret.reminder.title": "Резервные коды заканчиваются",
+  "login.lookup_secret.reminder.title-last": "Это был ваш последний резервный код восстановления",
+  "settings.lookup_secret.used": "Использован",
+  "settings.lookup_secret.used-at": "Использован {date}"
 }

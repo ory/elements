@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Jou rekening word deur 'n organisasie bestuur. Meld asseblief aan met die SSO-verskaffer van jou organisasie.",
   "identities.messages.4000047": "Jy moet dit aanvaar om voort te gaan.",
   "consent.resources.title": "Hierdie toepassing sal namens jou toegang tot hierdie dienste verkry:",
-  "identities.messages.4010012": "Te veel mislukte aanmeldpogings. Probeer asseblief weer {retry_at_unix_until_relative}."
+  "identities.messages.4010012": "Te veel mislukte aanmeldpogings. Probeer asseblief weer {retry_at_unix_until_relative}.",
+  "identities.messages.1050025": "Jy het {remaining_codes} van {total_codes} rugsteunherstelkodes oor.",
+  "login.lookup_secret.reminder.continue": "Gaan voort",
+  "login.lookup_secret.reminder.generate": "Genereer nuwe kodes",
+  "login.lookup_secret.reminder.title": "Jou rugsteunkodes raak min",
+  "login.lookup_secret.reminder.title-last": "Dit was jou laaste rugsteunherstelkode",
+  "settings.lookup_secret.used": "Gebruik",
+  "settings.lookup_secret.used-at": "Gebruik op {date}"
 }

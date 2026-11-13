@@ -273,5 +273,12 @@
   "identities.messages.1010026": "お客様のアカウントは組織によって管理されています。組織のシングルサインオンプロバイダーを使用してサインインしてください。",
   "identities.messages.4000047": "続行するには、これに同意してください。",
   "consent.resources.title": "このアプリケーションは、あなたに代わって以下のサービスにアクセスします：",
-  "identities.messages.4010012": "ログインに何度も失敗しました。{retry_at_unix_until_relative}に再度お試しください。"
+  "identities.messages.4010012": "ログインに何度も失敗しました。{retry_at_unix_until_relative}に再度お試しください。",
+  "identities.messages.1050025": "バックアップ復旧コードは全{total_codes}件中、残り{remaining_codes}件です。",
+  "login.lookup_secret.reminder.continue": "続行",
+  "login.lookup_secret.reminder.generate": "新しいコードを生成",
+  "login.lookup_secret.reminder.title": "バックアップ復旧コードの残りが少なくなっています",
+  "login.lookup_secret.reminder.title-last": "これが最後のバックアップ復旧コードでした",
+  "settings.lookup_secret.used": "使用済み",
+  "settings.lookup_secret.used-at": "{date}に使用済み"
 }

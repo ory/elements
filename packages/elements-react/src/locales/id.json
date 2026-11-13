@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Akun Anda dikelola oleh sebuah organisasi. Silakan masuk menggunakan penyedia SSO organisasi Anda.",
   "identities.messages.4000047": "Anda harus menyetujui ini untuk melanjutkan.",
   "consent.resources.title": "Aplikasi ini akan mengakses layanan berikut atas nama Anda:",
-  "identities.messages.4010012": "Terlalu banyak percobaan masuk yang gagal. Silakan coba lagi {retry_at_unix_until_relative}."
+  "identities.messages.4010012": "Terlalu banyak percobaan masuk yang gagal. Silakan coba lagi {retry_at_unix_until_relative}.",
+  "identities.messages.1050025": "Anda masih memiliki {remaining_codes} dari {total_codes} kode pemulihan cadangan.",
+  "login.lookup_secret.reminder.continue": "Lanjutkan",
+  "login.lookup_secret.reminder.generate": "Buat kode baru",
+  "login.lookup_secret.reminder.title": "Kode cadangan Anda hampir habis",
+  "login.lookup_secret.reminder.title-last": "Itu kode cadangan terakhir Anda",
+  "settings.lookup_secret.used": "Digunakan",
+  "settings.lookup_secret.used-at": "Digunakan {date}"
 }

@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Váš účet spravuje organizace. Přihlaste se prosím pomocí poskytovatele jednotného přihlašování (SSO) vaší organizace.",
   "identities.messages.4000047": "Abyste mohli pokračovat, musíte to potvrdit.",
   "consent.resources.title": "Tato aplikace získá vaším jménem přístup k těmto službám:",
-  "identities.messages.4010012": "Příliš mnoho neúspěšných pokusů o přihlášení. Zkuste to prosím znovu {retry_at_unix_until_relative}."
+  "identities.messages.4010012": "Příliš mnoho neúspěšných pokusů o přihlášení. Zkuste to prosím znovu {retry_at_unix_until_relative}.",
+  "identities.messages.1050025": "Zbývá vám {remaining_codes} z {total_codes} záložních obnovovacích kódů.",
+  "login.lookup_secret.reminder.continue": "Pokračovat",
+  "login.lookup_secret.reminder.generate": "Vygenerovat nové kódy",
+  "login.lookup_secret.reminder.title": "Docházejí vám záložní obnovovací kódy",
+  "login.lookup_secret.reminder.title-last": "To byl váš poslední záložní kód",
+  "settings.lookup_secret.used": "Použito",
+  "settings.lookup_secret.used-at": "Použito {date}"
 }

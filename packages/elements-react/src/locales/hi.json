@@ -273,5 +273,12 @@
   "identities.messages.1010026": "आपके खाते का प्रबंधन एक संगठन द्वारा किया जाता है। कृपया अपने संगठन के एसएसओ प्रदाता का उपयोग करके साइन इन करें।",
   "identities.messages.4000047": "आगे बढ़ने के लिए आपको इसे स्वीकार करना होगा।",
   "consent.resources.title": "यह एप्लिकेशन आपकी ओर से इन सेवाओं तक पहुँच प्राप्त करेगा:",
-  "identities.messages.4010012": "लॉगिन के बहुत अधिक प्रयास विफल रहे हैं। कृपया {retry_at_unix_until_relative} पुनः प्रयास करें।"
+  "identities.messages.4010012": "लॉगिन के बहुत अधिक प्रयास विफल रहे हैं। कृपया {retry_at_unix_until_relative} पुनः प्रयास करें।",
+  "identities.messages.1050025": "आपके {total_codes} बैकअप पुनर्प्राप्ति कोड में से {remaining_codes} शेष हैं।",
+  "login.lookup_secret.reminder.continue": "जारी रखें",
+  "login.lookup_secret.reminder.generate": "नए कोड बनाएँ",
+  "login.lookup_secret.reminder.title": "आपके बैकअप कोड कम बचे हैं",
+  "login.lookup_secret.reminder.title-last": "वह आपका आख़िरी बैकअप पुनर्प्राप्ति कोड था",
+  "settings.lookup_secret.used": "उपयोग किया गया",
+  "settings.lookup_secret.used-at": "{date} को उपयोग किया गया"
 }

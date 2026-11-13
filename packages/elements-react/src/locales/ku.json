@@ -273,5 +273,12 @@
   "identities.messages.1010026": "حسابەکەت لەلایەن ڕێکخراوێکەوە بەڕێوە دەبرێت. تکایە بە بەکارهێنانی دابینکەری SSO ی ڕێکخراوەکەت بچۆ ژوورەوە.",
   "identities.messages.4000047": "دەبێت ئەمەی قبوڵ بکەن تا بتوانن درێژە بدەن.",
   "consent.resources.title": "ئەم ئەپە بە ناوی تۆوە دەست بەمانە دەگات:",
-  "identities.messages.4010012": "هەوڵی زۆری چوونەژوورەوە شکستی هێنا. تکایە {retry_at_unix_until_relative} دووبارە هەوڵ بدەرەوە."
+  "identities.messages.4010012": "هەوڵی زۆری چوونەژوورەوە شکستی هێنا. تکایە {retry_at_unix_until_relative} دووبارە هەوڵ بدەرەوە.",
+  "identities.messages.1050025": "لە کۆی {total_codes} کۆدی گەڕانەوەی پاشەکەوت، {remaining_codes} کۆدت ماوە.",
+  "login.lookup_secret.reminder.continue": "بەردەوامبوون",
+  "login.lookup_secret.reminder.generate": "دروستکردنی کۆدی نوێ",
+  "login.lookup_secret.reminder.title": "کۆدە پاشەکەوتەکانت کەم ماون",
+  "login.lookup_secret.reminder.title-last": "ئەوە دوا کۆدی پاشەکەوتت بوو",
+  "settings.lookup_secret.used": "بەکارهاتوو",
+  "settings.lookup_secret.used-at": "بەکارهاتووە لە {date}"
 }

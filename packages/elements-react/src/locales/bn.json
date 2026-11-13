@@ -273,5 +273,12 @@
   "identities.messages.1010026": "আপনার অ্যাকাউন্টটি একটি সংস্থা দ্বারা পরিচালিত হয়। অনুগ্রহ করে আপনার সংস্থার এসএসও (SSO) সরবরাহকারী ব্যবহার করে সাইন ইন করুন।",
   "identities.messages.4000047": "এগিয়ে যেতে হলে আপনাকে এটি গ্রহণ করতে হবে।",
   "consent.resources.title": "এই অ্যাপ্লিকেশনটি আপনার হয়ে এই পরিষেবাগুলো ব্যবহার করবে:",
-  "identities.messages.4010012": "লগইন করার অনেকবার চেষ্টা ব্যর্থ হয়েছে। অনুগ্রহ করে {retry_at_unix_until_relative} আবার চেষ্টা করুন।"
+  "identities.messages.4010012": "লগইন করার অনেকবার চেষ্টা ব্যর্থ হয়েছে। অনুগ্রহ করে {retry_at_unix_until_relative} আবার চেষ্টা করুন।",
+  "identities.messages.1050025": "আপনার {total_codes}টি ব্যাকআপ পুনরুদ্ধার কোডের মধ্যে {remaining_codes}টি অবশিষ্ট আছে।",
+  "login.lookup_secret.reminder.continue": "চালিয়ে যান",
+  "login.lookup_secret.reminder.generate": "নতুন কোড তৈরি করুন",
+  "login.lookup_secret.reminder.title": "আপনার ব্যাকআপ কোড প্রায় শেষ",
+  "login.lookup_secret.reminder.title-last": "ওটিই ছিল আপনার শেষ ব্যাকআপ কোড",
+  "settings.lookup_secret.used": "ব্যবহৃত",
+  "settings.lookup_secret.used-at": "{date}-এ ব্যবহৃত"
 }

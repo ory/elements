@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Ditt konto hanteras av en organisation. Logga in med din organisations SSO-leverantör.",
   "identities.messages.4000047": "Du måste godkänna detta för att fortsätta.",
   "consent.resources.title": "Den här applikationen kommer att få åtkomst till följande tjänster för din räkning:",
-  "identities.messages.4010012": "För många misslyckade inloggningsförsök. Försök igen {retry_at_unix_until_relative}."
+  "identities.messages.4010012": "För många misslyckade inloggningsförsök. Försök igen {retry_at_unix_until_relative}.",
+  "identities.messages.1050025": "Du har {remaining_codes} av {total_codes} reservåterställningskoder kvar.",
+  "login.lookup_secret.reminder.continue": "Fortsätt",
+  "login.lookup_secret.reminder.generate": "Skapa nya koder",
+  "login.lookup_secret.reminder.title": "Du har snart slut på reservkoder",
+  "login.lookup_secret.reminder.title-last": "Det var din sista reservkod",
+  "settings.lookup_secret.used": "Använd",
+  "settings.lookup_secret.used-at": "Använd {date}"
 }

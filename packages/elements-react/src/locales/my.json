@@ -273,5 +273,12 @@
   "identities.messages.1010026": "သင်၏အကောင့်ကို အဖွဲ့အစည်းတစ်ခုက စီမံခန့်ခွဲသည်။ ကျေးဇူးပြု၍ သင်၏အဖွဲ့အစည်း၏ SSO ဝန်ဆောင်မှုပေးသူဖြင့် ဝင်ရောက်ပါ။",
   "identities.messages.4000047": "ဆက်လုပ်ရန်အတွက်၊ သင်သည် ယခုအခြေအနေကို လက်ခံရမည်။",
   "consent.resources.title": "ဤအပလီကေးရှင်းသည် သင့်ကိုယ်စား ဤဝန်ဆောင်မှုများကို အသုံးပြုမည်-",
-  "identities.messages.4010012": "အကောင့်ဝင်ရန် ကြိုးစားမှုများ အကြိမ်များစွာ မအောင်မြင်ခဲ့ပါ။ ကျေးဇူးပြု၍ {retry_at_unix_until_relative} တွင် ထပ်မံကြိုးစားပါ။"
+  "identities.messages.4010012": "အကောင့်ဝင်ရန် ကြိုးစားမှုများ အကြိမ်များစွာ မအောင်မြင်ခဲ့ပါ။ ကျေးဇူးပြု၍ {retry_at_unix_until_relative} တွင် ထပ်မံကြိုးစားပါ။",
+  "identities.messages.1050025": "သင့်တွင် အရန် ပြန်လည်ရယူရန် ကုဒ် {total_codes} ခုအနက် {remaining_codes} ခု ကျန်ရှိပါသည်။",
+  "login.lookup_secret.reminder.continue": "ဆက်လက်လုပ်ဆောင်ရန်",
+  "login.lookup_secret.reminder.generate": "ကုဒ်အသစ်များ ဖန်တီးရန်",
+  "login.lookup_secret.reminder.title": "သင့်အရန်ကုဒ်များ လက်ကျန်နည်းနေပါပြီ",
+  "login.lookup_secret.reminder.title-last": "ဒါက သင့်ရဲ့ နောက်ဆုံး အရန် ပြန်လည်ရယူရေးကုဒ်ပါ",
+  "settings.lookup_secret.used": "အသုံးပြုပြီး",
+  "settings.lookup_secret.used-at": "{date} တွင် အသုံးပြုပြီး"
 }

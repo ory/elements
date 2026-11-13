@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Votre compte est géré par une organisation. Veuillez vous connecter via le fournisseur SSO de votre organisation.",
   "identities.messages.4000047": "Vous devez accepter ces conditions pour continuer.",
   "consent.resources.title": "Cette application accédera à ces services en votre nom :",
-  "identities.messages.4010012": "Trop de tentatives de connexion ont échoué. Veuillez réessayer {retry_at_unix_until_relative}."
+  "identities.messages.4010012": "Trop de tentatives de connexion ont échoué. Veuillez réessayer {retry_at_unix_until_relative}.",
+  "identities.messages.1050025": "Il vous reste {remaining_codes} codes de récupération de secours sur {total_codes}.",
+  "login.lookup_secret.reminder.continue": "Continuer",
+  "login.lookup_secret.reminder.generate": "Générer de nouveaux codes",
+  "login.lookup_secret.reminder.title": "Il vous reste peu de codes de récupération de secours",
+  "login.lookup_secret.reminder.title-last": "C’était votre dernier code de récupération de secours",
+  "settings.lookup_secret.used": "Utilisé",
+  "settings.lookup_secret.used-at": "Utilisé le {date}"
 }

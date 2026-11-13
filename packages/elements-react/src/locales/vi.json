@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Tài khoản của bạn được quản lý bởi một tổ chức. Vui lòng đăng nhập bằng nhà cung cấp SSO của tổ chức bạn.",
   "identities.messages.4000047": "Bạn phải chấp nhận điều này để tiếp tục.",
   "consent.resources.title": "Ứng dụng này sẽ thay mặt bạn truy cập các dịch vụ sau:",
-  "identities.messages.4010012": "Bạn đã đăng nhập không thành công quá nhiều lần. Vui lòng thử lại {retry_at_unix_until_relative}."
+  "identities.messages.4010012": "Bạn đã đăng nhập không thành công quá nhiều lần. Vui lòng thử lại {retry_at_unix_until_relative}.",
+  "identities.messages.1050025": "Bạn còn {remaining_codes} trong tổng số {total_codes} mã khôi phục dự phòng.",
+  "login.lookup_secret.reminder.continue": "Tiếp tục",
+  "login.lookup_secret.reminder.generate": "Tạo mã mới",
+  "login.lookup_secret.reminder.title": "Bạn sắp hết mã khôi phục dự phòng",
+  "login.lookup_secret.reminder.title-last": "Đó là mã khôi phục dự phòng cuối cùng của bạn",
+  "settings.lookup_secret.used": "Đã sử dụng",
+  "settings.lookup_secret.used-at": "Đã sử dụng vào {date}"
 }

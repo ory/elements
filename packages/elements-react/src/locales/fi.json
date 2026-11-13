@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Käyttäjätiliäsi hallinnoi organisaatio. Kirjaudu sisään organisaatiosi SSO-palveluntarjoajan kautta.",
   "identities.messages.4000047": "Sinun on hyväksyttävä tämä, jotta voit jatkaa.",
   "consent.resources.title": "Tämä sovellus käyttää seuraavia palveluita puolestasi:",
-  "identities.messages.4010012": "Liian monta epäonnistunutta kirjautumisyritystä. Yritä uudelleen {retry_at_unix_until_relative}."
+  "identities.messages.4010012": "Liian monta epäonnistunutta kirjautumisyritystä. Yritä uudelleen {retry_at_unix_until_relative}.",
+  "identities.messages.1050025": "Sinulla on jäljellä {remaining_codes} varmuuskoodia {total_codes}:stä.",
+  "login.lookup_secret.reminder.continue": "Jatka",
+  "login.lookup_secret.reminder.generate": "Luo uudet koodit",
+  "login.lookup_secret.reminder.title": "Varmuuskoodeja on enää vähän",
+  "login.lookup_secret.reminder.title-last": "Se oli viimeinen varmuuskoodisi",
+  "settings.lookup_secret.used": "Käytetty",
+  "settings.lookup_secret.used-at": "Käytetty {date}"
 }

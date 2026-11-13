@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Uw account wordt beheerd door een organisatie. Meld u aan via de SSO-provider van uw organisatie.",
   "identities.messages.4000047": "U moet dit accepteren om verder te gaan.",
   "consent.resources.title": "Deze applicatie krijgt namens u toegang tot deze diensten:",
-  "identities.messages.4010012": "Te veel mislukte inlogpogingen. Probeer het {retry_at_unix_until_relative} opnieuw."
+  "identities.messages.4010012": "Te veel mislukte inlogpogingen. Probeer het {retry_at_unix_until_relative} opnieuw.",
+  "identities.messages.1050025": "Je hebt nog {remaining_codes} van de {total_codes} back-upherstelcodes over.",
+  "login.lookup_secret.reminder.continue": "Doorgaan",
+  "login.lookup_secret.reminder.generate": "Nieuwe codes genereren",
+  "login.lookup_secret.reminder.title": "Je hebt nog maar weinig back-upherstelcodes over",
+  "login.lookup_secret.reminder.title-last": "Dat was uw laatste back-upcode",
+  "settings.lookup_secret.used": "Gebruikt",
+  "settings.lookup_secret.used-at": "Gebruikt op {date}"
 }

@@ -273,5 +273,12 @@
   "identities.messages.1010026": "آپ کا اکاؤنٹ ایک تنظیم کے زیرِ انتظام ہے۔ براہ کرم اپنی تنظیم کے سنگل سائن آن (ایس ایس او) فراہم کنندہ کے ذریعے سائن ان کریں۔",
   "identities.messages.4000047": "جاری رکھنے کے لیے آپ کو اس بات سے اتفاق کرنا ہوگا۔",
   "consent.resources.title": "یہ ایپلیکیشن آپ کی طرف سے ان سروسز تک رسائی حاصل کرے گی:",
-  "identities.messages.4010012": "لاگ ان کی بہت زیادہ ناکام کوششیں ہو چکی ہیں۔ براہ کرم {retry_at_unix_until_relative} دوبارہ کوشش کریں۔"
+  "identities.messages.4010012": "لاگ ان کی بہت زیادہ ناکام کوششیں ہو چکی ہیں۔ براہ کرم {retry_at_unix_until_relative} دوبارہ کوشش کریں۔",
+  "identities.messages.1050025": "آپ کے {total_codes} بیک اپ ریکوری کوڈز میں سے {remaining_codes} باقی ہیں۔",
+  "login.lookup_secret.reminder.continue": "جاری رکھیں",
+  "login.lookup_secret.reminder.generate": "نئے کوڈز بنائیں",
+  "login.lookup_secret.reminder.title": "آپ کے بیک اپ کوڈز کم رہ گئے ہیں",
+  "login.lookup_secret.reminder.title-last": "یہ آپ کا آخری بیک اپ کوڈ تھا",
+  "settings.lookup_secret.used": "استعمال شدہ",
+  "settings.lookup_secret.used-at": "{date} کو استعمال کیا گیا"
 }

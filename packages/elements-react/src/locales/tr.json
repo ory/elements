@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Hesabınız bir kurum tarafından yönetilmektedir. Lütfen kurumunuzun Tek Oturum Açma (SSO) sağlayıcısını kullanarak oturum açın.",
   "identities.messages.4000047": "Devam etmek için bunu kabul etmelisiniz.",
   "consent.resources.title": "Bu uygulama sizin adınıza şu hizmetlere erişecek:",
-  "identities.messages.4010012": "Çok fazla başarısız giriş denemesi yapıldı. Lütfen {retry_at_unix_until_relative} tekrar deneyin."
+  "identities.messages.4010012": "Çok fazla başarısız giriş denemesi yapıldı. Lütfen {retry_at_unix_until_relative} tekrar deneyin.",
+  "identities.messages.1050025": "{total_codes} yedek kurtarma kodunuzdan {remaining_codes} tanesi kaldı.",
+  "login.lookup_secret.reminder.continue": "Devam et",
+  "login.lookup_secret.reminder.generate": "Yeni kodlar oluştur",
+  "login.lookup_secret.reminder.title": "Yedek kurtarma kodlarınız azalıyor",
+  "login.lookup_secret.reminder.title-last": "Bu, son yedek kurtarma kodunuzdu",
+  "settings.lookup_secret.used": "Kullanıldı",
+  "settings.lookup_secret.used-at": "{date} tarihinde kullanıldı"
 }

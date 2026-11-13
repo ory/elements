@@ -273,5 +273,12 @@
   "identities.messages.1010026": "Kontoen din administreres av en organisasjon. Logg inn med organisasjonens SSO-leverandør.",
   "identities.messages.4000047": "Du må godta dette for å fortsette.",
   "consent.resources.title": "Denne applikasjonen vil få tilgang til disse tjenestene på dine vegne:",
-  "identities.messages.4010012": "For mange mislykkede innloggingsforsøk. Prøv igjen {retry_at_unix_until_relative}."
+  "identities.messages.4010012": "For mange mislykkede innloggingsforsøk. Prøv igjen {retry_at_unix_until_relative}.",
+  "identities.messages.1050025": "Du har {remaining_codes} av {total_codes} reservekoder for gjenoppretting igjen.",
+  "login.lookup_secret.reminder.continue": "Fortsett",
+  "login.lookup_secret.reminder.generate": "Generer nye koder",
+  "login.lookup_secret.reminder.title": "Du har få reservekoder igjen",
+  "login.lookup_secret.reminder.title-last": "Det var den siste reservekoden din",
+  "settings.lookup_secret.used": "Brukt",
+  "settings.lookup_secret.used-at": "Brukt {date}"
 }
