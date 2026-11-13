@@ -3,20 +3,39 @@
 
 import { UiNode } from "@ory/client-fetch"
 import { useOryFlow } from "../../context"
+import { useResendCodeContext } from "../../context/resend-code"
 import { useOryFormSubmit } from "./useOryFormSubmit"
 import { computeDefaultValues } from "./form-helpers"
 import { FormValues } from "../../types"
+import { flowHasErrors } from "../../util/flowHasErrors"
+import { resendCodeLabelId } from "../../util/nodes"
 import { useCallback, useEffect, useState } from "react"
 import { useFormContext } from "react-hook-form"
+
+/**
+ * The status of the last code resend in the current flow.
+ *
+ * - `idle`: Ory has not confirmed a resend, the last resend failed, the user
+ *   tried to submit the form after starting it, or the flow changed after it.
+ * - `sending`: a resend is in flight.
+ * - `sent`: Ory confirmed the last resend, the user has not tried to submit the
+ *   form since starting it, and the flow has not changed since it.
+ */
+export type OryResendCodeStatus = "idle" | "sending" | "sent"
 
 function findResendNode(nodes: UiNode[]) {
   return nodes.find(
     (n) =>
-      "name" in n.attributes &&
-      ((["email", "recovery_confirm_address"].includes(n.attributes.name) &&
-        n.attributes.type === "submit") ||
-        n.attributes.name === "resend"),
+      n.meta.label?.id === resendCodeLabelId &&
+      "type" in n.attributes &&
+      n.attributes.type === "submit",
   )
+}
+
+// Kratos's verification body has a single address field, `email`, and treats
+// a value without an `@` as a phone number.
+function resendFieldName(nodeName: string) {
+  return nodeName === "sms" ? "email" : nodeName
 }
 
 /**
@@ -26,25 +45,39 @@ function findResendNode(nodes: UiNode[]) {
  *
  * If the current flow does not support code resending, `resendCodeNode` will be `undefined` and `resendCode` will be a no-op.
  *
+ * `resendCodeStatus` reports the last resend: `"sending"` while it is in flight, `"sent"` once Ory confirmed it, and `"idle"` otherwise.
+ * It returns to `"idle"` when the resend fails, when the flow changes, or when the user tries to submit the form during or after the resend, whether or not that submit succeeds.
+ * While the status is `"sending"`, `resendCode` does nothing.
+ *
  * Example:
  * ```tsx
- * const { resendCode, resendCodeNode } = useResendCode();
+ * const { resendCode, resendCodeNode, resendCodeStatus } = useResendCode();
+ *
+ * if (!resendCodeNode) {
+ *   return null;
+ * }
  *
  * return (
- *  {resendCodeNode && (
- *    <button onClick={resendCode}>Resend Code</button>
- *  )}
- * )
+ *   <>
+ *     <span role="status">
+ *       {resendCodeStatus === "sent" && "Code resent."}
+ *     </span>
+ *     <button type="button" onClick={resendCode}>
+ *       Resend Code
+ *     </button>
+ *   </>
+ * );
  * ```
  *
- * @returns the callback to trigger a code resend
+ * @returns the callback to trigger a code resend, the resend node, and the status of the last resend
  * @group Hooks
  */
 export function useResendCode() {
   const flowContainer = useOryFlow()
   const { watch } = useFormContext()
   const resendCodeNode = findResendNode(flowContainer.flow.ui.nodes)
-  const formSubmit = useOryFormSubmit()
+  const { onSubmit: formSubmit } = useOryFormSubmit()
+  const { sending, resolved, resend } = useResendCodeContext()
   const [turnstileResponse, setTurnstileResponse] = useState<
     string | undefined
   >()
@@ -85,21 +118,35 @@ export function useResendCode() {
     if (resendCodeNode?.attributes && "name" in resendCodeNode.attributes) {
       const data: FormValues = {
         code: undefined,
-        [resendCodeNode.attributes.name]: resendCodeNode.attributes.value,
+        [resendFieldName(resendCodeNode.attributes.name)]:
+          resendCodeNode.attributes.value,
         method: "code",
       }
-      formSubmit({ ...hiddenData, ...data })
+      resend(() => formSubmit({ ...hiddenData, ...data }))
     }
   }, [
     flowContainer.flow.active,
     flowContainer.flow.ui.nodes,
     formSubmit,
+    resend,
     resendCodeNode?.attributes,
     turnstileResponse,
   ])
 
+  let resendCodeStatus: OryResendCodeStatus = "idle"
+  if (sending) {
+    resendCodeStatus = "sending"
+  } else if (
+    resolved?.flow === flowContainer.flow &&
+    !flowHasErrors(resolved.flow.ui) &&
+    !flowContainer.formState.isSubmitting
+  ) {
+    resendCodeStatus = "sent"
+  }
+
   return {
     resendCode: handleResend,
     resendCodeNode,
+    resendCodeStatus,
   }
 }

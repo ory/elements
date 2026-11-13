@@ -671,6 +671,9 @@ export type OryRegistrationSuccessEvent = {
 };
 
 // @public
+export type OryResendCodeStatus = "idle" | "sending" | "sent";
+
+// @public
 export function OrySelfServiceFlowCard(): JSX.Element;
 
 // @public
@@ -949,6 +952,7 @@ export function useOrySubmitGate(gate: OrySubmitGate): void;
 export function useResendCode(): {
     resendCode: () => void;
     resendCodeNode: UiNode | undefined;
+    resendCodeStatus: OryResendCodeStatus;
 };
 
 // @public

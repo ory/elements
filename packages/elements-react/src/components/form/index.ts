@@ -8,3 +8,4 @@ export * from "./settings-section"
 export { Node, type NodeProps } from "./nodes/node"
 
 export { useResendCode } from "./useResendCode"
+export type { OryResendCodeStatus } from "./useResendCode"

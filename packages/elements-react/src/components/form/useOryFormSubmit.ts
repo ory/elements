@@ -11,11 +11,16 @@ import {
   UpdateSettingsFlowBody,
   UpdateVerificationFlowBody,
 } from "@ory/client-fetch"
-import { SubmitHandler, useFormContext } from "react-hook-form"
+import {
+  FieldValues,
+  SubmitErrorHandler,
+  useFormContext,
+} from "react-hook-form"
 import { useIntl } from "react-intl"
 import { useOryConfiguration, useOryFlow } from "../../context"
 import { useLastUsedMethodContext } from "../../context/last-used-method"
 import { useRecoveryCodesReminderEnabled } from "../../context/recovery-codes-reminder"
+import { useResendCodeContext } from "../../context/resend-code"
 import { useRunSubmitGates } from "../../context/submit-gate"
 import { FormValues } from "../../types"
 import { OryFlowContainer } from "../../util"
@@ -108,6 +113,15 @@ function withValuesAtPaths(
 // TODO: this list could likely be extended, but the parameter is poorly documented.
 const supportsSelectAccountPrompt = ["google", "github"]
 
+/**
+ * Returns the handlers that a form root passes to `handleSubmit`.
+ *
+ * `onSubmit` submits the current flow. It resolves with the flow container the
+ * submission received from Ory, or `undefined` when it received none, for
+ * example after a redirect or a rate limit.
+ *
+ * `onInvalid` handles a submit that client-side validation blocked.
+ */
 export function useOryFormSubmit(
   onAfterSubmit?: (method: string | number | boolean | undefined) => void,
 ) {
@@ -117,6 +131,7 @@ export function useOryFormSubmit(
   const runSubmitGates = useRunSubmitGates()
   const recoveryCodesReminderEnabled = useRecoveryCodesReminderEnabled()
   const { knownIdentifier, record } = useLastUsedMethodContext()
+  const { submissionAttempted } = useResendCodeContext()
 
   const { onSuccess, onValidationError, onError, transientPayload } =
     flowContainer
@@ -196,7 +211,16 @@ export function useOryFormSubmit(
     return Object.keys(resolved).length > 0 ? resolved : undefined
   }
 
-  const onSubmit: SubmitHandler<FormValues> = async (initialData) => {
+  const onSubmit = async (
+    initialData: FormValues,
+  ): Promise<OryFlowContainer | undefined> => {
+    submissionAttempted()
+    let submittedFlow: OryFlowContainer | undefined
+    const setSubmittedFlow = (flow: OryFlowContainer) => {
+      submittedFlow = flow
+      handleSuccess(flow)
+    }
+
     const pendingGate = runSubmitGates()
     if (!(pendingGate instanceof Promise) && !pendingGate.proceed) {
       return
@@ -246,7 +270,7 @@ export function useOryFormSubmit(
 
           await onSubmitLogin(flowContainer, config, {
             onRedirect,
-            setFlowContainer: handleSuccess,
+            setFlowContainer: setSubmittedFlow,
             body: submitData,
             onSuccess,
             onValidationError,
@@ -274,7 +298,7 @@ export function useOryFormSubmit(
 
           await onSubmitRegistration(flowContainer, config, {
             onRedirect,
-            setFlowContainer: handleSuccess,
+            setFlowContainer: setSubmittedFlow,
             body: submitData,
             onSuccess,
             onValidationError,
@@ -295,7 +319,7 @@ export function useOryFormSubmit(
           }
           await onSubmitVerification(flowContainer, config, {
             onRedirect,
-            setFlowContainer: handleSuccess,
+            setFlowContainer: setSubmittedFlow,
             body: submitData,
             onSuccess,
             onValidationError,
@@ -321,7 +345,7 @@ export function useOryFormSubmit(
 
           await onSubmitRecovery(flowContainer, config, {
             onRedirect,
-            setFlowContainer: handleSuccess,
+            setFlowContainer: setSubmittedFlow,
             body: submitData,
             onSuccess,
             onValidationError,
@@ -377,7 +401,7 @@ export function useOryFormSubmit(
 
           await onSubmitSettings(flowContainer, config, {
             onRedirect,
-            setFlowContainer: handleSuccess,
+            setFlowContainer: setSubmittedFlow,
             body: submitData,
             onSuccess,
             onValidationError,
@@ -428,6 +452,7 @@ export function useOryFormSubmit(
         }
       }
       onAfterSubmit?.(data.method)
+      return submittedFlow
     } catch (error) {
       // Fail safe, ensure that the submit state is ended
       // But in practice none of the above methods should throw
@@ -436,5 +461,13 @@ export function useOryFormSubmit(
     }
   }
 
-  return onSubmit
+  const onInvalid: SubmitErrorHandler<FieldValues> = (errors) => {
+    submissionAttempted()
+    console.error(
+      "[@ory/elements-react] The form was not submitted because some fields are invalid.",
+      errors,
+    )
+  }
+
+  return { onSubmit, onInvalid }
 }

@@ -9,6 +9,7 @@ import {
 import { ReactNode, useEffect, useRef } from "react"
 import { useFormContext } from "react-hook-form"
 import { useComponents } from "../../../context"
+import { resendCodeLabelId } from "../../../util/nodes"
 import { triggerToWindowCall } from "../../../util/ui"
 import { UiNodeInput } from "../../../util/utilFixSDKTypesHelper"
 import { NodeButton } from "./node-button"
@@ -36,7 +37,7 @@ export const NodeInput = ({
     //
     ...attrs
   } = attributes
-  const isResendNode = node.meta.label?.id === 1070008
+  const isResendNode = node.meta.label?.id === resendCodeLabelId
   const isScreenSelectionNode =
     "name" in node.attributes && node.attributes.name === "screen"
 

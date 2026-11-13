@@ -2,6 +2,7 @@
 // SPDX-License-Identifier: Apache-2.0
 
 import { UiNodeGroupEnum } from "@ory/client-fetch"
+import { resendCodeLabelId } from "../../../util/nodes"
 import { UiNodeInput } from "../../../util/utilFixSDKTypesHelper"
 import { NodeRenderer } from "./renderer"
 
@@ -9,7 +10,7 @@ type NodeButtonProps = {
   node: UiNodeInput
 }
 export function NodeButton({ node }: NodeButtonProps) {
-  const isResendNode = node.meta.label?.id === 1070008
+  const isResendNode = node.meta.label?.id === resendCodeLabelId
 
   const isScreenSelectionNode =
     "name" in node.attributes && node.attributes.name === "screen"

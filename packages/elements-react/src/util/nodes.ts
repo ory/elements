@@ -26,6 +26,11 @@ export function identifierFromUiNodes(nodes: UiNode[]): string | undefined {
   return undefined
 }
 
+/**
+ * The label Ory puts on every button that resends a one-time code.
+ */
+export const resendCodeLabelId = 1070008
+
 export function findScreenSelectionButton(
   nodes: UiNode[],
 ): { attributes: UiNodeInputAttributes } | undefined {

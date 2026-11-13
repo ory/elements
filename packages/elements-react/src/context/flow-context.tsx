@@ -16,6 +16,7 @@ import {
 } from "../util/events"
 import { OryTransientPayload } from "../util/transientPayload"
 import { FormState, FormStateAction, useFormStateReducer } from "./form-state"
+import { OryResendCodeProvider } from "./resend-code"
 import { OrySubmitGateProvider } from "./submit-gate"
 
 /**
@@ -137,7 +138,9 @@ export function OryFlowProvider({
         } as FlowContextValue
       }
     >
-      <OrySubmitGateProvider>{children}</OrySubmitGateProvider>
+      <OrySubmitGateProvider>
+        <OryResendCodeProvider>{children}</OryResendCodeProvider>
+      </OrySubmitGateProvider>
     </OryFlowContext.Provider>
   )
 }

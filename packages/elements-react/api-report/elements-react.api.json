@@ -5758,6 +5758,32 @@
           }
         },
         {
+          "kind": "TypeAlias",
+          "canonicalReference": "@ory/elements-react!OryResendCodeStatus:type",
+          "docComment": "/**\n * The status of the last code resend in the current flow.\n *\n * - `idle`: Ory has not confirmed a resend, the last resend failed, the user tried to submit the form after starting it, or the flow changed after it. - `sending`: a resend is in flight. - `sent`: Ory confirmed the last resend, the user has not tried to submit the form since starting it, and the flow has not changed since it.\n */\n",
+          "excerptTokens": [
+            {
+              "kind": "Content",
+              "text": "export type OryResendCodeStatus = "
+            },
+            {
+              "kind": "Content",
+              "text": "\"idle\" | \"sending\" | \"sent\""
+            },
+            {
+              "kind": "Content",
+              "text": ";"
+            }
+          ],
+          "fileUrlPath": "dist/components/form/useResendCode.d.ts",
+          "releaseTag": "Public",
+          "name": "OryResendCodeStatus",
+          "typeTokenRange": {
+            "startIndex": 1,
+            "endIndex": 2
+          }
+        },
+        {
           "kind": "Function",
           "canonicalReference": "@ory/elements-react!OrySelfServiceFlowCard:function(1)",
           "docComment": "/**\n * The `OrySelfServiceFlowCard` component is an umbrella component that can render the self-service flows.\n *\n * Note: prefer using the {@link @ory/elements-react/theme!Login | <Login /> component}, etc. directly instead of this component.\n *\n * It renders different forms based on the current flow state, such as providing an identifier, entering a password or one time code or selecting a method for authentication.\n *\n * The component must be use within an {@link OryProvider} that provides the flow context and components to use.\n *\n * @returns The Ory Two-Step Card component that renders different forms based on the current flow state.\n *\n * @example\n * ```jsx\n * import { OrySelfServiceFlowCard } from \"@ory/elements-react\";\n *\n * function MyComponent() {\n *  return <OryProvider ...>\n *    <OrySelfServiceFlowCard />\n *  </OryProvider>;\n * }\n * ```\n *\n * @group\n *\n * Components\n */\n",
@@ -8148,7 +8174,7 @@
         {
           "kind": "Function",
           "canonicalReference": "@ory/elements-react!useResendCode:function(1)",
-          "docComment": "/**\n * useResendCode provides a callback to trigger a code resend in the current flow.\n *\n * You may use this hook to implement a \"Resend Code\" button in your forms.\n *\n * If the current flow does not support code resending, `resendCodeNode` will be `undefined` and `resendCode` will be a no-op.\n *\n * Example:\n * ```tsx\n * const { resendCode, resendCodeNode } = useResendCode();\n *\n * return (\n *  {resendCodeNode && (\n *    <button onClick={resendCode}>Resend Code</button>\n *  )}\n * )\n * ```\n *\n * @returns the callback to trigger a code resend\n *\n * @group\n *\n * Hooks\n */\n",
+          "docComment": "/**\n * useResendCode provides a callback to trigger a code resend in the current flow.\n *\n * You may use this hook to implement a \"Resend Code\" button in your forms.\n *\n * If the current flow does not support code resending, `resendCodeNode` will be `undefined` and `resendCode` will be a no-op.\n *\n * `resendCodeStatus` reports the last resend: `\"sending\"` while it is in flight, `\"sent\"` once Ory confirmed it, and `\"idle\"` otherwise. It returns to `\"idle\"` when the resend fails, when the flow changes, or when the user tries to submit the form during or after the resend, whether or not that submit succeeds. While the status is `\"sending\"`, `resendCode` does nothing.\n *\n * Example:\n * ```tsx\n * const { resendCode, resendCodeNode, resendCodeStatus } = useResendCode();\n *\n * if (!resendCodeNode) {\n *   return null;\n * }\n *\n * return (\n *   <>\n *     <span role=\"status\">\n *       {resendCodeStatus === \"sent\" && \"Code resent.\"}\n *     </span>\n *     <button type=\"button\" onClick={resendCode}>\n *       Resend Code\n *     </button>\n *   </>\n * );\n * ```\n *\n * @returns the callback to trigger a code resend, the resend node, and the status of the last resend\n *\n * @group\n *\n * Hooks\n */\n",
           "excerptTokens": [
             {
               "kind": "Content",
@@ -8165,7 +8191,16 @@
             },
             {
               "kind": "Content",
-              "text": " | undefined;\n}"
+              "text": " | undefined;\n  resendCodeStatus: "
+            },
+            {
+              "kind": "Reference",
+              "text": "OryResendCodeStatus",
+              "canonicalReference": "@ory/elements-react!OryResendCodeStatus:type"
+            },
+            {
+              "kind": "Content",
+              "text": ";\n}"
             },
             {
               "kind": "Content",
@@ -8175,7 +8210,7 @@
           "fileUrlPath": "dist/components/form/useResendCode.d.ts",
           "returnTypeTokenRange": {
             "startIndex": 1,
-            "endIndex": 4
+            "endIndex": 6
           },
           "releaseTag": "Public",
           "overloadIndex": 1,

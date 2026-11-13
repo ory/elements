@@ -23,6 +23,10 @@ import {
   useOrySubmitGate,
 } from "../../context/submit-gate"
 import {
+  badRequestResponseError,
+  rateLimitedResponseError,
+} from "../../tests/jest/response-errors"
+import {
   defaultConfiguration,
   memoryLastUsedMethodStorage,
   renderWithOryElements,
@@ -50,33 +54,25 @@ afterEach(() => {
   jest.restoreAllMocks()
 })
 
-function rateLimitedResponseError() {
-  const response = {
-    status: 429,
-    headers: {
-      get: (name: string) => (name === "retry-after" ? "1" : null),
-    },
-  }
-  return Object.assign(new Error("Too Many Requests"), {
-    name: "ResponseError",
-    response,
-  })
-}
-
-// Captures the submit handler so the test can drive a real submission through
-// production code, and renders the form's submitting state plus its messages.
-let triggerSubmit: ((data?: FormValues) => Promise<void>) | undefined
+// Captures the submit handler and the last rendered flow so the test can drive
+// a real submission through production code, and renders the form's
+// submitting state plus its messages.
+let triggerSubmit:
+  | ((data?: FormValues) => Promise<OryFlowContainer | undefined>)
+  | undefined
+let lastRenderedFlow: OryFlowContainer["flow"] | undefined
 
 function SubmitHarness() {
   const { formState, flow } = useOryFlow()
-  const onSubmit = useOryFormSubmit()
+  const { onSubmit } = useOryFormSubmit()
+  lastRenderedFlow = flow
   triggerSubmit = (
     data = {
       method: "password",
       identifier: "user@example.com",
       password: "secret",
     },
-  ) => onSubmit(data as never) as Promise<void>
+  ) => onSubmit(data)
   return (
     <>
       <span data-testid="submitting">{String(formState.isSubmitting)}</span>
@@ -182,6 +178,41 @@ test("should show the login throttle message when brute-force protection refuses
   expect(screen.getByTestId("submitting").textContent).toBe("false")
 })
 
+test("should resolve with the flow container a submission sets", async () => {
+  const returnedFlow = { ...loginFlow, id: "returned-flow-id" }
+  const client = await import("../../util/client")
+  jest.spyOn(client, "frontendClient").mockReturnValue({
+    updateLoginFlowRaw: jest
+      .fn()
+      .mockRejectedValue(badRequestResponseError(returnedFlow)),
+  } as unknown as ReturnType<typeof client.frontendClient>)
+
+  renderWithOryElements(
+    <IntlProvider locale="en">
+      <SubmitHarness />
+    </IntlProvider>,
+  )
+
+  const result = await act(() => triggerSubmit!())
+  expect(result?.flow.id).toBe(returnedFlow.id)
+  await waitFor(() => expect(lastRenderedFlow).toBe(result?.flow))
+})
+
+test("should resolve with undefined after a rate-limited submission", async () => {
+  const client = await import("../../util/client")
+  jest.spyOn(client, "frontendClient").mockReturnValue({
+    updateLoginFlowRaw: jest.fn().mockRejectedValue(rateLimitedResponseError()),
+  } as unknown as ReturnType<typeof client.frontendClient>)
+
+  renderWithOryElements(
+    <IntlProvider locale="en">
+      <SubmitHarness />
+    </IntlProvider>,
+  )
+
+  expect(await act(() => triggerSubmit!())).toBeUndefined()
+})
+
 function locationChangeRequiredError(redirectBrowserTo: string) {
   const body = {
     error: {
@@ -262,9 +293,7 @@ async function submitSingleSignOnRedirectingTo(
     </IntlProvider>,
   )
 
-  await act(async () => {
-    await triggerSubmit?.({ method: "oidc", provider })
-  })
+  return act(() => triggerSubmit!({ method: "oidc", provider }))
 }
 
 describe("redirect to a single sign-on provider", () => {
@@ -301,13 +330,17 @@ describe("redirect to a single sign-on provider", () => {
 
   test("should keep the form submitting until the page unloads for other providers", async () => {
     useBrowser(iPhoneSafari, 5)
-    await submitSingleSignOnRedirectingTo(googleAuthorizeUrl, "google")
+    const result = await submitSingleSignOnRedirectingTo(
+      googleAuthorizeUrl,
+      "google",
+    )
 
     act(() => {
       jest.advanceTimersByTime(60_000)
     })
 
     expect(screen.getByTestId("submitting").textContent).toBe("true")
+    expect(result).toBeUndefined()
   })
 
   test("should keep the form submitting until the page unloads for Apple in browsers without the sheet", async () => {
@@ -401,7 +434,7 @@ describe("submit gates", () => {
     gate = () => new Promise((resolve) => (pass = resolve))
     await renderGated()
 
-    let submission: Promise<void> | undefined
+    let submission: Promise<OryFlowContainer | undefined> | undefined
     act(() => {
       submission = triggerSubmit?.()
     })
@@ -431,7 +464,7 @@ describe("submit gates", () => {
     gate = () => new Promise((resolve) => (pass = resolve))
     await renderGated()
 
-    let submission: Promise<void> | undefined
+    let submission: Promise<OryFlowContainer | undefined> | undefined
     act(() => {
       submission = triggerSubmit?.()
     })
@@ -468,6 +501,13 @@ describe("submit gates", () => {
 
     expect(submitting).not.toContain("true")
     expect(updateLoginFlowRaw).not.toHaveBeenCalled()
+  })
+
+  test("should resolve with undefined when a submit gate cancels", async () => {
+    gate = () => ({ proceed: false })
+    await renderGated()
+
+    expect(await act(() => triggerSubmit!())).toBeUndefined()
   })
 })
 

@@ -298,7 +298,7 @@ export function OryForm({ children, onAfterSubmit }: OryFormProps) {
 
   const intl = useIntl()
 
-  const onSubmit = useOryFormSubmit(onAfterSubmit)
+  const { onSubmit, onInvalid } = useOryFormSubmit(onAfterSubmit)
 
   const hasMethods = flowContainer.flow.ui.nodes.some((node) => {
     if (isUiNodeInputAttributes(node.attributes)) {
@@ -345,7 +345,7 @@ export function OryForm({ children, onAfterSubmit }: OryFormProps) {
     <Form.Root
       action={flowContainer.flow.ui.action}
       method={flowContainer.flow.ui.method}
-      onSubmit={(e) => void methods.handleSubmit(onSubmit, console.error)(e)}
+      onSubmit={(e) => void methods.handleSubmit(onSubmit, onInvalid)(e)}
     >
       {children}
     </Form.Root>

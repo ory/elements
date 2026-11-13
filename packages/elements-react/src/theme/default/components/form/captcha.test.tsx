@@ -45,7 +45,7 @@ let submit: () => Promise<void>
 
 function Harness() {
   const { formState } = useOryFlow()
-  const onSubmit = useOryFormSubmit()
+  const { onSubmit } = useOryFormSubmit()
   const isNativeSubmitBlocked = useIsOryNativeSubmitBlocked()
   submit = () =>
     onSubmit({

@@ -68,14 +68,14 @@ function OrySettingsFormSectionInner({
 }: PropsWithChildren<OrySettingsFormProps>) {
   const { Card } = useComponents()
   const flowContainer = useOryFlow()
-  const onSubmit = useOryFormSubmit()
+  const { onSubmit, onInvalid } = useOryFormSubmit()
   const methods = useFormContext()
 
   return (
     <Card.SettingsSection
       action={flowContainer.flow.ui.action}
       method={flowContainer.flow.ui.method}
-      onSubmit={(e) => void methods.handleSubmit(onSubmit)(e)}
+      onSubmit={(e) => void methods.handleSubmit(onSubmit, onInvalid)(e)}
       {...rest}
     >
       {children}
