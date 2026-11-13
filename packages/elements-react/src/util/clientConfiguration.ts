@@ -127,6 +127,16 @@ export interface ProjectConfiguration {
    */
   hide_registration_link?: boolean
   /**
+   * Whether to mark the social sign-in or SSO button the user chose last
+   * time on this device with a "Last used" badge on the login card. To do
+   * so, Ory Elements remembers the last used login method in the browser.
+   *
+   * Defaults to `false`. While it is `false`, Ory Elements reads and stores
+   * nothing. Without a custom `lastUsedMethodStorage`, it also removes the
+   * value it kept in `window.localStorage`.
+   */
+  show_last_used_method?: boolean
+  /**
    * The URL for the registration UI.
    */
   registration_ui_url: string

@@ -62,6 +62,13 @@ type FlowErrorHandlerProps<T> = {
    * the default behavior (restart, redirect) proceeds.
    */
   onError?: OryErrorHandler
+
+  /**
+   * Awaited before following a `browser_location_change_required` error, so
+   * that work which must finish before the browser leaves the page can
+   * complete. Must not reject, because a rejection skips the redirect.
+   */
+  beforeBrowserLocationChange?: () => Promise<void>
 }
 
 /**
@@ -135,6 +142,7 @@ export const handleFlowError =
         isBrowserLocationChangeRequired(body) &&
         body.redirect_browser_to
       ) {
+        await opts.beforeBrowserLocationChange?.()
         opts.onRedirect(body.redirect_browser_to, true)
         return
       } else if (

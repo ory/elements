@@ -532,7 +532,7 @@
         {
           "kind": "Function",
           "canonicalReference": "@ory/elements-react!DefaultButtonSocial:function(1)",
-          "docComment": "/**\n * The default implementation of a social button for Ory SSO. It renders a button with a logo and an optional label.\n *\n * @param props - The props for the DefaultButtonSocial component.\n *\n * @returns \n *\n * @category\n *\n * Default Components\n *\n * @group\n *\n * Components\n *\n * @inlineType\n *\n * OryNodeSsoButtonProps\n */\n",
+          "docComment": "/**\n * The default implementation of a social button for Ory SSO. It renders a button with a logo, an optional label, and a \"Last used\" badge when `isLastUsed` is true.\n *\n * @param props - The props for the DefaultButtonSocial component.\n *\n * @returns \n *\n * @category\n *\n * Default Components\n *\n * @group\n *\n * Components\n *\n * @inlineType\n *\n * OryNodeSsoButtonProps\n */\n",
           "excerptTokens": [
             {
               "kind": "Content",
@@ -570,7 +570,7 @@
           "overloadIndex": 1,
           "parameters": [
             {
-              "parameterName": "{ node, logos: providedLogos, isSubmitting, buttonProps, provider }",
+              "parameterName": "{ node, logos: providedLogos, isSubmitting, buttonProps, provider, isLastUsed }",
               "parameterTypeTokenRange": {
                 "startIndex": 0,
                 "endIndex": 0
@@ -1347,7 +1347,7 @@
           "overloadIndex": 1,
           "parameters": [
             {
-              "parameterName": "{ flow, config, children, components: flowOverrideComponents, onSuccess, onValidationError, onError, transientPayload }",
+              "parameterName": "{ flow, config, children, components: flowOverrideComponents, onSuccess, onValidationError, onError, transientPayload, lastUsedMethodStorage }",
               "parameterTypeTokenRange": {
                 "startIndex": 0,
                 "endIndex": 0
@@ -1448,6 +1448,15 @@
             },
             {
               "kind": "Content",
+              "text": ";\n  lastUsedMethodStorage?: "
+            },
+            {
+              "kind": "Reference",
+              "text": "LastUsedMethodStorage",
+              "canonicalReference": "@ory/elements-react!~LastUsedMethodStorage:interface"
+            },
+            {
+              "kind": "Content",
               "text": ";\n}"
             },
             {
@@ -1460,7 +1469,7 @@
           "name": "LoginFlowContextProps",
           "typeTokenRange": {
             "startIndex": 1,
-            "endIndex": 18
+            "endIndex": 20
           }
         },
         {
@@ -1740,7 +1749,7 @@
           "overloadIndex": 1,
           "parameters": [
             {
-              "parameterName": "{ flow, children, components: flowOverrideComponents, config, onSuccess, onValidationError, onError, transientPayload }",
+              "parameterName": "{ flow, children, components: flowOverrideComponents, config, onSuccess, onValidationError, onError, transientPayload, lastUsedMethodStorage }",
               "parameterTypeTokenRange": {
                 "startIndex": 0,
                 "endIndex": 0

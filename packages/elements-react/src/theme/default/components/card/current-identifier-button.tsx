@@ -13,9 +13,11 @@ import { useSession } from "@ory/elements-react/client"
 import { useEffect, useState } from "react"
 // eslint-disable-next-line no-restricted-imports
 import { useFormContext } from "react-hook-form"
-import { findScreenSelectionButton } from "../../../../util/nodes"
+import {
+  findScreenSelectionButton,
+  identifierFromUiNodes,
+} from "../../../../util/nodes"
 import { omitInputAttributes } from "../../../../util/omitAttributes"
-import { isUiNodeInput } from "../../../../util/utilFixSDKTypesHelper"
 import IconArrowLeft from "../../assets/icons/arrow-left.svg"
 import { restartFlowUrl } from "../../utils/url"
 
@@ -267,23 +269,6 @@ export function guessRegistrationBackButton(
       backButtonCandiates.includes(node.attributes.name) &&
       node.group === "default",
   )?.attributes as UiNodeInputAttributes | undefined
-}
-
-// Resolves the identifier from any input node named `identifier` on the flow,
-// regardless of group. Used by the read-only current-identifier indicator on
-// refresh and second factor screens, where the identifier may be present in
-// groups other than `default` or `identifier_first` (for example, the `code`
-// group on the 2FA code-sent screen).
-function identifierFromUiNodes(nodes: UiNode[]): string | undefined {
-  for (const node of nodes) {
-    if (isUiNodeInput(node) && node.attributes.name === "identifier") {
-      const value = node.attributes.value
-      if (typeof value === "string" && value.length > 0) {
-        return value
-      }
-    }
-  }
-  return undefined
 }
 
 // Resolves a human-readable identifier (email, phone number, or username) from

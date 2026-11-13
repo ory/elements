@@ -17,6 +17,10 @@ import { handleFlowError } from "./sdk-helpers"
 import { flowHasErrors } from "./flowHasErrors"
 import { rememberLastIdentifier } from "./lastIdentifier"
 import {
+  recordBeforeBrowserLocationChange,
+  recordConfirmedMethod,
+} from "./last-used-method"
+import {
   OryRecoveryCodesUsage,
   readLookupSecretUsage,
   recoveryCodesReminderThreshold,
@@ -49,6 +53,7 @@ export async function onSubmitLogin(
     onSuccess,
     onValidationError,
     onError,
+    onRecordLastUsedMethod,
     onRecoveryCodesLow,
   }: OnSubmitLoginProps,
 ) {
@@ -82,6 +87,8 @@ export async function onSubmitLogin(
         session: body.session,
         flow,
       })
+
+      await recordConfirmedMethod(method, onRecordLastUsedMethod)
 
       const proceed = () => {
         const didContinueWith = handleContinueWith(body.continue_with, {
@@ -133,6 +140,10 @@ export async function onSubmitLogin(
         config,
         flowType: FlowType.Login,
         onError,
+        beforeBrowserLocationChange: recordBeforeBrowserLocationChange(
+          body,
+          onRecordLastUsedMethod,
+        ),
       }),
     )
 }

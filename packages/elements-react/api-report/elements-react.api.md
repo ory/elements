@@ -176,6 +176,21 @@ export function isUiNodeScript(node: UiNode): node is UiNodeScript;
 export function isUiNodeText(node: UiNode): node is UiNodeText;
 
 // @public
+export type LastUsedMethod = {
+    method: LastUsedMethodName;
+    provider?: string;
+};
+
+// @public
+export type LastUsedMethodName = "oidc" | "saml" | "password" | "code" | "passkey" | "webauthn";
+
+// @public
+export interface LastUsedMethodStorage {
+    get(key: string): Promise<string | null>;
+    set(key: string, value: string): Promise<void>;
+}
+
+// @public
 export type LoginFlowContainer = {
     flowType: FlowType.Login;
     flow: LoginFlow;
@@ -215,6 +230,7 @@ export type OnSubmitHandlerProps<T extends UpdateLoginFlowBody | UpdateRegistrat
     onSuccess?: OrySuccessHandler;
     onValidationError?: OryValidationErrorHandler;
     onError?: OryErrorHandler;
+    onRecordLastUsedMethod?: (entry: LastUsedMethod) => Promise<void>;
 };
 
 // @public
@@ -594,6 +610,7 @@ export type OryNodeSsoButtonProps = {
     provider: string;
     isSubmitting: boolean;
     buttonProps: OryNodeButtonButtonProps;
+    isLastUsed?: boolean;
 };
 
 // @public (undocumented)
@@ -619,6 +636,7 @@ export type OryProviderProps = {
     onValidationError?: OryValidationErrorHandler;
     onError?: OryErrorHandler;
     transientPayload?: OryTransientPayload;
+    lastUsedMethodStorage?: LastUsedMethodStorage;
 } & OryFlowContainer & PropsWithChildren;
 
 // @public
@@ -799,6 +817,7 @@ export interface ProjectConfiguration {
     registration_enabled: boolean;
     registration_ui_url: string;
     settings_ui_url: string;
+    show_last_used_method?: boolean;
     verification_enabled: boolean;
     verification_ui_url: string;
 }
@@ -895,6 +914,9 @@ export function useComponents(): OryFlowComponents;
 export function useIsOryNativeSubmitBlocked(): boolean;
 
 // @public
+export function useLastUsedMethod(): LastUsedMethod | undefined;
+
+// @public
 export function useNodeSorter(): (a: UiNode, b: UiNode, ctx: {
     flowType: string;
 }) => number;
@@ -912,6 +934,11 @@ export function useOryFlow(): FlowContextValue;
 
 // @public
 export function useOryFormBusy(): OryFormBusyState;
+
+// Warning: (ae-internal-missing-underscore) The name "useOryRecordPasskeyChoice" should be prefixed with an underscore because the declaration is marked as @internal
+//
+// @internal
+export function useOryRecordPasskeyChoice(): (method?: "passkey" | "webauthn") => void;
 
 // Warning: (ae-internal-missing-underscore) The name "useOrySubmitGate" should be prefixed with an underscore because the declaration is marked as @internal
 //

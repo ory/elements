@@ -8,6 +8,7 @@ import {
 } from "@ory/elements-react"
 import { useFormContext } from "react-hook-form"
 import { UiNodeGroupEnum } from "@ory/client-fetch"
+import { useOryRecordPasskeyChoice } from "../../../context/last-used-method"
 import { isGroupImmediateSubmit } from "../../../theme/default/utils/form"
 import { findCodeIdentifierNode } from "../../../util/ui"
 
@@ -24,12 +25,16 @@ export function AuthMethodList({
   const { setValue, getValues, formState } = useFormContext()
   const { formState: oryFormState, flow } = useOryFlow()
   const isNativeSubmitBlocked = useIsOryNativeSubmitBlocked()
+  const recordPasskeyChoice = useOryRecordPasskeyChoice()
 
   if (options.length === 0) {
     return null
   }
 
   const handleClick = (group: UiNodeGroupEnum) => {
+    if (group === UiNodeGroupEnum.Passkey) {
+      recordPasskeyChoice()
+    }
     if (isGroupImmediateSubmit(group)) {
       // Required because identifier node is not always defined with code method in aal2
       if (group === "code" && !getValues("identifier")) {

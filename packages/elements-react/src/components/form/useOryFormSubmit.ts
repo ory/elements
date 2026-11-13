@@ -14,6 +14,7 @@ import {
 import { SubmitHandler, useFormContext } from "react-hook-form"
 import { useIntl } from "react-intl"
 import { useOryConfiguration, useOryFlow } from "../../context"
+import { useLastUsedMethodContext } from "../../context/last-used-method"
 import { useRecoveryCodesReminderEnabled } from "../../context/recovery-codes-reminder"
 import { useRunSubmitGates } from "../../context/submit-gate"
 import { FormValues } from "../../types"
@@ -115,6 +116,7 @@ export function useOryFormSubmit(
   const config = useOryConfiguration()
   const runSubmitGates = useRunSubmitGates()
   const recoveryCodesReminderEnabled = useRecoveryCodesReminderEnabled()
+  const { knownIdentifier, record } = useLastUsedMethodContext()
 
   const { onSuccess, onValidationError, onError, transientPayload } =
     flowContainer
@@ -233,6 +235,15 @@ export function useOryFormSubmit(
             })
           }
 
+          const isSingleSignOn =
+            submitData.method === UiNodeGroupEnum.Oidc ||
+            submitData.method === UiNodeGroupEnum.Saml
+          const submittedIdentifier =
+            !isSingleSignOn && "identifier" in submitData
+              ? submitData.identifier
+              : undefined
+          const identifier = submittedIdentifier || knownIdentifier
+
           await onSubmitLogin(flowContainer, config, {
             onRedirect,
             setFlowContainer: handleSuccess,
@@ -241,6 +252,7 @@ export function useOryFormSubmit(
             onValidationError,
             onError: handleError,
             onRecoveryCodesLow,
+            onRecordLastUsedMethod: (entry) => record(entry, identifier),
           })
           break
         }
@@ -267,6 +279,7 @@ export function useOryFormSubmit(
             onSuccess,
             onValidationError,
             onError: handleError,
+            onRecordLastUsedMethod: (entry) => record(entry),
           })
           break
         }

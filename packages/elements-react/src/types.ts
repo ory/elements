@@ -60,6 +60,14 @@ export type OryNodeSsoButtonProps = {
   provider: string
   isSubmitting: boolean
   buttonProps: OryNodeButtonButtonProps
+  /**
+   * Whether the user chose this provider last time on this device. Ory
+   * Elements records the choice when the browser leaves for the provider, so
+   * it doesn't tell whether that sign-in succeeded. Only `true` in login flows
+   * when `show_last_used_method` is on in the project configuration. Custom
+   * components may ignore it.
+   */
+  isLastUsed?: boolean
 }
 
 export type OryNodeAnchorProps = {

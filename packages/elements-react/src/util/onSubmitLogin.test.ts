@@ -4,16 +4,17 @@
 import { FlowType, LoginFlow, loginUrl } from "@ory/client-fetch"
 import { OryElementsConfiguration } from "../context"
 import { fakeJsonResponse } from "../tests/jest/fake-response"
+import { recordSettlingLater } from "../tests/jest/test-utils"
 import { onSubmitLogin } from "./onSubmitLogin"
 import { OrySuccessEvent, OryValidationErrorEvent } from "./events"
 import { LoginFlowContainer } from "./flowContainer"
 import { readLastIdentifier } from "./lastIdentifier"
+import { LastUsedMethod } from "./last-used-method"
 
 beforeEach(() => {
   jest.clearAllMocks()
   window.sessionStorage.clear()
   console.warn = jest.fn()
-  console.error = jest.fn()
 })
 
 afterEach(() => {
@@ -532,6 +533,286 @@ describe("onSubmitLogin", () => {
       proceed()
 
       expect(onRedirect).toHaveBeenCalledWith(loginUrl(mockConfig), true)
+    })
+  })
+
+  describe("last used method", () => {
+    const callbackUrl = "https://example.com/callback"
+    const providerUrl = "https://accounts.example.com/authorize"
+    const nextStepUrl = "https://example.com/next-step"
+
+    function jsonResponseError(status: number, body: unknown) {
+      const response = {
+        status,
+        json: () => Promise.resolve(body),
+        clone: () => response,
+        text: () => Promise.resolve(JSON.stringify(body)),
+        headers: {
+          get: (name: string) =>
+            name === "content-type" ? "application/json" : null,
+          entries: () => [["content-type", "application/json"]],
+        },
+      }
+      return Object.assign(new Error("ResponseError"), {
+        name: "ResponseError",
+        response,
+      })
+    }
+
+    async function respondWith(updateLoginFlowRaw: jest.Mock) {
+      jest
+        .spyOn(await import("./client"), "frontendClient")
+        // eslint-disable-next-line @typescript-eslint/no-unsafe-argument
+        .mockReturnValue({ updateLoginFlowRaw } as any)
+    }
+
+    function succeed() {
+      return respondWith(
+        jest.fn().mockResolvedValue({
+          value: () =>
+            Promise.resolve({
+              session: { id: "s" },
+              continue_with: [
+                {
+                  action: "redirect_browser_to",
+                  redirect_browser_to: callbackUrl,
+                },
+              ],
+            }),
+        }),
+      )
+    }
+
+    function requireBrowserLocationChange(redirectTo = providerUrl) {
+      return respondWith(
+        jest.fn().mockRejectedValue(
+          jsonResponseError(422, {
+            error: { id: "browser_location_change_required", code: 422 },
+            redirect_browser_to: redirectTo,
+          }),
+        ),
+      )
+    }
+
+    function failValidation() {
+      return respondWith(
+        jest.fn().mockRejectedValue(
+          jsonResponseError(400, {
+            id: "test-flow-id",
+            ui: {
+              action: "",
+              method: "POST",
+              nodes: [],
+              messages: [
+                { id: 4000006, text: "Invalid credentials", type: "error" },
+              ],
+            },
+          }),
+        ),
+      )
+    }
+
+    function submitLogin(
+      body: Record<string, unknown>,
+      {
+        onRecordLastUsedMethod,
+        onRedirect = jest.fn(),
+      }: {
+        onRecordLastUsedMethod: (entry: LastUsedMethod) => Promise<void>
+        onRedirect?: jest.Mock
+      },
+    ) {
+      return onSubmitLogin(mockFlow, mockConfig, {
+        body: body as any,
+        onRedirect,
+        setFlowContainer: jest.fn(),
+        onRecordLastUsedMethod,
+      })
+    }
+
+    test("should record password on success before redirecting", async () => {
+      await succeed()
+      const order: unknown[] = []
+      const onRecordLastUsedMethod = recordSettlingLater(order)
+
+      await submitLogin(
+        { method: "password", identifier: "a", password: "b" },
+        {
+          onRecordLastUsedMethod,
+          onRedirect: jest.fn((to: string) => order.push(to)),
+        },
+      )
+
+      expect(onRecordLastUsedMethod).toHaveBeenCalledTimes(1)
+      expect(order).toEqual([{ method: "password" }, callbackUrl])
+    })
+
+    const confirmedMethods = ["code", "passkey", "webauthn"]
+    confirmedMethods.forEach((method) => {
+      test(`should record ${method} on success before redirecting`, async () => {
+        await succeed()
+        const order: unknown[] = []
+
+        await submitLogin(
+          { method },
+          {
+            onRecordLastUsedMethod: recordSettlingLater(order),
+            onRedirect: jest.fn((to: string) => order.push(to)),
+          },
+        )
+
+        expect(order).toEqual([{ method }, callbackUrl])
+      })
+    })
+
+    const singleSignOnMethods = ["oidc", "saml"]
+    singleSignOnMethods.forEach((method) => {
+      test(`should record ${method} with its provider before following browser_location_change_required`, async () => {
+        await requireBrowserLocationChange()
+        const order: unknown[] = []
+        const onRecordLastUsedMethod = recordSettlingLater(order)
+
+        await submitLogin(
+          { method, provider: "google" },
+          {
+            onRecordLastUsedMethod,
+            onRedirect: jest.fn((to: string) => order.push(to)),
+          },
+        )
+
+        expect(onRecordLastUsedMethod).toHaveBeenCalledTimes(1)
+        expect(order).toEqual([{ method, provider: "google" }, providerUrl])
+      })
+    })
+
+    const acceptedBeforeNextStepMethods = ["password", "code"]
+    acceptedBeforeNextStepMethods.forEach((method) => {
+      test(`should record ${method} before following browser_location_change_required to the next step`, async () => {
+        await requireBrowserLocationChange(nextStepUrl)
+        const order: unknown[] = []
+        const onRecordLastUsedMethod = recordSettlingLater(order)
+
+        await submitLogin(
+          { method, identifier: "a" },
+          {
+            onRecordLastUsedMethod,
+            onRedirect: jest.fn((to: string) => order.push(to)),
+          },
+        )
+
+        expect(onRecordLastUsedMethod).toHaveBeenCalledTimes(1)
+        expect(order).toEqual([{ method }, nextStepUrl])
+      })
+    })
+
+    const challengeMethods = ["passkey", "webauthn"]
+    challengeMethods.forEach((method) => {
+      test(`should not record ${method} when browser_location_change_required starts its challenge`, async () => {
+        await requireBrowserLocationChange(nextStepUrl)
+        const onRecordLastUsedMethod = jest.fn(() => Promise.resolve())
+        const onRedirect = jest.fn()
+
+        await submitLogin({ method }, { onRecordLastUsedMethod, onRedirect })
+
+        expect(onRedirect).toHaveBeenCalledWith(nextStepUrl, true)
+        expect(onRecordLastUsedMethod).not.toHaveBeenCalled()
+      })
+    })
+
+    test("should not record on a validation error", async () => {
+      for (const body of [
+        { method: "password", identifier: "a", password: "b" },
+        { method: "oidc", provider: "google" },
+      ]) {
+        await failValidation()
+        const onRecordLastUsedMethod = jest.fn(() => Promise.resolve())
+
+        await submitLogin(body, { onRecordLastUsedMethod })
+
+        expect(onRecordLastUsedMethod).not.toHaveBeenCalled()
+      }
+    })
+
+    const unrecordedMethods = ["identifier_first", "totp", "lookup_secret"]
+    unrecordedMethods.forEach((method) => {
+      test(`should not record ${method}`, async () => {
+        const onRecordLastUsedMethod = jest.fn(() => Promise.resolve())
+        const onRedirect = jest.fn()
+
+        await succeed()
+        await submitLogin({ method }, { onRecordLastUsedMethod, onRedirect })
+        await requireBrowserLocationChange()
+        await submitLogin({ method }, { onRecordLastUsedMethod, onRedirect })
+
+        expect(onRedirect.mock.calls).toEqual([
+          [callbackUrl, true],
+          [providerUrl, true],
+        ])
+        expect(onRecordLastUsedMethod).not.toHaveBeenCalled()
+      })
+    })
+
+    const redirects = [
+      {
+        name: "a password login",
+        body: { method: "password", identifier: "a", password: "b" },
+        respond: succeed,
+        url: callbackUrl,
+      },
+      {
+        name: "a single sign-on redirect",
+        body: { method: "oidc", provider: "google" },
+        respond: requireBrowserLocationChange,
+        url: providerUrl,
+      },
+    ]
+    redirects.forEach(({ name, body, respond, url }) => {
+      test(`should redirect after 250 ms when recording never settles on ${name}`, async () => {
+        await respond()
+        jest.useFakeTimers()
+        try {
+          const onRedirect = jest.fn()
+          const submission = submitLogin(body, {
+            onRecordLastUsedMethod: () => new Promise<void>(() => {}),
+            onRedirect,
+          })
+
+          await jest.advanceTimersByTimeAsync(249)
+          expect(onRedirect).not.toHaveBeenCalled()
+
+          await jest.advanceTimersByTimeAsync(1)
+          await submission
+          expect(onRedirect).toHaveBeenCalledWith(url, true)
+        } finally {
+          jest.useRealTimers()
+        }
+      })
+
+      test(`should redirect when recording rejects on ${name}`, async () => {
+        await respond()
+        const onRedirect = jest.fn()
+
+        await submitLogin(body, {
+          onRecordLastUsedMethod: () => Promise.reject(new Error("boom")),
+          onRedirect,
+        })
+
+        expect(onRedirect).toHaveBeenCalledWith(url, true)
+      })
+
+      test(`should redirect when recording throws on ${name}`, async () => {
+        await respond()
+        const onRedirect = jest.fn()
+
+        await submitLogin(body, {
+          onRecordLastUsedMethod: () => {
+            throw new Error("boom")
+          },
+          onRedirect,
+        })
+
+        expect(onRedirect).toHaveBeenCalledWith(url, true)
+      })
     })
   })
 })

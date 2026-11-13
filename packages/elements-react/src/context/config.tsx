@@ -38,6 +38,7 @@ const defaultProject: ProjectConfiguration = {
   default_redirect_url: "/ui/welcome",
   error_ui_url: "/ui/error",
   hide_ory_branding: false,
+  show_last_used_method: false,
 }
 
 /**

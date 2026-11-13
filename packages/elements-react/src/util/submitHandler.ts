@@ -15,6 +15,7 @@ import {
   OrySuccessHandler,
   OryValidationErrorHandler,
 } from "./events"
+import { LastUsedMethod } from "./last-used-method"
 
 /**
  * Props for the submit handler
@@ -59,4 +60,14 @@ export type OnSubmitHandlerProps<
    * flow, CSRF, not found, replaced). Awaited if it returns a Promise.
    */
   onError?: OryErrorHandler
+
+  /**
+   * Optional callback that records the method the user signed in or signed up
+   * with, for the "Last used" badge. Only login and registration submissions
+   * call it: before the browser leaves for a single sign-on provider, and
+   * after the server accepts a password, code, passkey or WebAuthn
+   * submission. The submission waits for it at most 250 milliseconds and
+   * ignores its errors.
+   */
+  onRecordLastUsedMethod?: (entry: LastUsedMethod) => Promise<void>
 }

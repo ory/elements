@@ -4,6 +4,7 @@
 "use client"
 import { FlowType, LoginFlow } from "@ory/client-fetch"
 import {
+  LastUsedMethodStorage,
   OryClientConfiguration,
   OryErrorHandler,
   OryFlowComponentOverrides,
@@ -76,6 +77,18 @@ export type LoginFlowContextProps = {
    * @see {@link OryTransientPayload}
    */
   transientPayload?: OryTransientPayload
+
+  /**
+   * Optional storage for the last used login method, which Ory Elements
+   * keeps when `config.project.show_last_used_method` is `true`. Defaults to
+   * `window.localStorage`.
+   *
+   * Pass the same storage to `Login` and `Registration`. Both flows record
+   * the method, and a flow without it uses `window.localStorage`.
+   *
+   * @see {@link LastUsedMethodStorage}
+   */
+  lastUsedMethodStorage?: LastUsedMethodStorage
 }
 
 /**
@@ -96,6 +109,7 @@ export function Login({
   onValidationError,
   onError,
   transientPayload,
+  lastUsedMethodStorage,
 }: LoginFlowContextProps) {
   const components = getOryComponents(flowOverrideComponents)
   return (
@@ -108,6 +122,7 @@ export function Login({
       onValidationError={onValidationError}
       onError={onError}
       transientPayload={transientPayload}
+      lastUsedMethodStorage={lastUsedMethodStorage}
     >
       {children ?? <OrySelfServiceFlowCard />}
     </OryProvider>

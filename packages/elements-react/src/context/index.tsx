@@ -29,6 +29,16 @@ export {
 export { useOryFormBusy, type OryFormBusyState } from "./form-busy"
 
 export {
+  useLastUsedMethod,
+  useOryRecordPasskeyChoice,
+} from "./last-used-method"
+export type {
+  LastUsedMethod,
+  LastUsedMethodName,
+  LastUsedMethodStorage,
+} from "../util/last-used-method"
+
+export {
   useOryConfiguration,
   OryConfigurationProvider,
   type OryElementsConfiguration,

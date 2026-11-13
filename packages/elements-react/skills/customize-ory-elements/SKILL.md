@@ -125,6 +125,30 @@ export function Input({ inputProps }: OryNodeInputProps) {
 }
 ```
 
+A `Node.SsoButton` override receives `isLastUsed`. It is `true` on the button of
+the provider that the user chose last time on this device, when
+`config.project.show_last_used_method` is on:
+
+```tsx
+// components/ory/sso-button.tsx
+"use client"
+
+import type { OryNodeSsoButtonProps } from "@ory/elements-react"
+
+export function SsoButton({
+  buttonProps,
+  provider,
+  isLastUsed,
+}: OryNodeSsoButtonProps) {
+  return (
+    <button {...buttonProps} className="my-sso-button">
+      {provider}
+      {isLastUsed && <span className="my-badge">Last used</span>}
+    </button>
+  )
+}
+```
+
 Use the hooks from `@ory/elements-react` for context. They only work below a
 flow component:
 

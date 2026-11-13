@@ -126,6 +126,7 @@ export type LoginFlowContextProps = {
     onValidationError?: OryValidationErrorHandler;
     onError?: OryErrorHandler;
     transientPayload?: OryTransientPayload;
+    lastUsedMethodStorage?: LastUsedMethodStorage;
 };
 
 // @public
@@ -199,6 +200,7 @@ export type VerificationFlowContextProps = {
 // dist/theme/default/flows/consent.d.ts:69:3 - (ae-forgotten-export) The symbol "OryErrorHandler" needs to be exported by the entry point index.d.ts
 // dist/theme/default/flows/login.d.ts:43:3 - (ae-forgotten-export) The symbol "OryValidationErrorHandler" needs to be exported by the entry point index.d.ts
 // dist/theme/default/flows/login.d.ts:58:3 - (ae-forgotten-export) The symbol "OryTransientPayload" needs to be exported by the entry point index.d.ts
+// dist/theme/default/flows/login.d.ts:69:3 - (ae-forgotten-export) The symbol "LastUsedMethodStorage" needs to be exported by the entry point index.d.ts
 
 // (No @packageDocumentation comment for this package)
 

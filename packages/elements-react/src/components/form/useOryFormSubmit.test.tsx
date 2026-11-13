@@ -4,21 +4,39 @@
 import {
   FlowType,
   LoginFlowFromJSON,
+  RegistrationFlowFromJSON,
   SettingsFlowFromJSON,
 } from "@ory/client-fetch"
-import { act, screen, waitFor } from "@testing-library/react"
+import { act, render, screen, waitFor } from "@testing-library/react"
 import { useFormContext, UseFormReturn } from "react-hook-form"
 import loginFlow from "../../../.stub-responses/login/1fa/none/initial-form.json"
+import loginOneStepWrongCredentials from "../../../.stub-responses/login/1fa/unified/password/wrong-credentials.json"
+import loginSecondFactor from "../../../.stub-responses/login/2fa/all-methods/initial-form.json"
+import registrationPassword from "../../../.stub-responses/registration/one-step/password/initial-form.json"
 import settingsFlow from "../../../.stub-responses/settings/all-methods/initial-form.json"
 import { IntlProvider } from "../../context/intl-context"
 import { useOryFlow } from "../../context/flow-context"
+import { OryProvider } from "../../context/provider"
 import {
   OrySubmitGate,
   OrySubmitGateResult,
   useOrySubmitGate,
 } from "../../context/submit-gate"
-import { renderWithOryElements } from "../../tests/jest/test-utils"
+import {
+  defaultConfiguration,
+  memoryLastUsedMethodStorage,
+  renderWithOryElements,
+  selectMethodFlow,
+} from "../../tests/jest/test-utils"
+import { getOryComponents } from "../../theme/default"
 import { FormValues } from "../../types"
+import { OryFlowContainer } from "../../util"
+import {
+  LastUsedMethodStorage,
+  readLastUsedMethod,
+  recordLastUsedMethod,
+} from "../../util/last-used-method"
+import { OryFormProvider } from "./form-provider"
 import {
   useOryFormSubmit,
   withoutForeignMethodFields,
@@ -544,5 +562,176 @@ describe("one-time secrets after a submission", () => {
     await submitPassword({ method: "password", password: "secret" })
 
     expect(form?.getValues("password")).toBeFalsy()
+  })
+})
+
+describe("last used method", () => {
+  beforeEach(() => {
+    // jsdom does not implement navigation and reports location.assign as an
+    // error. Every other error still reaches the console.
+    const consoleError = console.error
+    jest.spyOn(console, "error").mockImplementation((...args: unknown[]) => {
+      if (!String(args[0]).includes("Not implemented: navigation")) {
+        consoleError(...args)
+      }
+    })
+  })
+
+  const successResponse = {
+    value: () =>
+      Promise.resolve({
+        session: { id: "s" },
+        identity: { id: "i" },
+        continue_with: [
+          {
+            action: "redirect_browser_to",
+            redirect_browser_to: "https://example.com/callback",
+          },
+        ],
+      }),
+  }
+
+  async function respondWith(response: {
+    updateLoginFlowRaw?: jest.Mock
+    updateRegistrationFlowRaw?: jest.Mock
+  }) {
+    jest
+      .spyOn(await import("../../util/client"), "frontendClient")
+      // eslint-disable-next-line @typescript-eslint/no-unsafe-argument
+      .mockReturnValue(response as any)
+  }
+
+  function renderSubmit(
+    flow: OryFlowContainer,
+    storage: LastUsedMethodStorage,
+  ) {
+    const config = {
+      ...defaultConfiguration,
+      project: { ...defaultConfiguration.project, show_last_used_method: true },
+    }
+    render(
+      <OryProvider
+        {...flow}
+        config={config}
+        components={getOryComponents()}
+        lastUsedMethodStorage={storage}
+      >
+        <OryFormProvider>
+          <SubmitHarness />
+        </OryFormProvider>
+      </OryProvider>,
+    )
+  }
+
+  test("should store an SSO click on select_method under the flow's identifier", async () => {
+    const storage = memoryLastUsedMethodStorage()
+    await respondWith({
+      updateLoginFlowRaw: jest
+        .fn()
+        .mockRejectedValue(locationChangeRequiredError(googleAuthorizeUrl)),
+    })
+    renderSubmit(selectMethodFlow("jane@example.com"), storage)
+
+    await act(async () => {
+      await triggerSubmit?.({ method: "oidc", provider: "google" })
+    })
+
+    await expect(
+      readLastUsedMethod(storage, "jane@example.com"),
+    ).resolves.toEqual({ method: "oidc", provider: "google" })
+    await expect(readLastUsedMethod(storage)).resolves.toEqual({
+      method: "oidc",
+      provider: "google",
+    })
+  })
+
+  test("should store a password login under the submitted identifier", async () => {
+    const storage = memoryLastUsedMethodStorage()
+    await respondWith({
+      updateLoginFlowRaw: jest.fn().mockResolvedValue(successResponse),
+    })
+    const echoedIdentifierFlow: OryFlowContainer = {
+      flowType: FlowType.Login,
+      flow: LoginFlowFromJSON(loginOneStepWrongCredentials),
+    }
+    renderSubmit(echoedIdentifierFlow, storage)
+
+    await act(async () => {
+      await triggerSubmit?.({
+        method: "password",
+        identifier: "jane@example.com",
+        password: "secret",
+      })
+    })
+
+    await expect(
+      readLastUsedMethod(storage, "jane@example.com"),
+    ).resolves.toEqual({ method: "password" })
+    await expect(
+      readLastUsedMethod(storage, "wrong-email@example.org"),
+    ).resolves.toBeUndefined()
+    await expect(readLastUsedMethod(storage)).resolves.toEqual({
+      method: "password",
+    })
+  })
+
+  test("should store a registration without an identifier entry", async () => {
+    const storage = memoryLastUsedMethodStorage()
+    await respondWith({
+      updateRegistrationFlowRaw: jest.fn().mockResolvedValue(successResponse),
+    })
+    renderSubmit(
+      {
+        flowType: FlowType.Registration,
+        flow: RegistrationFlowFromJSON(registrationPassword),
+      },
+      storage,
+    )
+
+    await act(async () => {
+      await triggerSubmit?.({
+        method: "password",
+        identifier: "jane@example.com",
+        "traits.email": "jane@example.com",
+        password: "secret",
+      })
+    })
+
+    await expect(readLastUsedMethod(storage)).resolves.toEqual({
+      method: "password",
+    })
+    await expect(
+      readLastUsedMethod(storage, "jane@example.com"),
+    ).resolves.toBeUndefined()
+  })
+
+  const secondFactorSubmissions = [
+    { method: "totp", totp_code: "123456" },
+    { method: "code", code: "123456" },
+  ]
+  secondFactorSubmissions.forEach((body) => {
+    test(`should not overwrite the record on an aal2 ${body.method} submit`, async () => {
+      const storage = memoryLastUsedMethodStorage()
+      const google = { method: "oidc", provider: "google" } as const
+      await recordLastUsedMethod(storage, google, "dev@ory.dev")
+      storage.set.mockClear()
+      await respondWith({
+        updateLoginFlowRaw: jest.fn().mockResolvedValue(successResponse),
+      })
+      renderSubmit(
+        {
+          flowType: FlowType.Login,
+          flow: LoginFlowFromJSON(loginSecondFactor),
+        },
+        storage,
+      )
+
+      await act(async () => {
+        await triggerSubmit?.(body)
+      })
+
+      expect(storage.set).not.toHaveBeenCalled()
+      await expect(readLastUsedMethod(storage)).resolves.toEqual(google)
+    })
   })
 })

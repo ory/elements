@@ -3,7 +3,11 @@
 
 import { LoginFlowFromJSON } from "@ory/client-fetch"
 import type { Meta, StoryObj } from "@storybook/react-vite"
-import { config, listOnlySsoProviders } from "../../../../utils"
+import {
+  config,
+  lastUsedMethodStorage,
+  listOnlySsoProviders,
+} from "../../../../utils"
 import { Login } from "../../../../../src/theme/default"
 
 const oidcNodes = LoginFlowFromJSON(
@@ -22,6 +26,11 @@ export default meta
 
 type Story = StoryObj<typeof meta>
 
+const lastUsedConfig = {
+  ...config,
+  project: { ...config.project, show_last_used_method: true },
+}
+
 export const OneSocialButton: Story = {
   args: {
     flow: listOnlySsoProviders(LoginFlowFromJSON(oidcNodes), "oidc", [
@@ -38,6 +47,20 @@ export const TwoSocialButtons: Story = {
       "x",
     ]),
     config,
+  },
+}
+
+export const TwoSocialButtonsLastUsed: Story = {
+  args: {
+    flow: listOnlySsoProviders(LoginFlowFromJSON(oidcNodes), "oidc", [
+      "google",
+      "x",
+    ]),
+    config: lastUsedConfig,
+    lastUsedMethodStorage: lastUsedMethodStorage({
+      method: "oidc",
+      provider: "google",
+    }),
   },
 }
 
@@ -61,6 +84,22 @@ export const FourSocialButtons: Story = {
       "linkedin",
     ]),
     config,
+  },
+}
+
+export const FourSocialButtonsLastUsed: Story = {
+  args: {
+    flow: listOnlySsoProviders(LoginFlowFromJSON(oidcNodes), "oidc", [
+      "google",
+      "x",
+      "github",
+      "linkedin",
+    ]),
+    config: lastUsedConfig,
+    lastUsedMethodStorage: lastUsedMethodStorage({
+      method: "oidc",
+      provider: "github",
+    }),
   },
 }
 

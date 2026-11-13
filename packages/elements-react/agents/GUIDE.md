@@ -252,6 +252,34 @@ export default async function RegistrationPage(props: OryPageParams) {
 }
 ```
 
+## Show the last used sign-in method
+
+Set `show_last_used_method: true` in `project` of `ory.config.ts` to mark the
+social sign-in or SSO button that the user chose last time on this device with a
+"Last used" badge. It is off by default and shows only in login flows.
+
+```ts
+// reference/last-used-method-config.ts
+import type { ProjectConfiguration } from "@ory/elements-react"
+
+export const lastUsedMethod: Pick<
+  ProjectConfiguration,
+  "show_last_used_method"
+> = {
+  show_last_used_method: true,
+}
+```
+
+Set it once in the configuration that every flow component receives, not per
+flow, because with the default storage a flow page that renders with the setting
+off removes the stored choice.
+
+The choice is stored in `localStorage`. To store it elsewhere, pass the same
+`LastUsedMethodStorage` object as `lastUsedMethodStorage` to `Login` and
+`Registration`, or to every `OryProvider` that renders a login or registration
+flow. Read the choice in your own components with `useLastUsedMethod()` below a
+flow component.
+
 ## Mistakes to avoid
 
 - Don't write `Card: { CardHeader: ... }`. The slot is `Card.Header`. Slot names

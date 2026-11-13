@@ -14,6 +14,7 @@ interface FlowErrorHandlerProps<T> {
   config: { sdk: { url: string } }
   flowType: FlowType
   onError?: jest.Mock
+  beforeBrowserLocationChange?: () => Promise<void>
 }
 
 // Define proper types for mocks
@@ -164,6 +165,54 @@ describe("handleFlowError", () => {
       "https://example.com/redirect",
       true,
     )
+  })
+
+  it("should await beforeBrowserLocationChange before redirecting", async () => {
+    const order: string[] = []
+    opts.beforeBrowserLocationChange = () =>
+      new Promise<void>((resolve) => {
+        setTimeout(() => {
+          order.push("beforeBrowserLocationChange settled")
+          resolve()
+        }, 10)
+      })
+    opts.onRedirect = jest.fn((to: string) => {
+      order.push(to)
+    })
+    mockResponse.status = 422
+    mockResponse.json.mockResolvedValue({
+      error: { id: "browser_location_change_required" },
+      redirect_browser_to: "https://example.com/redirect",
+    })
+
+    await handleFlowError(opts)(
+      new ResponseError(mockResponse as unknown as Response),
+    )
+
+    expect(order).toEqual([
+      "beforeBrowserLocationChange settled",
+      "https://example.com/redirect",
+    ])
+  })
+
+  it("should not call beforeBrowserLocationChange for needs-privileged-session redirects", async () => {
+    const beforeBrowserLocationChange = jest.fn(() => Promise.resolve())
+    opts.beforeBrowserLocationChange = beforeBrowserLocationChange
+    mockResponse.status = 403
+    mockResponse.json.mockResolvedValue({
+      error: { id: "session_refresh_required" },
+      redirect_browser_to: "https://example.com/login",
+    })
+
+    await handleFlowError(opts)(
+      new ResponseError(mockResponse as unknown as Response),
+    )
+
+    expect(opts.onRedirect).toHaveBeenCalledWith(
+      "https://example.com/login",
+      true,
+    )
+    expect(beforeBrowserLocationChange).not.toHaveBeenCalled()
   })
 
   it("should handle needs privileged session error", async () => {

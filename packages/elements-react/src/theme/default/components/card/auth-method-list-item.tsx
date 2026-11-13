@@ -7,7 +7,11 @@ import {
   UiNodeGroupEnum,
   UiNodeInputAttributes,
 } from "@ory/client-fetch"
-import { OryCardAuthMethodListItemProps, useOryFlow } from "@ory/elements-react"
+import {
+  OryCardAuthMethodListItemProps,
+  useOryFlow,
+  useOryRecordPasskeyChoice,
+} from "@ory/elements-react"
 import { useEffect, useState } from "react"
 import { defineMessages, useIntl } from "react-intl"
 import { useEventListener, useTimeout } from "usehooks-ts"
@@ -200,6 +204,7 @@ function PasskeyListItem({ passkeyNode, disabled }: PasskeyListItemProps) {
   const [isPasskeyScriptInitalized, setPasskeyScriptInitalized] =
     useState(false)
   const [failedToLoad, setFailedToLoad] = useState(false)
+  const recordPasskeyChoice = useOryRecordPasskeyChoice()
 
   const clickHandler = () => {
     if (!passkeyNode.attributes.onclickTrigger) {
@@ -210,6 +215,7 @@ function PasskeyListItem({ passkeyNode, disabled }: PasskeyListItemProps) {
     }
     const fn = triggerToFunction(passkeyNode.attributes.onclickTrigger)
     if (fn) {
+      recordPasskeyChoice()
       fn()
     } else {
       console.error(

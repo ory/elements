@@ -1,7 +1,11 @@
 // Copyright © 2024 Ory Corp
 // SPDX-License-Identifier: Apache-2.0
 
-import { OryClientConfiguration } from "@ory/elements-react"
+import {
+  LastUsedMethod,
+  LastUsedMethodStorage,
+  OryClientConfiguration,
+} from "@ory/elements-react"
 import {
   LoginFlow,
   LoginFlowActiveEnum,
@@ -10,6 +14,7 @@ import {
   SettingsFlow,
   UiNodeGroupEnum,
 } from "@ory/client-fetch"
+import { recordLastUsedMethod } from "../src/util/last-used-method/store"
 
 export const config: OryClientConfiguration = {
   sdk: {
@@ -29,6 +34,30 @@ export const config: OryClientConfiguration = {
     settings_ui_url: "",
   },
 } satisfies OryClientConfiguration
+
+/**
+ * Returns an in-memory storage for the last used login method that already
+ * holds the given method as the device's last choice.
+ *
+ * @param lastUsed - The method the device used last.
+ */
+export function lastUsedMethodStorage(
+  lastUsed: LastUsedMethod,
+): LastUsedMethodStorage {
+  const values = new Map<string, string>()
+  const memory: LastUsedMethodStorage = {
+    get: (key) => Promise.resolve(values.get(key) ?? null),
+    set: (key, value) => {
+      values.set(key, value)
+      return Promise.resolve()
+    },
+  }
+  const seeded = recordLastUsedMethod(memory, lastUsed)
+  return {
+    get: (key) => seeded.then(() => memory.get(key)),
+    set: (key, value) => seeded.then(() => memory.set(key, value)),
+  }
+}
 
 // TODO(jonas): we neeed to harmonize the error types across the SDKs
 // At the moment, the error types are not consistent across the SDKs.

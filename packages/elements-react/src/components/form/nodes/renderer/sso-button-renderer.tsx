@@ -5,6 +5,7 @@ import { useCallback, useEffect } from "react"
 import { useFormContext } from "react-hook-form"
 import { useDebounceValue } from "usehooks-ts"
 import { useComponents, useOryFlow } from "../../../../context"
+import { useLastUsedMethodContext } from "../../../../context/last-used-method"
 import { OryNodeButtonButtonProps } from "../../../../types"
 import { UiNodeInput } from "../../../../util/utilFixSDKTypesHelper"
 
@@ -31,6 +32,7 @@ export function SSOButtonRenderer({ node }: SsoButtonProps) {
   const attributes = node.attributes
 
   const { formState: oryFormState } = useOryFlow()
+  const { hint } = useLastUsedMethodContext()
 
   const {
     setValue,
@@ -72,6 +74,9 @@ export function SSOButtonRenderer({ node }: SsoButtonProps) {
       buttonProps={buttonProps}
       provider={provider}
       isSubmitting={clicked && oryFormState.isSubmitting}
+      isLastUsed={
+        hint?.method === node.group && hint.provider === attributes.value
+      }
     />
   )
 }

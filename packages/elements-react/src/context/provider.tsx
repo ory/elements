@@ -13,11 +13,13 @@ import {
   OryValidationErrorHandler,
 } from "../util/events"
 import { OryFlowContainer } from "../util/flowContainer"
+import { LastUsedMethodStorage } from "../util/last-used-method"
 import { OryTransientPayload } from "../util/transientPayload"
 import { OryComponentProvider } from "./component"
 import { OryConfigurationProvider } from "./config"
 import { OryFlowProvider } from "./flow-context"
 import { IntlProvider } from "./intl-context"
+import { LastUsedMethodProvider } from "./last-used-method"
 
 /**
  * Props type for the OryProvider component.
@@ -118,6 +120,39 @@ export type OryProviderProps = {
    * ```
    */
   transientPayload?: OryTransientPayload
+
+  /**
+   * Optional storage for the last used login method, which Ory Elements
+   * keeps when `config.project.show_last_used_method` is `true`. Defaults to
+   * `window.localStorage`.
+   *
+   * Pass the same storage to every `OryProvider` that renders a login or
+   * registration flow. Both flows record the method, and a flow without it
+   * uses `window.localStorage`. Define the storage outside any component, so
+   * that it is the same object on every render. Ory Elements does not call
+   * this storage while the setting is off.
+   *
+   * @example
+   * ```tsx
+   * const lastUsedMethodStorage: LastUsedMethodStorage = {
+   *   get: async (key) => window.sessionStorage.getItem(key),
+   *   set: async (key, value) => window.sessionStorage.setItem(key, value),
+   * }
+   *
+   * export function LoginCard({ flow }: { flow: LoginFlow }) {
+   *   return (
+   *     <OryProvider
+   *       config={config}
+   *       flow={flow}
+   *       flowType={FlowType.Login}
+   *       components={components}
+   *       lastUsedMethodStorage={lastUsedMethodStorage}
+   *     />
+   *   )
+   * }
+   * ```
+   */
+  lastUsedMethodStorage?: LastUsedMethodStorage
 } & OryFlowContainer &
   PropsWithChildren
 
@@ -171,6 +206,7 @@ export function OryProvider({
   onValidationError,
   onError,
   transientPayload,
+  lastUsedMethodStorage,
   ...oryFlowProps
 }: OryProviderProps) {
   return (
@@ -189,9 +225,11 @@ export function OryProvider({
           onError={onError}
           transientPayload={transientPayload}
         >
-          <OryComponentProvider components={Components}>
-            {children}
-          </OryComponentProvider>
+          <LastUsedMethodProvider storage={lastUsedMethodStorage}>
+            <OryComponentProvider components={Components}>
+              {children}
+            </OryComponentProvider>
+          </LastUsedMethodProvider>
         </OryFlowProvider>
       </IntlProvider>
     </OryConfigurationProvider>

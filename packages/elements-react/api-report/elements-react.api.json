@@ -1399,6 +1399,201 @@
         },
         {
           "kind": "TypeAlias",
+          "canonicalReference": "@ory/elements-react!LastUsedMethod:type",
+          "docComment": "/**\n * The login method a user chose last time on this device.\n *\n * @group\n *\n * Utilities\n */\n",
+          "excerptTokens": [
+            {
+              "kind": "Content",
+              "text": "export type LastUsedMethod = "
+            },
+            {
+              "kind": "Content",
+              "text": "{\n  method: "
+            },
+            {
+              "kind": "Reference",
+              "text": "LastUsedMethodName",
+              "canonicalReference": "@ory/elements-react!LastUsedMethodName:type"
+            },
+            {
+              "kind": "Content",
+              "text": ";\n  provider?: string;\n}"
+            },
+            {
+              "kind": "Content",
+              "text": ";"
+            }
+          ],
+          "fileUrlPath": "dist/util/last-used-method/types.d.ts",
+          "releaseTag": "Public",
+          "name": "LastUsedMethod",
+          "typeTokenRange": {
+            "startIndex": 1,
+            "endIndex": 4
+          }
+        },
+        {
+          "kind": "TypeAlias",
+          "canonicalReference": "@ory/elements-react!LastUsedMethodName:type",
+          "docComment": "/**\n * The login methods whose last use Ory Elements remembers on the device.\n *\n * @group\n *\n * Utilities\n */\n",
+          "excerptTokens": [
+            {
+              "kind": "Content",
+              "text": "export type LastUsedMethodName = "
+            },
+            {
+              "kind": "Content",
+              "text": "\"oidc\" | \"saml\" | \"password\" | \"code\" | \"passkey\" | \"webauthn\""
+            },
+            {
+              "kind": "Content",
+              "text": ";"
+            }
+          ],
+          "fileUrlPath": "dist/util/last-used-method/types.d.ts",
+          "releaseTag": "Public",
+          "name": "LastUsedMethodName",
+          "typeTokenRange": {
+            "startIndex": 1,
+            "endIndex": 2
+          }
+        },
+        {
+          "kind": "Interface",
+          "canonicalReference": "@ory/elements-react!LastUsedMethodStorage:interface",
+          "docComment": "/**\n * A key-value store for the last used login method. The default keeps the value in `window.localStorage`. Supply your own to keep it elsewhere.\n *\n * The storage has to survive page loads, because Ory Elements leaves the page for the identity provider and after a successful sign-in, so an in-memory store loses the choice. Define it outside any component, so that it is the same object on every render, and pass it from a client component, because a server component cannot pass functions.\n *\n * @example\n *\n * This storage keeps the choice in `window.sessionStorage` until the tab closes. Reading `window.sessionStorage` throws when the browser blocks site data, so it reads it inside `try`.\n * ```ts\n * function sessionStore(): Storage | undefined {\n *   try {\n *     return window.sessionStorage\n *   } catch {\n *     return undefined\n *   }\n * }\n *\n * export const lastUsedMethodStorage: LastUsedMethodStorage = {\n *   get: async (key) => sessionStore()?.getItem(key) ?? null,\n *   set: async (key, value) => {\n *     sessionStore()?.setItem(key, value)\n *   },\n * }\n * ```\n *\n * @group\n *\n * Utilities\n */\n",
+          "excerptTokens": [
+            {
+              "kind": "Content",
+              "text": "export interface LastUsedMethodStorage "
+            }
+          ],
+          "fileUrlPath": "dist/util/last-used-method/types.d.ts",
+          "releaseTag": "Public",
+          "name": "LastUsedMethodStorage",
+          "preserveMemberOrder": false,
+          "members": [
+            {
+              "kind": "MethodSignature",
+              "canonicalReference": "@ory/elements-react!LastUsedMethodStorage#get:member(1)",
+              "docComment": "/**\n * Returns the stored value, or `null` when nothing is stored.\n *\n * @param key - The storage key.\n */\n",
+              "excerptTokens": [
+                {
+                  "kind": "Content",
+                  "text": "get(key: "
+                },
+                {
+                  "kind": "Content",
+                  "text": "string"
+                },
+                {
+                  "kind": "Content",
+                  "text": "): "
+                },
+                {
+                  "kind": "Reference",
+                  "text": "Promise",
+                  "canonicalReference": "!Promise:interface"
+                },
+                {
+                  "kind": "Content",
+                  "text": "<string | null>"
+                },
+                {
+                  "kind": "Content",
+                  "text": ";"
+                }
+              ],
+              "isOptional": false,
+              "returnTypeTokenRange": {
+                "startIndex": 3,
+                "endIndex": 5
+              },
+              "releaseTag": "Public",
+              "overloadIndex": 1,
+              "parameters": [
+                {
+                  "parameterName": "key",
+                  "parameterTypeTokenRange": {
+                    "startIndex": 1,
+                    "endIndex": 2
+                  },
+                  "isOptional": false
+                }
+              ],
+              "name": "get"
+            },
+            {
+              "kind": "MethodSignature",
+              "canonicalReference": "@ory/elements-react!LastUsedMethodStorage#set:member(1)",
+              "docComment": "/**\n * Stores the value, replacing any previous value.\n *\n * @param key - The storage key.\n *\n * @param value - The value to store.\n */\n",
+              "excerptTokens": [
+                {
+                  "kind": "Content",
+                  "text": "set(key: "
+                },
+                {
+                  "kind": "Content",
+                  "text": "string"
+                },
+                {
+                  "kind": "Content",
+                  "text": ", value: "
+                },
+                {
+                  "kind": "Content",
+                  "text": "string"
+                },
+                {
+                  "kind": "Content",
+                  "text": "): "
+                },
+                {
+                  "kind": "Reference",
+                  "text": "Promise",
+                  "canonicalReference": "!Promise:interface"
+                },
+                {
+                  "kind": "Content",
+                  "text": "<void>"
+                },
+                {
+                  "kind": "Content",
+                  "text": ";"
+                }
+              ],
+              "isOptional": false,
+              "returnTypeTokenRange": {
+                "startIndex": 5,
+                "endIndex": 7
+              },
+              "releaseTag": "Public",
+              "overloadIndex": 1,
+              "parameters": [
+                {
+                  "parameterName": "key",
+                  "parameterTypeTokenRange": {
+                    "startIndex": 1,
+                    "endIndex": 2
+                  },
+                  "isOptional": false
+                },
+                {
+                  "parameterName": "value",
+                  "parameterTypeTokenRange": {
+                    "startIndex": 3,
+                    "endIndex": 4
+                  },
+                  "isOptional": false
+                }
+              ],
+              "name": "set"
+            }
+          ],
+          "extendsTokenRanges": []
+        },
+        {
+          "kind": "TypeAlias",
           "canonicalReference": "@ory/elements-react!LoginFlowContainer:type",
           "docComment": "/**\n * A flow container for the {@link LoginFlow}\n *\n * @interface\n */\n",
           "excerptTokens": [
@@ -1744,7 +1939,25 @@
             },
             {
               "kind": "Content",
-              "text": ";\n}"
+              "text": ";\n  onRecordLastUsedMethod?: (entry: "
+            },
+            {
+              "kind": "Reference",
+              "text": "LastUsedMethod",
+              "canonicalReference": "@ory/elements-react!LastUsedMethod:type"
+            },
+            {
+              "kind": "Content",
+              "text": ") => "
+            },
+            {
+              "kind": "Reference",
+              "text": "Promise",
+              "canonicalReference": "!Promise:interface"
+            },
+            {
+              "kind": "Content",
+              "text": "<void>;\n}"
             },
             {
               "kind": "Content",
@@ -1769,7 +1982,7 @@
           ],
           "typeTokenRange": {
             "startIndex": 11,
-            "endIndex": 22
+            "endIndex": 26
           }
         },
         {
@@ -5096,7 +5309,7 @@
             },
             {
               "kind": "Content",
-              "text": ";\n}"
+              "text": ";\n  isLastUsed?: boolean;\n}"
             },
             {
               "kind": "Content",
@@ -5256,7 +5469,7 @@
           "overloadIndex": 1,
           "parameters": [
             {
-              "parameterName": "{ children, components: Components, config, onSuccess, onValidationError, onError, transientPayload, ...oryFlowProps }",
+              "parameterName": "{ children, components: Components, config, onSuccess, onValidationError, onError, transientPayload, lastUsedMethodStorage, ...oryFlowProps }",
               "parameterTypeTokenRange": {
                 "startIndex": 0,
                 "endIndex": 0
@@ -5339,6 +5552,15 @@
             },
             {
               "kind": "Content",
+              "text": ";\n  lastUsedMethodStorage?: "
+            },
+            {
+              "kind": "Reference",
+              "text": "LastUsedMethodStorage",
+              "canonicalReference": "@ory/elements-react!LastUsedMethodStorage:interface"
+            },
+            {
+              "kind": "Content",
               "text": ";\n} & "
             },
             {
@@ -5365,7 +5587,7 @@
           "name": "OryProviderProps",
           "typeTokenRange": {
             "startIndex": 1,
-            "endIndex": 17
+            "endIndex": 19
           }
         },
         {
@@ -6871,6 +7093,33 @@
             },
             {
               "kind": "PropertySignature",
+              "canonicalReference": "@ory/elements-react!ProjectConfiguration#show_last_used_method:member",
+              "docComment": "/**\n * Whether to mark the social sign-in or SSO button the user chose last time on this device with a \"Last used\" badge on the login card. To do so, Ory Elements remembers the last used login method in the browser.\n *\n * Defaults to `false`. While it is `false`, Ory Elements reads and stores nothing. Without a custom `lastUsedMethodStorage`, it also removes the value it kept in `window.localStorage`.\n */\n",
+              "excerptTokens": [
+                {
+                  "kind": "Content",
+                  "text": "show_last_used_method?: "
+                },
+                {
+                  "kind": "Content",
+                  "text": "boolean"
+                },
+                {
+                  "kind": "Content",
+                  "text": ";"
+                }
+              ],
+              "isReadonly": false,
+              "isOptional": true,
+              "releaseTag": "Public",
+              "name": "show_last_used_method",
+              "propertyTypeTokenRange": {
+                "startIndex": 1,
+                "endIndex": 2
+              }
+            },
+            {
+              "kind": "PropertySignature",
               "canonicalReference": "@ory/elements-react!ProjectConfiguration#verification_enabled:member",
               "docComment": "/**\n * Whether verification is enabled.\n *\n * Currently unused.\n */\n",
               "excerptTokens": [
@@ -7729,6 +7978,39 @@
           "overloadIndex": 1,
           "parameters": [],
           "name": "useComponents"
+        },
+        {
+          "kind": "Function",
+          "canonicalReference": "@ory/elements-react!useLastUsedMethod:function(1)",
+          "docComment": "/**\n * Returns the login method the user chose last time on this device, for the current login screen:\n *\n * - On any screen that carries an identifier, including a form that shows the entered identifier again after an error, only the method last used with that identifier. - On `select_method` without an identifier, nothing. - Otherwise, the last method used on this device. This covers an empty first screen, in both identifier-first and one-step logins.\n *\n * @returns The last used method. `undefined` while it loads, when there is none, when `show_last_used_method` is off, outside login flows, and on second factor screens.\n *\n * @example\n * ```tsx\n * import { useLastUsedMethod } from \"@ory/elements-react\"\n *\n * function LastUsedHint() {\n *   const lastUsed = useLastUsedMethod()\n *   if (lastUsed?.method !== \"oidc\") {\n *     return null\n *   }\n *   return <p>You signed in with {lastUsed.provider} last time.</p>\n * }\n * ```\n *\n * @group\n *\n * Hooks\n */\n",
+          "excerptTokens": [
+            {
+              "kind": "Content",
+              "text": "export declare function useLastUsedMethod(): "
+            },
+            {
+              "kind": "Reference",
+              "text": "LastUsedMethod",
+              "canonicalReference": "@ory/elements-react!LastUsedMethod:type"
+            },
+            {
+              "kind": "Content",
+              "text": " | undefined"
+            },
+            {
+              "kind": "Content",
+              "text": ";"
+            }
+          ],
+          "fileUrlPath": "dist/context/last-used-method.d.ts",
+          "returnTypeTokenRange": {
+            "startIndex": 1,
+            "endIndex": 3
+          },
+          "releaseTag": "Public",
+          "overloadIndex": 1,
+          "parameters": [],
+          "name": "useLastUsedMethod"
         },
         {
           "kind": "Function",

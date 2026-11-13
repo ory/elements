@@ -4,6 +4,27 @@
 import { UiNode, UiNodeInputAttributes, UiText } from "@ory/client-fetch"
 import { uiTextToFormattedMessage } from "./i18n"
 import { useIntl } from "react-intl"
+import { isUiNodeInput } from "./utilFixSDKTypesHelper"
+
+/**
+ * Finds the identifier the flow carries, in any group. Second factor screens,
+ * for example, carry it in the `code` group.
+ *
+ * @param nodes - The flow's UI nodes.
+ * @returns The value of the first input node named `identifier` that has a
+ * non-empty value, or `undefined` when there is none.
+ */
+export function identifierFromUiNodes(nodes: UiNode[]): string | undefined {
+  for (const node of nodes) {
+    if (isUiNodeInput(node) && node.attributes.name === "identifier") {
+      const value = node.attributes.value
+      if (typeof value === "string" && value.length > 0) {
+        return value
+      }
+    }
+  }
+  return undefined
+}
 
 export function findScreenSelectionButton(
   nodes: UiNode[],
