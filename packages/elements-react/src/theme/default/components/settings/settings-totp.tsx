@@ -113,10 +113,8 @@ function SettingsTotpLink({
         <DefaultHorizontalDivider />
       </div>
       <div className="flex justify-center rounded-cards bg-interface-background-default-secondary p-8">
-        <div className="aspect-square h-44 bg-[white]">
-          <div className="-m-3 antialiased mix-blend-multiply">
-            <Node node={totpImage} />
-          </div>
+        <div className="aspect-square h-44 bg-[white] p-2">
+          <Node node={totpImage} />
         </div>
       </div>
       <div className="flex flex-col gap-6">
