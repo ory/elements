@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "توهان جا بيڪ اپ ڪوڊ گهٽجي رهيا آهن",
   "login.lookup_secret.reminder.title-last": "اهو توهان جو آخري بيڪ اپ ڪوڊ هو",
   "settings.lookup_secret.used": "استعمال ٿيل",
-  "settings.lookup_secret.used-at": "{date} تي استعمال ٿيل"
+  "settings.lookup_secret.used-at": "{date} تي استعمال ٿيل",
+  "forms.resend-code.sent": "ڪوڊ موڪليو ويو",
+  "login.last-used-badge": "آخري ڀيرو استعمال ٿيل"
 }

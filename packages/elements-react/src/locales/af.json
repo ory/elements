@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "Jou rugsteunkodes raak min",
   "login.lookup_secret.reminder.title-last": "Dit was jou laaste rugsteunherstelkode",
   "settings.lookup_secret.used": "Gebruik",
-  "settings.lookup_secret.used-at": "Gebruik op {date}"
+  "settings.lookup_secret.used-at": "Gebruik op {date}",
+  "forms.resend-code.sent": "Kode gestuur",
+  "login.last-used-badge": "Laas gebruik"
 }

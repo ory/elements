@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "Камдык коддоруңуз аз калды",
   "login.lookup_secret.reminder.title-last": "Бул сиздин акыркы камдык калыбына келтирүү кодуңуз эле",
   "settings.lookup_secret.used": "Колдонулган",
-  "settings.lookup_secret.used-at": "{date} колдонулган"
+  "settings.lookup_secret.used-at": "{date} колдонулган",
+  "forms.resend-code.sent": "Код жөнөтүлдү",
+  "login.last-used-badge": "Акыркы жолу колдонулган"
 }

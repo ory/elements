@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "Таны нөөц кодууд дуусах дөхөж байна",
   "login.lookup_secret.reminder.title-last": "Энэ таны сүүлийн нөөц сэргээх код байсан",
   "settings.lookup_secret.used": "Ашигласан",
-  "settings.lookup_secret.used-at": "{date}-д ашигласан"
+  "settings.lookup_secret.used-at": "{date}-д ашигласан",
+  "forms.resend-code.sent": "Код илгээгдлээ",
+  "login.last-used-badge": "Сүүлд ашигласан"
 }

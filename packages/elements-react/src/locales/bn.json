@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "আপনার ব্যাকআপ কোড প্রায় শেষ",
   "login.lookup_secret.reminder.title-last": "ওটিই ছিল আপনার শেষ ব্যাকআপ কোড",
   "settings.lookup_secret.used": "ব্যবহৃত",
-  "settings.lookup_secret.used-at": "{date}-এ ব্যবহৃত"
+  "settings.lookup_secret.used-at": "{date}-এ ব্যবহৃত",
+  "forms.resend-code.sent": "কোড পাঠানো হয়েছে",
+  "login.last-used-badge": "সর্বশেষ ব্যবহৃত"
 }

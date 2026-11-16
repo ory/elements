@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "Zmanjkuje vam varnostnih kod za obnovitev",
   "login.lookup_secret.reminder.title-last": "To je bila vaša zadnja rezervna koda za obnovitev",
   "settings.lookup_secret.used": "Uporabljeno",
-  "settings.lookup_secret.used-at": "Uporabljeno {date}"
+  "settings.lookup_secret.used-at": "Uporabljeno {date}",
+  "forms.resend-code.sent": "Koda je poslana",
+  "login.last-used-badge": "Nazadnje uporabljeno"
 }

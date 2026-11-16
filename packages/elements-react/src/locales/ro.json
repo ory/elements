@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "Mai aveți puține coduri de recuperare de rezervă",
   "login.lookup_secret.reminder.title-last": "Acesta a fost ultimul tău cod de recuperare de rezervă",
   "settings.lookup_secret.used": "Utilizat",
-  "settings.lookup_secret.used-at": "Utilizat la {date}"
+  "settings.lookup_secret.used-at": "Utilizat la {date}",
+  "forms.resend-code.sent": "Cod trimis",
+  "login.last-used-badge": "Utilizat ultima dată"
 }

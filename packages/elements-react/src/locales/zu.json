@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "Ususele namakhodi ambalwa okubuyisela emuva",
   "login.lookup_secret.reminder.title-last": "Leyo bekuyikhodi yakho yokugcina yokubuyisela emuva",
   "settings.lookup_secret.used": "Isetshenzisiwe",
-  "settings.lookup_secret.used-at": "Isetshenziswe ngo-{date}"
+  "settings.lookup_secret.used-at": "Isetshenziswe ngo-{date}",
+  "forms.resend-code.sent": "Ikhodi ithunyelwe",
+  "login.last-used-badge": "Kugcine ukusetshenziswa"
 }

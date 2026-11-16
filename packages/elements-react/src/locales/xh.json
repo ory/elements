@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "Iikhowudi zakho zokugcina seziza kuphela",
   "login.lookup_secret.reminder.title-last": "Leyo ibiyikhowudi yakho yokugqibela yokubuyisela egciniweyo",
   "settings.lookup_secret.used": "Isetyenzisiwe",
-  "settings.lookup_secret.used-at": "Isetyenziswe ngo-{date}"
+  "settings.lookup_secret.used-at": "Isetyenziswe ngo-{date}",
+  "forms.resend-code.sent": "Ikhowudi ithunyelwe",
+  "login.last-used-badge": "Igqityelwe ukusetyenziswa"
 }

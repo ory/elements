@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "Kode cadangan Anda hampir habis",
   "login.lookup_secret.reminder.title-last": "Itu kode cadangan terakhir Anda",
   "settings.lookup_secret.used": "Digunakan",
-  "settings.lookup_secret.used-at": "Digunakan {date}"
+  "settings.lookup_secret.used-at": "Digunakan {date}",
+  "forms.resend-code.sent": "Kode terkirim",
+  "login.last-used-badge": "Terakhir digunakan"
 }

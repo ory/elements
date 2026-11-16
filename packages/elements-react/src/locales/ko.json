@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "백업 복구 코드가 얼마 남지 않았습니다",
   "login.lookup_secret.reminder.title-last": "마지막 백업 코드가 사용되었습니다",
   "settings.lookup_secret.used": "사용됨",
-  "settings.lookup_secret.used-at": "{date}에 사용됨"
+  "settings.lookup_secret.used-at": "{date}에 사용됨",
+  "forms.resend-code.sent": "코드 전송 완료",
+  "login.last-used-badge": "최근 사용"
 }

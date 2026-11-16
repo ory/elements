@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "Kode cadangan anjeun kari saeutik",
   "login.lookup_secret.reminder.title-last": "Éta kode pamulihan cadangan anjeun anu pangahirna",
   "settings.lookup_secret.used": "Geus dianggo",
-  "settings.lookup_secret.used-at": "Dianggo {date}"
+  "settings.lookup_secret.used-at": "Dianggo {date}",
+  "forms.resend-code.sent": "Kode geus dikirim",
+  "login.last-used-badge": "Panungtungan dianggo"
 }

@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "زاپاس كودلىرىڭىز ئاز قالدى",
   "login.lookup_secret.reminder.title-last": "بۇ سىزنىڭ ئەڭ ئاخىرقى زاپاس ئەسلىگە كەلتۈرۈش كودىڭىز ئىدى",
   "settings.lookup_secret.used": "ئىشلىتىلگەن",
-  "settings.lookup_secret.used-at": "{date} دا ئىشلىتىلگەن"
+  "settings.lookup_secret.used-at": "{date} دا ئىشلىتىلگەن",
+  "forms.resend-code.sent": "كود ئەۋەتىلدى",
+  "login.last-used-badge": "ئالدىنقى قېتىم ئىشلىتىلگەن"
 }

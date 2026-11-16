@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "আপোনাৰ বেকআপ ক'ড কমি আহিছে",
   "login.lookup_secret.reminder.title-last": "সেয়া আপোনাৰ শেষ বেকআপ ক'ড আছিল",
   "settings.lookup_secret.used": "ব্যৱহৃত",
-  "settings.lookup_secret.used-at": "{date}ত ব্যৱহৃত"
+  "settings.lookup_secret.used-at": "{date}ত ব্যৱহৃত",
+  "forms.resend-code.sent": "ক'ড প্ৰেৰণ কৰা হৈছে",
+  "login.last-used-badge": "শেষবাৰ ব্যৱহৃত"
 }

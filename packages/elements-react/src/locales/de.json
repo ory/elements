@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "Ihre Backup-Wiederherstellungscodes werden knapp",
   "login.lookup_secret.reminder.title-last": "Das war Ihr letzter Backup-Wiederherstellungscode",
   "settings.lookup_secret.used": "Verwendet",
-  "settings.lookup_secret.used-at": "Verwendet am {date}"
+  "settings.lookup_secret.used-at": "Verwendet am {date}",
+  "forms.resend-code.sent": "Code gesendet",
+  "login.last-used-badge": "Zuletzt verwendet"
 }

@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "Ju kanë mbetur pak kode rezervë",
   "login.lookup_secret.reminder.title-last": "Ky ishte kodi yt i fundit rezervë",
   "settings.lookup_secret.used": "I përdorur",
-  "settings.lookup_secret.used-at": "Përdorur më {date}"
+  "settings.lookup_secret.used-at": "Përdorur më {date}",
+  "forms.resend-code.sent": "Kodi u dërgua",
+  "login.last-used-badge": "Përdorur së fundmi"
 }

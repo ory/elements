@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "Du har få reservekoder igjen",
   "login.lookup_secret.reminder.title-last": "Det var den siste reservekoden din",
   "settings.lookup_secret.used": "Brukt",
-  "settings.lookup_secret.used-at": "Brukt {date}"
+  "settings.lookup_secret.used-at": "Brukt {date}",
+  "forms.resend-code.sent": "Kode sendt",
+  "login.last-used-badge": "Sist brukt"
 }

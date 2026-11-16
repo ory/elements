@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "Dochádzajú vám záložné kódy na obnovu",
   "login.lookup_secret.reminder.title-last": "To bol váš posledný záložný kód na obnovu",
   "settings.lookup_secret.used": "Použitý",
-  "settings.lookup_secret.used-at": "Použitý {date}"
+  "settings.lookup_secret.used-at": "Použitý {date}",
+  "forms.resend-code.sent": "Kód bol odoslaný",
+  "login.last-used-badge": "Naposledy použité"
 }

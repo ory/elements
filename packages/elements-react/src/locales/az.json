@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "Ehtiyat bərpa kodlarınız azalır",
   "login.lookup_secret.reminder.title-last": "Bu, son ehtiyat bərpa kodunuz idi",
   "settings.lookup_secret.used": "İstifadə olunub",
-  "settings.lookup_secret.used-at": "{date} tarixində istifadə olunub"
+  "settings.lookup_secret.used-at": "{date} tarixində istifadə olunub",
+  "forms.resend-code.sent": "Kod göndərildi",
+  "login.last-used-badge": "Sonuncu dəfə istifadə edilib"
 }

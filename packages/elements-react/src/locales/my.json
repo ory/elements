@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "သင့်အရန်ကုဒ်များ လက်ကျန်နည်းနေပါပြီ",
   "login.lookup_secret.reminder.title-last": "ဒါက သင့်ရဲ့ နောက်ဆုံး အရန် ပြန်လည်ရယူရေးကုဒ်ပါ",
   "settings.lookup_secret.used": "အသုံးပြုပြီး",
-  "settings.lookup_secret.used-at": "{date} တွင် အသုံးပြုပြီး"
+  "settings.lookup_secret.used-at": "{date} တွင် အသုံးပြုပြီး",
+  "forms.resend-code.sent": "ကုဒ် ပို့ပြီးပါပြီ",
+  "login.last-used-badge": "နောက်ဆုံး အသုံးပြုခဲ့သည်"
 }

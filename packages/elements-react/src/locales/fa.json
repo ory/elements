@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "کدهای بازیابی پشتیبان‌تان رو به اتمام است",
   "login.lookup_secret.reminder.title-last": "آن آخرین کد بازیابی پشتیبان شما بود",
   "settings.lookup_secret.used": "استفاده‌شده",
-  "settings.lookup_secret.used-at": "استفاده‌شده در {date}"
+  "settings.lookup_secret.used-at": "استفاده‌شده در {date}",
+  "forms.resend-code.sent": "کد ارسال شد",
+  "login.last-used-badge": "آخرین بار استفاده‌شده"
 }

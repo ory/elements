@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "Bạn sắp hết mã khôi phục dự phòng",
   "login.lookup_secret.reminder.title-last": "Đó là mã khôi phục dự phòng cuối cùng của bạn",
   "settings.lookup_secret.used": "Đã sử dụng",
-  "settings.lookup_secret.used-at": "Đã sử dụng vào {date}"
+  "settings.lookup_secret.used-at": "Đã sử dụng vào {date}",
+  "forms.resend-code.sent": "Đã gửi mã",
+  "login.last-used-badge": "Dùng lần trước"
 }

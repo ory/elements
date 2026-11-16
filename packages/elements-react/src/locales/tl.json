@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "Kaunti na lang ang natitira mong mga backup code",
   "login.lookup_secret.reminder.title-last": "Iyon na ang huli mong backup code",
   "settings.lookup_secret.used": "Nagamit na",
-  "settings.lookup_secret.used-at": "Ginamit noong {date}"
+  "settings.lookup_secret.used-at": "Ginamit noong {date}",
+  "forms.resend-code.sent": "Naipadala na ang code",
+  "login.last-used-badge": "Huling ginamit"
 }

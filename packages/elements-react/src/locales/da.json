@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "Du har kun få backup-gendannelseskoder tilbage",
   "login.lookup_secret.reminder.title-last": "Det var din sidste backupkode",
   "settings.lookup_secret.used": "Brugt",
-  "settings.lookup_secret.used-at": "Brugt den {date}"
+  "settings.lookup_secret.used-at": "Brugt den {date}",
+  "forms.resend-code.sent": "Kode sendt",
+  "login.last-used-badge": "Sidst brugt"
 }

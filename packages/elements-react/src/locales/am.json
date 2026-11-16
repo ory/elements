@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "የመጠባበቂያ ኮዶችዎ ሊያልቁ ነው",
   "login.lookup_secret.reminder.title-last": "ያ የመጨረሻው የመጠባበቂያ ኮድዎ ነበር",
   "settings.lookup_secret.used": "ጥቅም ላይ ውሏል",
-  "settings.lookup_secret.used-at": "{date} ላይ ጥቅም ላይ ውሏል"
+  "settings.lookup_secret.used-at": "{date} ላይ ጥቅም ላይ ውሏል",
+  "forms.resend-code.sent": "ኮድ ተልኳል",
+  "login.last-used-badge": "ለመጨረሻ ጊዜ የተጠቀሙበት"
 }

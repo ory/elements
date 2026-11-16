@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "Сақтық кодтарыңыз аз қалды",
   "login.lookup_secret.reminder.title-last": "Бұл сіздің соңғы сақтық қалпына келтіру кодыңыз еді",
   "settings.lookup_secret.used": "Пайдаланылған",
-  "settings.lookup_secret.used-at": "{date} күні пайдаланылды"
+  "settings.lookup_secret.used-at": "{date} күні пайдаланылды",
+  "forms.resend-code.sent": "Код жіберілді",
+  "login.last-used-badge": "Соңғы рет пайдаланылған"
 }

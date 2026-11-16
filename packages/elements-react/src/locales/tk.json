@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "Ätiýaçlyk dikeltme kodlaryňyz azalyp barýar",
   "login.lookup_secret.reminder.title-last": "Bu siziň iň soňky ätiýaçlyk dikeltme koduňyzdy",
   "settings.lookup_secret.used": "Ulanyldy",
-  "settings.lookup_secret.used-at": "{date} ulanyldy"
+  "settings.lookup_secret.used-at": "{date} ulanyldy",
+  "forms.resend-code.sent": "Kod iberildi",
+  "login.last-used-badge": "Soňky gezek ulanylan"
 }

@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "ਤੁਹਾਡੇ ਬੈਕਅੱਪ ਰਿਕਵਰੀ ਕੋਡ ਘੱਟ ਰਹਿ ਗਏ ਹਨ",
   "login.lookup_secret.reminder.title-last": "ਇਹ ਤੁਹਾਡਾ ਆਖਰੀ ਬੈਕਅੱਪ ਕੋਡ ਸੀ",
   "settings.lookup_secret.used": "ਵਰਤਿਆ ਗਿਆ",
-  "settings.lookup_secret.used-at": "{date} ਨੂੰ ਵਰਤਿਆ ਗਿਆ"
+  "settings.lookup_secret.used-at": "{date} ਨੂੰ ਵਰਤਿਆ ਗਿਆ",
+  "forms.resend-code.sent": "ਕੋਡ ਭੇਜਿਆ ਗਿਆ",
+  "login.last-used-badge": "ਪਿਛਲੀ ਵਾਰ ਵਰਤਿਆ"
 }

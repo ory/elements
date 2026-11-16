@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "Koodu ndabere gị na-agwụ agwụ",
   "login.lookup_secret.reminder.title-last": "Nke ahụ bụ koodu ndabere ikpeazụ gị",
   "settings.lookup_secret.used": "Ejirila ya",
-  "settings.lookup_secret.used-at": "Ejiri ya na {date}"
+  "settings.lookup_secret.used-at": "Ejiri ya na {date}",
+  "forms.resend-code.sent": "Ezipụla koodu",
+  "login.last-used-badge": "Nke e jiri ikpeazụ"
 }

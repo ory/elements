@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "तपाईंका ब्याकअप कोडहरू सकिन लागेका छन्",
   "login.lookup_secret.reminder.title-last": "त्यो तपाईंको अन्तिम ब्याकअप कोड थियो",
   "settings.lookup_secret.used": "प्रयोग गरिएको",
-  "settings.lookup_secret.used-at": "{date} मा प्रयोग गरिएको"
+  "settings.lookup_secret.used-at": "{date} मा प्रयोग गरिएको",
+  "forms.resend-code.sent": "कोड पठाइयो",
+  "login.last-used-badge": "पछिल्लो पटक प्रयोग गरिएको"
 }

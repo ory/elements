@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "I ka kope kodew dɔɔnin dɔrɔn de tɔlen bɛ i bolo",
   "login.lookup_secret.reminder.title-last": "O tun ye i ka kope seginni kode laban ye",
   "settings.lookup_secret.used": "Kɛlen baara la",
-  "settings.lookup_secret.used-at": "Kɛlen baara la {date}"
+  "settings.lookup_secret.used-at": "Kɛlen baara la {date}",
+  "forms.resend-code.sent": "Kode cira",
+  "login.last-used-badge": "Kɛlen baara la laban na"
 }

@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "Σας απομένουν λίγοι εφεδρικοί κωδικοί ανάκτησης",
   "login.lookup_secret.reminder.title-last": "Αυτός ήταν ο τελευταίος εφεδρικός κωδικός σας",
   "settings.lookup_secret.used": "Χρησιμοποιήθηκε",
-  "settings.lookup_secret.used-at": "Χρησιμοποιήθηκε στις {date}"
+  "settings.lookup_secret.used-at": "Χρησιμοποιήθηκε στις {date}",
+  "forms.resend-code.sent": "Ο κωδικός στάλθηκε",
+  "login.last-used-badge": "Χρησιμοποιήθηκε τελευταία φορά"
 }

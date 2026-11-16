@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "სარეზერვო კოდები გითავდებათ",
   "login.lookup_secret.reminder.title-last": "ეს თქვენი ბოლო სარეზერვო აღდგენის კოდი იყო",
   "settings.lookup_secret.used": "გამოყენებულია",
-  "settings.lookup_secret.used-at": "გამოყენებულია {date}"
+  "settings.lookup_secret.used-at": "გამოყენებულია {date}",
+  "forms.resend-code.sent": "კოდი გაიგზავნა",
+  "login.last-used-badge": "ბოლოს გამოყენებული"
 }

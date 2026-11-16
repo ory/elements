@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "ستاسو د بیک اپ کوډونه د خلاصېدو په حال کې دي",
   "login.lookup_secret.reminder.title-last": "دا ستاسو وروستی بیک اپ کوډ و",
   "settings.lookup_secret.used": "کارول شوی",
-  "settings.lookup_secret.used-at": "په {date} کې کارول شوی"
+  "settings.lookup_secret.used-at": "په {date} کې کارول شوی",
+  "forms.resend-code.sent": "کوډ واستول شو",
+  "login.last-used-badge": "وروستی ځل کارول شوی"
 }

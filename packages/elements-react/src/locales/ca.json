@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "Us queden pocs codis de recuperació de còpia de seguretat",
   "login.lookup_secret.reminder.title-last": "Aquest era el vostre últim codi de recuperació de còpia de seguretat",
   "settings.lookup_secret.used": "Utilitzat",
-  "settings.lookup_secret.used-at": "Utilitzat el {date}"
+  "settings.lookup_secret.used-at": "Utilitzat el {date}",
+  "forms.resend-code.sent": "Codi enviat",
+  "login.last-used-badge": "Utilitzat per última vegada"
 }

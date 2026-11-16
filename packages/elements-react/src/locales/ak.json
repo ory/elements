@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "Wo backup koodu reyɛ asa",
   "login.lookup_secret.reminder.title-last": "Ɛno ne wo backup koodu a etwa to",
   "settings.lookup_secret.used": "Wɔde adi dwuma",
-  "settings.lookup_secret.used-at": "Wɔde dii dwuma {date}"
+  "settings.lookup_secret.used-at": "Wɔde dii dwuma {date}",
+  "forms.resend-code.sent": "Wɔasoma koodu no",
+  "login.last-used-badge": "Nea wode dii dwuma a etwa to"
 }

@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "ನಿಮ್ಮ ಬ್ಯಾಕಪ್ ಕೋಡ್‌ಗಳು ಮುಗಿಯುತ್ತಿವೆ",
   "login.lookup_secret.reminder.title-last": "ಅದು ನಿಮ್ಮ ಕೊನೆಯ ಬ್ಯಾಕಪ್ ಕೋಡ್ ಆಗಿತ್ತು",
   "settings.lookup_secret.used": "ಬಳಸಲಾಗಿದೆ",
-  "settings.lookup_secret.used-at": "{date} ರಂದು ಬಳಸಲಾಗಿದೆ"
+  "settings.lookup_secret.used-at": "{date} ರಂದು ಬಳಸಲಾಗಿದೆ",
+  "forms.resend-code.sent": "ಕೋಡ್ ಕಳುಹಿಸಲಾಗಿದೆ",
+  "login.last-used-badge": "ಕೊನೆಯ ಬಾರಿ ಬಳಸಿದ್ದು"
 }

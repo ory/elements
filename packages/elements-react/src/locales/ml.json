@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "നിങ്ങളുടെ ബാക്കപ്പ് റിക്കവറി കോഡുകൾ തീരാറായി",
   "login.lookup_secret.reminder.title-last": "അത് നിങ്ങളുടെ അവസാനത്തെ ബാക്കപ്പ് കോഡായിരുന്നു",
   "settings.lookup_secret.used": "ഉപയോഗിച്ചു",
-  "settings.lookup_secret.used-at": "{date}-ന് ഉപയോഗിച്ചു"
+  "settings.lookup_secret.used-at": "{date}-ന് ഉപയോഗിച്ചു",
+  "forms.resend-code.sent": "കോഡ് അയച്ചു",
+  "login.last-used-badge": "അവസാനം ഉപയോഗിച്ചത്"
 }

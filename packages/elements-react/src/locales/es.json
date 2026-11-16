@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "Le quedan pocos códigos de recuperación de respaldo",
   "login.lookup_secret.reminder.title-last": "Ese era tu último código de recuperación de respaldo",
   "settings.lookup_secret.used": "Usado",
-  "settings.lookup_secret.used-at": "Usado el {date}"
+  "settings.lookup_secret.used-at": "Usado el {date}",
+  "forms.resend-code.sent": "Código enviado",
+  "login.last-used-badge": "Usado por última vez"
 }

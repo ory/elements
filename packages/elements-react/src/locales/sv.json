@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "Du har snart slut på reservkoder",
   "login.lookup_secret.reminder.title-last": "Det var din sista reservkod",
   "settings.lookup_secret.used": "Använd",
-  "settings.lookup_secret.used-at": "Använd {date}"
+  "settings.lookup_secret.used-at": "Använd {date}",
+  "forms.resend-code.sent": "Koden har skickats",
+  "login.last-used-badge": "Användes senast"
 }

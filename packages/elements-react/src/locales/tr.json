@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "Yedek kurtarma kodlarınız azalıyor",
   "login.lookup_secret.reminder.title-last": "Bu, son yedek kurtarma kodunuzdu",
   "settings.lookup_secret.used": "Kullanıldı",
-  "settings.lookup_secret.used-at": "{date} tarihinde kullanıldı"
+  "settings.lookup_secret.used-at": "{date} tarihinde kullanıldı",
+  "forms.resend-code.sent": "Kod gönderildi",
+  "login.last-used-badge": "Son kullanılan"
 }

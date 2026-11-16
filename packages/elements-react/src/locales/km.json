@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "លេខកូដបម្រុងរបស់អ្នកនៅសល់តិចហើយ",
   "login.lookup_secret.reminder.title-last": "នោះគឺជាលេខកូដបម្រុងចុងក្រោយរបស់អ្នក",
   "settings.lookup_secret.used": "បានប្រើរួច",
-  "settings.lookup_secret.used-at": "បានប្រើនៅ {date}"
+  "settings.lookup_secret.used-at": "បានប្រើនៅ {date}",
+  "forms.resend-code.sent": "បានផ្ញើលេខកូដរួចហើយ",
+  "login.last-used-badge": "បានប្រើចុងក្រោយ"
 }

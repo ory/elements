@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "Il vous reste peu de codes de récupération de secours",
   "login.lookup_secret.reminder.title-last": "C’était votre dernier code de récupération de secours",
   "settings.lookup_secret.used": "Utilisé",
-  "settings.lookup_secret.used-at": "Utilisé le {date}"
+  "settings.lookup_secret.used-at": "Utilisé le {date}",
+  "forms.resend-code.sent": "Code envoyé",
+  "login.last-used-badge": "Dernière utilisation"
 }

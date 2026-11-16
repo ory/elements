@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "У вас залишилося мало резервних кодів",
   "login.lookup_secret.reminder.title-last": "Це був ваш останній резервний код відновлення",
   "settings.lookup_secret.used": "Використано",
-  "settings.lookup_secret.used-at": "Використано {date}"
+  "settings.lookup_secret.used-at": "Використано {date}",
+  "forms.resend-code.sent": "Код надіслано",
+  "login.last-used-badge": "Використано востаннє"
 }

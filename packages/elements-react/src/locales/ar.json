@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "لم يتبقَّ لديك سوى القليل من رموز الاسترداد الاحتياطية",
   "login.lookup_secret.reminder.title-last": "كان ذلك آخر رمز استرداد احتياطي لديك",
   "settings.lookup_secret.used": "مُستخدَم",
-  "settings.lookup_secret.used-at": "استُخدم في {date}"
+  "settings.lookup_secret.used-at": "استُخدم في {date}",
+  "forms.resend-code.sent": "تم إرسال الرمز",
+  "login.last-used-badge": "آخر استخدام"
 }

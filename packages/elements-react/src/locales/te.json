@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "మీ బ్యాకప్ కోడ్లు కొద్ది మాత్రమే మిగిలి ఉన్నాయి",
   "login.lookup_secret.reminder.title-last": "అదే మీ చివరి బ్యాకప్ కోడ్",
   "settings.lookup_secret.used": "ఉపయోగించబడింది",
-  "settings.lookup_secret.used-at": "{date} ఉపయోగించబడింది"
+  "settings.lookup_secret.used-at": "{date} ఉపయోగించబడింది",
+  "forms.resend-code.sent": "కోడ్ పంపబడింది",
+  "login.last-used-badge": "చివరిసారి ఉపయోగించినది"
 }

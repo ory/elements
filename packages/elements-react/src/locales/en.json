@@ -283,5 +283,7 @@
   "login.lookup_secret.reminder.title-last": "That was your last backup code",
   "settings.lookup_secret.remaining": "<b>{remaining} of {total}</b> codes left",
   "settings.lookup_secret.used": "Used",
-  "settings.lookup_secret.used-at": "Used {date}"
+  "settings.lookup_secret.used-at": "Used {date}",
+  "forms.resend-code.sent": "Code sent",
+  "login.last-used-badge": "Last used"
 }

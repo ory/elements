@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "您的备用恢复码所剩不多",
   "login.lookup_secret.reminder.title-last": "这是您的最后一个备用恢复码",
   "settings.lookup_secret.used": "已使用",
-  "settings.lookup_secret.used-at": "{date} 已使用"
+  "settings.lookup_secret.used-at": "{date} 已使用",
+  "forms.resend-code.sent": "验证码已发送",
+  "login.last-used-badge": "上次使用"
 }

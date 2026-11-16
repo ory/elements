@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "तुमचे राखीव पुनर्प्राप्ती कोड कमी उरले आहेत",
   "login.lookup_secret.reminder.title-last": "तो तुमचा शेवटचा बॅकअप कोड होता",
   "settings.lookup_secret.used": "वापरलेले",
-  "settings.lookup_secret.used-at": "{date} रोजी वापरला"
+  "settings.lookup_secret.used-at": "{date} रोजी वापरला",
+  "forms.resend-code.sent": "कोड पाठवला",
+  "login.last-used-badge": "शेवटचा वापर"
 }

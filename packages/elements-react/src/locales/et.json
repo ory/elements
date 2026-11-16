@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "Teie varukoodid on otsakorral",
   "login.lookup_secret.reminder.title-last": "See oli sinu viimane taastamise varukood",
   "settings.lookup_secret.used": "Kasutatud",
-  "settings.lookup_secret.used-at": "Kasutatud {date}"
+  "settings.lookup_secret.used-at": "Kasutatud {date}",
+  "forms.resend-code.sent": "Kood saadetud",
+  "login.last-used-badge": "Viimati kasutatud"
 }

@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "Ponestaje vam rezervnih kodova",
   "login.lookup_secret.reminder.title-last": "To je bio vaš poslednji rezervni kod za oporavak",
   "settings.lookup_secret.used": "Искоришћен",
-  "settings.lookup_secret.used-at": "Искоришћен {date}"
+  "settings.lookup_secret.used-at": "Искоришћен {date}",
+  "forms.resend-code.sent": "Kod je poslat",
+  "login.last-used-badge": "Poslednji put korišćeno"
 }

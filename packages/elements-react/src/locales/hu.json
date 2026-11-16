@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "Kevés biztonsági helyreállítási kódja maradt",
   "login.lookup_secret.reminder.title-last": "Ez volt az utolsó tartalék helyreállítási kódja",
   "settings.lookup_secret.used": "Felhasználva",
-  "settings.lookup_secret.used-at": "Felhasználva: {date}"
+  "settings.lookup_secret.used-at": "Felhasználva: {date}",
+  "forms.resend-code.sent": "Kód elküldve",
+  "login.last-used-badge": "Legutóbb használt"
 }

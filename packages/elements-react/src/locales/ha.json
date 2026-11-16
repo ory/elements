@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "Lambobin ajiyarka na dawo da asusu sun kusa ƙarewa",
   "login.lookup_secret.reminder.title-last": "Wannan ita ce lambar dawo da asusunka ta ƙarshe",
   "settings.lookup_secret.used": "An yi amfani da shi",
-  "settings.lookup_secret.used-at": "An yi amfani da shi {date}"
+  "settings.lookup_secret.used-at": "An yi amfani da shi {date}",
+  "forms.resend-code.sent": "An aika lambar",
+  "login.last-used-badge": "An yi amfani da shi na ƙarshe"
 }

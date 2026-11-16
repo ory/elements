@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "ଆପଣଙ୍କର ବ୍ୟାକଅପ କୋଡ କମ୍ ବାକି ଅଛି",
   "login.lookup_secret.reminder.title-last": "ତାହା ଆପଣଙ୍କର ଶେଷ ବ୍ୟାକଅପ କୋଡ୍ ଥିଲା",
   "settings.lookup_secret.used": "ବ୍ୟବହୃତ",
-  "settings.lookup_secret.used-at": "{date}ରେ ବ୍ୟବହୃତ"
+  "settings.lookup_secret.used-at": "{date}ରେ ବ୍ୟବହୃତ",
+  "forms.resend-code.sent": "କୋଡ ପଠାଯାଇଛି",
+  "login.last-used-badge": "ଶେଷଥର ବ୍ୟବହୃତ"
 }

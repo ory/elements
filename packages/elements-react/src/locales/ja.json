@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "バックアップ復旧コードの残りが少なくなっています",
   "login.lookup_secret.reminder.title-last": "これが最後のバックアップ復旧コードでした",
   "settings.lookup_secret.used": "使用済み",
-  "settings.lookup_secret.used-at": "{date}に使用済み"
+  "settings.lookup_secret.used-at": "{date}に使用済み",
+  "forms.resend-code.sent": "コードを送信しました",
+  "login.last-used-badge": "前回使用"
 }

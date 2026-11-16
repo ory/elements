@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "آپ کے بیک اپ کوڈز کم رہ گئے ہیں",
   "login.lookup_secret.reminder.title-last": "یہ آپ کا آخری بیک اپ کوڈ تھا",
   "settings.lookup_secret.used": "استعمال شدہ",
-  "settings.lookup_secret.used-at": "{date} کو استعمال کیا گیا"
+  "settings.lookup_secret.used-at": "{date} کو استعمال کیا گیا",
+  "forms.resend-code.sent": "کوڈ بھیج دیا گیا",
+  "login.last-used-badge": "پچھلی بار استعمال کیا گیا"
 }

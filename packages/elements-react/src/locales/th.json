@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "รหัสสำรองของคุณใกล้หมดแล้ว",
   "login.lookup_secret.reminder.title-last": "นั่นคือรหัสสำรองรหัสสุดท้ายของคุณ",
   "settings.lookup_secret.used": "ใช้แล้ว",
-  "settings.lookup_secret.used-at": "ใช้แล้วเมื่อ {date}"
+  "settings.lookup_secret.used-at": "ใช้แล้วเมื่อ {date}",
+  "forms.resend-code.sent": "ส่งรหัสแล้ว",
+  "login.last-used-badge": "ใช้ล่าสุด"
 }

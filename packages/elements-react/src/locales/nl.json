@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "Je hebt nog maar weinig back-upherstelcodes over",
   "login.lookup_secret.reminder.title-last": "Dat was uw laatste back-upcode",
   "settings.lookup_secret.used": "Gebruikt",
-  "settings.lookup_secret.used-at": "Gebruikt op {date}"
+  "settings.lookup_secret.used-at": "Gebruikt op {date}",
+  "forms.resend-code.sent": "Code verzonden",
+  "login.last-used-badge": "Laatst gebruikt"
 }

@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "Ձեր պահուստային կոդերը սպառվում են",
   "login.lookup_secret.reminder.title-last": "Դա ձեր վերջին պահուստային վերականգնման կոդն էր",
   "settings.lookup_secret.used": "Օգտագործված",
-  "settings.lookup_secret.used-at": "Օգտագործվել է {date}"
+  "settings.lookup_secret.used-at": "Օգտագործվել է {date}",
+  "forms.resend-code.sent": "Կոդն ուղարկված է",
+  "login.last-used-badge": "Վերջին անգամ օգտագործված"
 }

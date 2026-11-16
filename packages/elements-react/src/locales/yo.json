@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "Àwọn kóòdù àtúnbẹ̀rẹ̀ rẹ ti fẹ́rẹ̀ẹ́ tán",
   "login.lookup_secret.reminder.title-last": "Ìyẹn ni kóòdù àfipamọ́ tó kẹ́yìn rẹ",
   "settings.lookup_secret.used": "Ti lò tẹ́lẹ̀",
-  "settings.lookup_secret.used-at": "A lò ó ní {date}"
+  "settings.lookup_secret.used-at": "A lò ó ní {date}",
+  "forms.resend-code.sent": "A ti fi kóòdù ránṣẹ́",
+  "login.last-used-badge": "Tí a lò kẹ́yìn"
 }

@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "Jums liko mažai atsarginių atkūrimo kodų",
   "login.lookup_secret.reminder.title-last": "Tai buvo paskutinis jūsų atsarginis atkūrimo kodas",
   "settings.lookup_secret.used": "Panaudotas",
-  "settings.lookup_secret.used-at": "Panaudotas {date}"
+  "settings.lookup_secret.used-at": "Panaudotas {date}",
+  "forms.resend-code.sent": "Kodas išsiųstas",
+  "login.last-used-badge": "Naudota paskutinį kartą"
 }

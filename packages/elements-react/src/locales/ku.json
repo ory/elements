@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "کۆدە پاشەکەوتەکانت کەم ماون",
   "login.lookup_secret.reminder.title-last": "ئەوە دوا کۆدی پاشەکەوتت بوو",
   "settings.lookup_secret.used": "بەکارهاتوو",
-  "settings.lookup_secret.used-at": "بەکارهاتووە لە {date}"
+  "settings.lookup_secret.used-at": "بەکارهاتووە لە {date}",
+  "forms.resend-code.sent": "کۆد نێردرا",
+  "login.last-used-badge": "دوایین جار بەکارهاتووە"
 }

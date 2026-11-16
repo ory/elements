@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "Рамзҳои эҳтиётии шумо кам мондаанд",
   "login.lookup_secret.reminder.title-last": "Ин охирин рамзи эҳтиётии шумо буд",
   "settings.lookup_secret.used": "Истифодашуда",
-  "settings.lookup_secret.used-at": "Истифодашуда: {date}"
+  "settings.lookup_secret.used-at": "Истифодашуда: {date}",
+  "forms.resend-code.sent": "Рамз фиристода шуд",
+  "login.last-used-badge": "Бори охир истифодашуда"
 }

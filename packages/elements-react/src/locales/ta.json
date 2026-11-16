@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "உங்கள் காப்பு மீட்புக் குறியீடுகள் குறைவாக உள்ளன",
   "login.lookup_secret.reminder.title-last": "அதுதான் உங்கள் கடைசி காப்பு மீட்புக் குறியீடு",
   "settings.lookup_secret.used": "பயன்படுத்தப்பட்டது",
-  "settings.lookup_secret.used-at": "{date} அன்று பயன்படுத்தப்பட்டது"
+  "settings.lookup_secret.used-at": "{date} அன்று பயன்படுத்தப்பட்டது",
+  "forms.resend-code.sent": "குறியீடு அனுப்பப்பட்டது",
+  "login.last-used-badge": "கடைசியாகப் பயன்படுத்தியது"
 }

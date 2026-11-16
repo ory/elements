@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "Koodadkaaga kaydka ah way sii yaraanayaan",
   "login.lookup_secret.reminder.title-last": "Kaas wuxuu ahaa koodkii kaydka ahaa ee kuugu dambeeyay",
   "settings.lookup_secret.used": "La isticmaalay",
-  "settings.lookup_secret.used-at": "La isticmaalay {date}"
+  "settings.lookup_secret.used-at": "La isticmaalay {date}",
+  "forms.resend-code.sent": "Koodka waa la diray",
+  "login.last-used-badge": "Markii ugu dambeysay la isticmaalay"
 }

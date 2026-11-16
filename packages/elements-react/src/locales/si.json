@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "ඔබගේ උපස්ථ කේත ඉතිරිව ඇත්තේ ස්වල්පයකි",
   "login.lookup_secret.reminder.title-last": "ඒ ඔබේ අවසන් උපස්ථ ප්‍රතිසාධන කේතයයි",
   "settings.lookup_secret.used": "භාවිතා කර ඇත",
-  "settings.lookup_secret.used-at": "{date} දින භාවිතා කර ඇත"
+  "settings.lookup_secret.used-at": "{date} දින භාවිතා කර ඇත",
+  "forms.resend-code.sent": "කේතය යවා ඇත",
+  "login.last-used-badge": "අවසන් වරට භාවිතා කළ"
 }

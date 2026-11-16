@@ -280,5 +280,7 @@
   "login.lookup_secret.reminder.title": "Zaxira tiklash kodlaringiz kamayib qoldi",
   "login.lookup_secret.reminder.title-last": "Bu sizning oxirgi zaxira tiklash kodingiz edi",
   "settings.lookup_secret.used": "Ishlatilgan",
-  "settings.lookup_secret.used-at": "{date} da ishlatilgan"
+  "settings.lookup_secret.used-at": "{date} da ishlatilgan",
+  "forms.resend-code.sent": "Kod yuborildi",
+  "login.last-used-badge": "Oxirgi marta ishlatilgan"
 }
