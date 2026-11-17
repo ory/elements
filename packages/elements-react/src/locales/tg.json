@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "Истифодашуда",
   "settings.lookup_secret.used-at": "Истифодашуда: {date}",
   "forms.resend-code.sent": "Рамз фиристода шуд",
-  "login.last-used-badge": "Бори охир истифодашуда"
+  "login.last-used-badge": "Бори охир истифодашуда",
+  "consent.subtitle-client-id-metadata-document": "Барномае, ки аз {host} пешниҳод мешавад, мехоҳад ба маълумоти марбут ба ҳисоби шумо {identifier} дастрасӣ пайдо кунад."
 }

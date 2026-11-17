@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "Utilizat",
   "settings.lookup_secret.used-at": "Utilizat la {date}",
   "forms.resend-code.sent": "Cod trimis",
-  "login.last-used-badge": "Utilizat ultima dată"
+  "login.last-used-badge": "Utilizat ultima dată",
+  "consent.subtitle-client-id-metadata-document": "O aplicație găzduită pe {host} dorește să acceseze informații asociate cu contul dumneavoastră {identifier}."
 }

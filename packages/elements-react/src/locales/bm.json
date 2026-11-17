@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "Kɛlen baara la",
   "settings.lookup_secret.used-at": "Kɛlen baara la {date}",
   "forms.resend-code.sent": "Kode cira",
-  "login.last-used-badge": "Kɛlen baara la laban na"
+  "login.last-used-badge": "Kɛlen baara la laban na",
+  "consent.subtitle-client-id-metadata-document": "Porogaramu dɔ min bɛ bɔ {host} la, o b'a fɛ ka kunnafoniw sɔrɔ minnu bɛ jɛɲɔgɔnya kɛ ni i ka jatebɔsɛbɛn {identifier} ye."
 }

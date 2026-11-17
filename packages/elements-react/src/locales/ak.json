@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "Wɔde adi dwuma",
   "settings.lookup_secret.used-at": "Wɔde dii dwuma {date}",
   "forms.resend-code.sent": "Wɔasoma koodu no",
-  "login.last-used-badge": "Nea wode dii dwuma a etwa to"
+  "login.last-used-badge": "Nea wode dii dwuma a etwa to",
+  "consent.subtitle-client-id-metadata-document": "Aplikehyɛn bi a efi {host} pɛ sɛ ɛkɔ nsɛm a ɛfa wo akɔnt {identifier} ho no so."
 }

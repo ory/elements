@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "Telah digunakan",
   "settings.lookup_secret.used-at": "Digunakan pada {date}",
   "forms.resend-code.sent": "Kod telah dihantar",
-  "login.last-used-badge": "Terakhir digunakan"
+  "login.last-used-badge": "Terakhir digunakan",
+  "consent.subtitle-client-id-metadata-document": "Aplikasi yang disediakan dari {host} ingin mengakses maklumat yang dikaitkan dengan akaun {identifier} anda."
 }

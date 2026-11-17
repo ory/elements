@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "Ejirila ya",
   "settings.lookup_secret.used-at": "Ejiri ya na {date}",
   "forms.resend-code.sent": "Ezipụla koodu",
-  "login.last-used-badge": "Nke e jiri ikpeazụ"
+  "login.last-used-badge": "Nke e jiri ikpeazụ",
+  "consent.subtitle-client-id-metadata-document": "Ngwa sitere na {host} chọrọ ịnweta ozi ejikọtara na akaụntụ gị {identifier}."
 }

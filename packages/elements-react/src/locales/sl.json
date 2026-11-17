@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "Uporabljeno",
   "settings.lookup_secret.used-at": "Uporabljeno {date}",
   "forms.resend-code.sent": "Koda je poslana",
-  "login.last-used-badge": "Nazadnje uporabljeno"
+  "login.last-used-badge": "Nazadnje uporabljeno",
+  "consent.subtitle-client-id-metadata-document": "Aplikacija, ki se izvaja na {host}, želi dostop do informacij, povezanih z vašim računom {identifier}."
 }

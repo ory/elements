@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "Đã sử dụng",
   "settings.lookup_secret.used-at": "Đã sử dụng vào {date}",
   "forms.resend-code.sent": "Đã gửi mã",
-  "login.last-used-badge": "Dùng lần trước"
+  "login.last-used-badge": "Dùng lần trước",
+  "consent.subtitle-client-id-metadata-document": "Một ứng dụng từ {host} muốn truy cập thông tin liên quan đến tài khoản {identifier} của bạn."
 }

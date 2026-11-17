@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "Brukt",
   "settings.lookup_secret.used-at": "Brukt {date}",
   "forms.resend-code.sent": "Kode sendt",
-  "login.last-used-badge": "Sist brukt"
+  "login.last-used-badge": "Sist brukt",
+  "consent.subtitle-client-id-metadata-document": "En applikasjon fra {host} ønsker tilgang til informasjon knyttet til kontoen din {identifier}."
 }

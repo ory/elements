@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "ఉపయోగించబడింది",
   "settings.lookup_secret.used-at": "{date} ఉపయోగించబడింది",
   "forms.resend-code.sent": "కోడ్ పంపబడింది",
-  "login.last-used-badge": "చివరిసారి ఉపయోగించినది"
+  "login.last-used-badge": "చివరిసారి ఉపయోగించినది",
+  "consent.subtitle-client-id-metadata-document": "{host} నుండి అందించబడుతున్న ఒక అప్లికేషన్, మీ {identifier} ఖాతాకు సంబంధించిన సమాచారాన్ని యాక్సెస్ చేయాలనుకుంటోంది."
 }

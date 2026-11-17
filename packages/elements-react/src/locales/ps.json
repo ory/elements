@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "کارول شوی",
   "settings.lookup_secret.used-at": "په {date} کې کارول شوی",
   "forms.resend-code.sent": "کوډ واستول شو",
-  "login.last-used-badge": "وروستی ځل کارول شوی"
+  "login.last-used-badge": "وروستی ځل کارول شوی",
+  "consent.subtitle-client-id-metadata-document": "له {host} څخه وړاندې شوی یو اپلیکیشن غواړي ستاسو له حساب {identifier} سره تړلو معلوماتو ته لاسرسی ترلاسه کړي."
 }

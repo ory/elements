@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "بەکارهاتوو",
   "settings.lookup_secret.used-at": "بەکارهاتووە لە {date}",
   "forms.resend-code.sent": "کۆد نێردرا",
-  "login.last-used-badge": "دوایین جار بەکارهاتووە"
+  "login.last-used-badge": "دوایین جار بەکارهاتووە",
+  "consent.subtitle-client-id-metadata-document": "ئەپێک کە لە {host}ەوە پێشکەش دەکرێت، دەیەوێت دەست بە زانیارییە پەیوەستکراوەکان بە هەژمارەکەت {identifier} بگات."
 }

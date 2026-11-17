@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "Kullanıldı",
   "settings.lookup_secret.used-at": "{date} tarihinde kullanıldı",
   "forms.resend-code.sent": "Kod gönderildi",
-  "login.last-used-badge": "Son kullanılan"
+  "login.last-used-badge": "Son kullanılan",
+  "consent.subtitle-client-id-metadata-document": "{host} üzerinden sunulan bir uygulama, {identifier} hesabınızla ilişkili bilgilere erişmek istiyor."
 }

@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "Ishlatilgan",
   "settings.lookup_secret.used-at": "{date} da ishlatilgan",
   "forms.resend-code.sent": "Kod yuborildi",
-  "login.last-used-badge": "Oxirgi marta ishlatilgan"
+  "login.last-used-badge": "Oxirgi marta ishlatilgan",
+  "consent.subtitle-client-id-metadata-document": "{host} manzilidan taqdim etilayotgan ilova {identifier} hisobingiz bilan bog‘liq ma’lumotlarga kirishni so‘ramoqda."
 }

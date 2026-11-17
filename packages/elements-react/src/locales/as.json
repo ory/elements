@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "ব্যৱহৃত",
   "settings.lookup_secret.used-at": "{date}ত ব্যৱহৃত",
   "forms.resend-code.sent": "ক'ড প্ৰেৰণ কৰা হৈছে",
-  "login.last-used-badge": "শেষবাৰ ব্যৱহৃত"
+  "login.last-used-badge": "শেষবাৰ ব্যৱহৃত",
+  "consent.subtitle-client-id-metadata-document": "{host}ৰ পৰা পৰিবেশিত এটা এপ্লিকেশ্বনে আপোনাৰ একাউণ্ট {identifier}ৰ সৈতে সংযুক্ত তথ্যলৈ প্ৰৱেশ কৰিব বিচাৰে।"
 }

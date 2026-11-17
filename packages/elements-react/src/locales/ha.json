@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "An yi amfani da shi",
   "settings.lookup_secret.used-at": "An yi amfani da shi {date}",
   "forms.resend-code.sent": "An aika lambar",
-  "login.last-used-badge": "An yi amfani da shi na ƙarshe"
+  "login.last-used-badge": "An yi amfani da shi na ƙarshe",
+  "consent.subtitle-client-id-metadata-document": "Wani manhaja da ake bayarwa daga {host} tana son samun bayanan da ke da alaƙa da asusunka {identifier}."
 }

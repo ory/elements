@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "Օգտագործված",
   "settings.lookup_secret.used-at": "Օգտագործվել է {date}",
   "forms.resend-code.sent": "Կոդն ուղարկված է",
-  "login.last-used-badge": "Վերջին անգամ օգտագործված"
+  "login.last-used-badge": "Վերջին անգամ օգտագործված",
+  "consent.subtitle-client-id-metadata-document": "{host} հասցեից տրամադրվող հավելվածը ցանկանում է մուտք ստանալ ձեր {identifier} հաշվի հետ կապված տեղեկություններին։"
 }

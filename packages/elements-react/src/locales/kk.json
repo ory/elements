@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "Пайдаланылған",
   "settings.lookup_secret.used-at": "{date} күні пайдаланылды",
   "forms.resend-code.sent": "Код жіберілді",
-  "login.last-used-badge": "Соңғы рет пайдаланылған"
+  "login.last-used-badge": "Соңғы рет пайдаланылған",
+  "consent.subtitle-client-id-metadata-document": "{host} мекенжайынан ұсынылатын қолданба {identifier} тіркелгіңізбен байланысты ақпаратқа қол жеткізгісі келеді."
 }

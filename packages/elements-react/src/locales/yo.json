@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "Ti lò tẹ́lẹ̀",
   "settings.lookup_secret.used-at": "A lò ó ní {date}",
   "forms.resend-code.sent": "A ti fi kóòdù ránṣẹ́",
-  "login.last-used-badge": "Tí a lò kẹ́yìn"
+  "login.last-used-badge": "Tí a lò kẹ́yìn",
+  "consent.subtitle-client-id-metadata-document": "Ohun èlò kan tí a pèsè láti {host} fẹ́ wọlé sí ìwífún tí ó ní í ṣe pẹ̀lú àkọ́ọ̀lẹ̀ rẹ {identifier}."
 }

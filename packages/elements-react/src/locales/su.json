@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "Geus dianggo",
   "settings.lookup_secret.used-at": "Dianggo {date}",
   "forms.resend-code.sent": "Kode geus dikirim",
-  "login.last-used-badge": "Panungtungan dianggo"
+  "login.last-used-badge": "Panungtungan dianggo",
+  "consent.subtitle-client-id-metadata-document": "Aplikasi anu disayagikeun ti {host} hoyong ngaksés inpormasi anu pakait sareng akun anjeun {identifier}."
 }

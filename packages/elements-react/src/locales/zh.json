@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "已使用",
   "settings.lookup_secret.used-at": "{date} 已使用",
   "forms.resend-code.sent": "验证码已发送",
-  "login.last-used-badge": "上次使用"
+  "login.last-used-badge": "上次使用",
+  "consent.subtitle-client-id-metadata-document": "来自 {host} 的应用程序希望访问与您的账户 {identifier} 关联的信息。"
 }

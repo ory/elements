@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "გამოყენებულია",
   "settings.lookup_secret.used-at": "გამოყენებულია {date}",
   "forms.resend-code.sent": "კოდი გაიგზავნა",
-  "login.last-used-badge": "ბოლოს გამოყენებული"
+  "login.last-used-badge": "ბოლოს გამოყენებული",
+  "consent.subtitle-client-id-metadata-document": "{host}-დან მოწოდებულ აპლიკაციას სურს წვდომა თქვენს ანგარიშთან {identifier} დაკავშირებულ ინფორმაციაზე."
 }

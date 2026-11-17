@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "Panaudotas",
   "settings.lookup_secret.used-at": "Panaudotas {date}",
   "forms.resend-code.sent": "Kodas išsiųstas",
-  "login.last-used-badge": "Naudota paskutinį kartą"
+  "login.last-used-badge": "Naudota paskutinį kartą",
+  "consent.subtitle-client-id-metadata-document": "Iš {host} teikiama programa nori pasiekti informaciją, susietą su jūsų paskyra {identifier}."
 }

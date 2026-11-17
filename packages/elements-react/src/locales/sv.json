@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "Använd",
   "settings.lookup_secret.used-at": "Använd {date}",
   "forms.resend-code.sent": "Koden har skickats",
-  "login.last-used-badge": "Användes senast"
+  "login.last-used-badge": "Användes senast",
+  "consent.subtitle-client-id-metadata-document": "En applikation från {host} vill få tillgång till information kopplad till ditt konto {identifier}."
 }

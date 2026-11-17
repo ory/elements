@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "נעשה בו שימוש",
   "settings.lookup_secret.used-at": "נעשה בו שימוש ב-{date}",
   "forms.resend-code.sent": "הקוד נשלח",
-  "login.last-used-badge": "בשימוש לאחרונה"
+  "login.last-used-badge": "בשימוש לאחרונה",
+  "consent.subtitle-client-id-metadata-document": "אפליקציה המוגשת מ־{host} רוצה לגשת למידע המשויך לחשבונך {identifier}."
 }

@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "Χρησιμοποιήθηκε",
   "settings.lookup_secret.used-at": "Χρησιμοποιήθηκε στις {date}",
   "forms.resend-code.sent": "Ο κωδικός στάλθηκε",
-  "login.last-used-badge": "Χρησιμοποιήθηκε τελευταία φορά"
+  "login.last-used-badge": "Χρησιμοποιήθηκε τελευταία φορά",
+  "consent.subtitle-client-id-metadata-document": "Μια εφαρμογή που παρέχεται από το {host} θέλει πρόσβαση σε πληροφορίες που σχετίζονται με τον λογαριασμό σας {identifier}."
 }

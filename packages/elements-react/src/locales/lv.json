@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "Izmantots",
   "settings.lookup_secret.used-at": "Izmantots {date}",
   "forms.resend-code.sent": "Kods nosūtīts",
-  "login.last-used-badge": "Pēdējoreiz izmantots"
+  "login.last-used-badge": "Pēdējoreiz izmantots",
+  "consent.subtitle-client-id-metadata-document": "Lietotne, kas tiek nodrošināta no {host}, vēlas piekļūt informācijai, kas saistīta ar jūsu kontu {identifier}."
 }

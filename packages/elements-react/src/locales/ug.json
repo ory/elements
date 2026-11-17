@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "ئىشلىتىلگەن",
   "settings.lookup_secret.used-at": "{date} دا ئىشلىتىلگەن",
   "forms.resend-code.sent": "كود ئەۋەتىلدى",
-  "login.last-used-badge": "ئالدىنقى قېتىم ئىشلىتىلگەن"
+  "login.last-used-badge": "ئالدىنقى قېتىم ئىشلىتىلگەن",
+  "consent.subtitle-client-id-metadata-document": "{host} دىن تەمىنلەنگەن بىر ئەپ ھېسابىڭىز {identifier} غا باغلانغان ئۇچۇرلارغا ئېرىشمەكچى."
 }

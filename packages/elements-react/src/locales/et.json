@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "Kasutatud",
   "settings.lookup_secret.used-at": "Kasutatud {date}",
   "forms.resend-code.sent": "Kood saadetud",
-  "login.last-used-badge": "Viimati kasutatud"
+  "login.last-used-badge": "Viimati kasutatud",
+  "consent.subtitle-client-id-metadata-document": "Aadressil {host} töötav rakendus soovib juurdepääsu teie kontoga {identifier} seotud teabele."
 }

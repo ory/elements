@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "Felhasználva",
   "settings.lookup_secret.used-at": "Felhasználva: {date}",
   "forms.resend-code.sent": "Kód elküldve",
-  "login.last-used-badge": "Legutóbb használt"
+  "login.last-used-badge": "Legutóbb használt",
+  "consent.subtitle-client-id-metadata-document": "A {host} címről kiszolgált alkalmazás hozzá szeretne férni a(z) {identifier} fiókjához tartozó információkhoz."
 }

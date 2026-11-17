@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "Выкарыстаны",
   "settings.lookup_secret.used-at": "Выкарыстаны {date}",
   "forms.resend-code.sent": "Код адпраўлены",
-  "login.last-used-badge": "Апошні раз выкарыстоўваўся"
+  "login.last-used-badge": "Апошні раз выкарыстоўваўся",
+  "consent.subtitle-client-id-metadata-document": "Праграма з сайта {host} хоча атрымаць доступ да інфармацыі, звязанай з вашым уліковым запісам {identifier}."
 }

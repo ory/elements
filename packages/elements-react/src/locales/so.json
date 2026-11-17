@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "La isticmaalay",
   "settings.lookup_secret.used-at": "La isticmaalay {date}",
   "forms.resend-code.sent": "Koodka waa la diray",
-  "login.last-used-badge": "Markii ugu dambeysay la isticmaalay"
+  "login.last-used-badge": "Markii ugu dambeysay la isticmaalay",
+  "consent.subtitle-client-id-metadata-document": "Barnaamij laga bixiyo {host} ayaa doonaya inuu helo macluumaadka la xidhiidha koontadaada {identifier}."
 }

@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "Ашигласан",
   "settings.lookup_secret.used-at": "{date}-д ашигласан",
   "forms.resend-code.sent": "Код илгээгдлээ",
-  "login.last-used-badge": "Сүүлд ашигласан"
+  "login.last-used-badge": "Сүүлд ашигласан",
+  "consent.subtitle-client-id-metadata-document": "{host}-ээс ажиллаж буй аппликейшн таны {identifier} бүртгэлтэй холбоотой мэдээлэлд хандахыг хүсэж байна."
 }

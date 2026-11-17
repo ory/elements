@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "Gebruik",
   "settings.lookup_secret.used-at": "Gebruik op {date}",
   "forms.resend-code.sent": "Kode gestuur",
-  "login.last-used-badge": "Laas gebruik"
+  "login.last-used-badge": "Laas gebruik",
+  "consent.subtitle-client-id-metadata-document": "'n Toepassing wat vanaf {host} bedien word, wil toegang verkry tot inligting wat met jou rekening {identifier} geassosieer is."
 }

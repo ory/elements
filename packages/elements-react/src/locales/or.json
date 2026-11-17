@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "ବ୍ୟବହୃତ",
   "settings.lookup_secret.used-at": "{date}ରେ ବ୍ୟବହୃତ",
   "forms.resend-code.sent": "କୋଡ ପଠାଯାଇଛି",
-  "login.last-used-badge": "ଶେଷଥର ବ୍ୟବହୃତ"
+  "login.last-used-badge": "ଶେଷଥର ବ୍ୟବହୃତ",
+  "consent.subtitle-client-id-metadata-document": "{host} ରୁ ପ୍ରଦାନ କରାଯାଉଥିବା ଏକ ଆପ୍ଲିକେସନ ଆପଣଙ୍କ ଖାତା {identifier} ସହିତ ସଂପୃକ୍ତ ସୂଚନାକୁ ଆକ୍ସେସ୍ କରିବାକୁ ଚାହୁଁଛି।"
 }

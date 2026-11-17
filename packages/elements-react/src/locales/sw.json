@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "Imetumika",
   "settings.lookup_secret.used-at": "Ilitumika {date}",
   "forms.resend-code.sent": "Nambari imetumwa",
-  "login.last-used-badge": "Ilitumika mara ya mwisho"
+  "login.last-used-badge": "Ilitumika mara ya mwisho",
+  "consent.subtitle-client-id-metadata-document": "Programu inayotolewa kutoka {host} inataka kufikia taarifa zinazohusiana na akaunti yako {identifier}."
 }

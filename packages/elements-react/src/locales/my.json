@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "အသုံးပြုပြီး",
   "settings.lookup_secret.used-at": "{date} တွင် အသုံးပြုပြီး",
   "forms.resend-code.sent": "ကုဒ် ပို့ပြီးပါပြီ",
-  "login.last-used-badge": "နောက်ဆုံး အသုံးပြုခဲ့သည်"
+  "login.last-used-badge": "နောက်ဆုံး အသုံးပြုခဲ့သည်",
+  "consent.subtitle-client-id-metadata-document": "{host} မှ ပံ့ပိုးထားသော အပလီကေးရှင်းတစ်ခုသည် သင့်အကောင့် {identifier} နှင့် ချိတ်ဆက်ထားသော အချက်အလက်များကို ဝင်ရောက်ကြည့်ရှုလိုပါသည်။"
 }

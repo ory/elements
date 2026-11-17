@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "استفاده‌شده",
   "settings.lookup_secret.used-at": "استفاده‌شده در {date}",
   "forms.resend-code.sent": "کد ارسال شد",
-  "login.last-used-badge": "آخرین بار استفاده‌شده"
+  "login.last-used-badge": "آخرین بار استفاده‌شده",
+  "consent.subtitle-client-id-metadata-document": "برنامه‌ای که از {host} ارائه می‌شود، می‌خواهد به اطلاعات مرتبط با حساب شما {identifier} دسترسی پیدا کند."
 }

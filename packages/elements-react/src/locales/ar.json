@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "مُستخدَم",
   "settings.lookup_secret.used-at": "استُخدم في {date}",
   "forms.resend-code.sent": "تم إرسال الرمز",
-  "login.last-used-badge": "آخر استخدام"
+  "login.last-used-badge": "آخر استخدام",
+  "consent.subtitle-client-id-metadata-document": "يريد تطبيق مستضاف على {host} الوصول إلى المعلومات المرتبطة بحسابك {identifier}."
 }

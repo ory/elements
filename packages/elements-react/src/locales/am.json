@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "ጥቅም ላይ ውሏል",
   "settings.lookup_secret.used-at": "{date} ላይ ጥቅም ላይ ውሏል",
   "forms.resend-code.sent": "ኮድ ተልኳል",
-  "login.last-used-badge": "ለመጨረሻ ጊዜ የተጠቀሙበት"
+  "login.last-used-badge": "ለመጨረሻ ጊዜ የተጠቀሙበት",
+  "consent.subtitle-client-id-metadata-document": "ከ{host} የሚቀርብ መተግበሪያ ከመለያዎ {identifier} ጋር የተያያዘ መረጃን ማግኘት ይፈልጋል።"
 }

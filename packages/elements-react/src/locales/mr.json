@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "वापरलेले",
   "settings.lookup_secret.used-at": "{date} रोजी वापरला",
   "forms.resend-code.sent": "कोड पाठवला",
-  "login.last-used-badge": "शेवटचा वापर"
+  "login.last-used-badge": "शेवटचा वापर",
+  "consent.subtitle-client-id-metadata-document": "{host} वरून उपलब्ध करून दिलेले एक ॲप्लिकेशन आपल्या {identifier} खात्याशी संबंधित माहितीमध्ये प्रवेश करू इच्छिते."
 }

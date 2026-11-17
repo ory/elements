@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "Ulanyldy",
   "settings.lookup_secret.used-at": "{date} ulanyldy",
   "forms.resend-code.sent": "Kod iberildi",
-  "login.last-used-badge": "Soňky gezek ulanylan"
+  "login.last-used-badge": "Soňky gezek ulanylan",
+  "consent.subtitle-client-id-metadata-document": "{host} salgysyndan hödürlenýän programma {identifier} hasabyňyz bilen baglanyşykly maglumatlara girmek isleýär."
 }

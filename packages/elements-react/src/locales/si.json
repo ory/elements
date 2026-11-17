@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "භාවිතා කර ඇත",
   "settings.lookup_secret.used-at": "{date} දින භාවිතා කර ඇත",
   "forms.resend-code.sent": "කේතය යවා ඇත",
-  "login.last-used-badge": "අවසන් වරට භාවිතා කළ"
+  "login.last-used-badge": "අවසන් වරට භාවිතා කළ",
+  "consent.subtitle-client-id-metadata-document": "{host} වෙතින් සපයන යෙදුමක් ඔබේ {identifier} ගිණුමට සම්බන්ධ තොරතුරු වෙත ප්‍රවේශ වීමට අවසර ඉල්ලා සිටී."
 }

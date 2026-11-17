@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "Käytetty",
   "settings.lookup_secret.used-at": "Käytetty {date}",
   "forms.resend-code.sent": "Koodi lähetetty",
-  "login.last-used-badge": "Viimeksi käytetty"
+  "login.last-used-badge": "Viimeksi käytetty",
+  "consent.subtitle-client-id-metadata-document": "Osoitteesta {host} tarjottava sovellus haluaa käyttää tiliisi {identifier} liittyviä tietoja."
 }

@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "Použito",
   "settings.lookup_secret.used-at": "Použito {date}",
   "forms.resend-code.sent": "Kód odeslán",
-  "login.last-used-badge": "Naposledy použito"
+  "login.last-used-badge": "Naposledy použito",
+  "consent.subtitle-client-id-metadata-document": "Aplikace provozovaná na {host} chce získat přístup k informacím spojeným s vaším účtem {identifier}."
 }

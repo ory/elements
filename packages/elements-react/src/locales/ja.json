@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "使用済み",
   "settings.lookup_secret.used-at": "{date}に使用済み",
   "forms.resend-code.sent": "コードを送信しました",
-  "login.last-used-badge": "前回使用"
+  "login.last-used-badge": "前回使用",
+  "consent.subtitle-client-id-metadata-document": "{host}から提供されているアプリケーションが、あなたのアカウント{identifier}に関連する情報へのアクセスを要求しています。"
 }

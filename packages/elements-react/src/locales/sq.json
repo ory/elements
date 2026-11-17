@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "I përdorur",
   "settings.lookup_secret.used-at": "Përdorur më {date}",
   "forms.resend-code.sent": "Kodi u dërgua",
-  "login.last-used-badge": "Përdorur së fundmi"
+  "login.last-used-badge": "Përdorur së fundmi",
+  "consent.subtitle-client-id-metadata-document": "Një aplikacion i ofruar nga {host} dëshiron të ketë qasje në informacionin e lidhur me llogarinë tuaj {identifier}."
 }

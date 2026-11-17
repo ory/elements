@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "បានប្រើរួច",
   "settings.lookup_secret.used-at": "បានប្រើនៅ {date}",
   "forms.resend-code.sent": "បានផ្ញើលេខកូដរួចហើយ",
-  "login.last-used-badge": "បានប្រើចុងក្រោយ"
+  "login.last-used-badge": "បានប្រើចុងក្រោយ",
+  "consent.subtitle-client-id-metadata-document": "កម្មវិធីមួយដែលផ្តល់សេវាពី {host} ចង់ចូលប្រើព័ត៌មានដែលភ្ជាប់ជាមួយគណនីរបស់អ្នក {identifier}។"
 }

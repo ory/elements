@@ -282,5 +282,6 @@
   "settings.lookup_secret.used": "Използван",
   "settings.lookup_secret.used-at": "Използван на {date}",
   "forms.resend-code.sent": "Кодът е изпратен",
-  "login.last-used-badge": "Последно използвано"
+  "login.last-used-badge": "Последно използвано",
+  "consent.subtitle-client-id-metadata-document": "Приложение, предоставено от {host}, иска достъп до информация, свързана с вашия акаунт {identifier}."
 }
