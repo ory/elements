@@ -3,18 +3,21 @@
 
 import { FlowType, RegistrationFlow } from "@ory/client-fetch"
 import { OryElementsConfiguration } from "../context"
+import { jsonResponseError } from "../tests/jest/response-errors"
 import { recordSettlingLater } from "../tests/jest/test-utils"
+import { readLastIdentifier, rememberLastIdentifier } from "./lastIdentifier"
 import { onSubmitRegistration } from "./onSubmitRegistration"
 import { OrySuccessEvent, OryValidationErrorEvent } from "./events"
-import { OryFlowContainer } from "./flowContainer"
+import { RegistrationFlowContainer } from "./flowContainer"
 import { LastUsedMethod } from "./last-used-method"
 
 beforeEach(() => {
   jest.clearAllMocks()
+  window.sessionStorage.clear()
   console.warn = jest.fn()
 })
 
-const mockFlow: OryFlowContainer = {
+const mockFlow: RegistrationFlowContainer = {
   flowType: FlowType.Registration,
   flow: {
     id: "test-flow-id",
@@ -429,6 +432,114 @@ describe("onSubmitRegistration", () => {
 
       expect(order).toEqual([welcomeUrl, providerUrl])
       expect(onRecordLastUsedMethod).not.toHaveBeenCalled()
+    })
+  })
+})
+
+describe("last typed identifier", () => {
+  function submit(
+    method = "password",
+    onRecordLastUsedMethod?: (entry: LastUsedMethod) => Promise<void>,
+  ) {
+    const identifiersAtRedirect: (string | undefined)[] = []
+    const onRedirect = jest.fn(() =>
+      identifiersAtRedirect.push(readLastIdentifier()),
+    )
+    return onSubmitRegistration(
+      mockFlow,
+      mockConfig as unknown as OryElementsConfiguration,
+      {
+        body: { method, provider: "google" } as any,
+        onRedirect,
+        setFlowContainer: jest.fn(),
+        onRecordLastUsedMethod,
+      },
+    ).then(() => ({ onRedirect, identifiersAtRedirect }))
+  }
+
+  test("should forget the identifier once the user registers", async () => {
+    rememberLastIdentifier("a@example.com")
+    mockConfig.sdk.frontend.updateRegistrationFlowRaw.mockResolvedValue({
+      value: () =>
+        Promise.resolve({ identity: { id: "i" }, session: { id: "s" } }),
+    })
+
+    const { onRedirect, identifiersAtRedirect } = await submit()
+
+    expect(readLastIdentifier()).toBeUndefined()
+    expect(onRedirect).toHaveBeenCalledTimes(1)
+    expect(identifiersAtRedirect).toEqual([undefined])
+  })
+
+  test("should keep the identifier after a validation error", async () => {
+    rememberLastIdentifier("a@example.com")
+    mockConfig.sdk.frontend.updateRegistrationFlowRaw.mockRejectedValue(
+      jsonResponseError(400, mockFlow.flow),
+    )
+
+    const { onRedirect } = await submit()
+
+    expect(readLastIdentifier()).toBe("a@example.com")
+    expect(onRedirect).not.toHaveBeenCalled()
+  })
+
+  const redirects = [
+    ["oidc", undefined, { method: "oidc", provider: "google" }],
+    ["saml", undefined, { method: "saml", provider: "google" }],
+    ["password", undefined, { method: "password" }],
+    ["code", undefined, { method: "code" }],
+    ["profile", undefined, undefined],
+    ["passkey", "a@example.com", undefined],
+    ["webauthn", "a@example.com", undefined],
+  ] as const
+  redirects.forEach(([method, expectedIdentifier, recorded]) => {
+    ;[false, true].forEach((recording) => {
+      test(`should handle the identifier before a ${method} registration redirect with recording ${recording}`, async () => {
+        rememberLastIdentifier("a@example.com")
+        mockConfig.sdk.frontend.updateRegistrationFlowRaw.mockRejectedValue(
+          jsonResponseError(422, {
+            error: { id: "browser_location_change_required", code: 422 },
+            redirect_browser_to: "https://example.com/next",
+          }),
+        )
+        const record = jest.fn(() => Promise.resolve())
+
+        const { onRedirect, identifiersAtRedirect } = await submit(
+          method,
+          recording ? record : undefined,
+        )
+
+        expect(readLastIdentifier()).toBe(expectedIdentifier)
+        expect(onRedirect).toHaveBeenCalledWith(
+          "https://example.com/next",
+          true,
+        )
+        expect(identifiersAtRedirect).toEqual([expectedIdentifier])
+        expect(record).toHaveBeenCalledTimes(recording && recorded ? 1 : 0)
+        if (recording && recorded) {
+          expect(record).toHaveBeenCalledWith(recorded)
+        }
+      })
+    })
+  })
+  ;["throws", "rejects"].forEach((failure) => {
+    test(`should forget and redirect when recording ${failure}`, async () => {
+      rememberLastIdentifier("a@example.com")
+      mockConfig.sdk.frontend.updateRegistrationFlowRaw.mockRejectedValue(
+        jsonResponseError(422, {
+          error: { id: "browser_location_change_required", code: 422 },
+          redirect_browser_to: "https://example.com/next",
+        }),
+      )
+      const record = () => {
+        if (failure === "throws") throw new Error("storage unavailable")
+        return Promise.reject(new Error("storage unavailable"))
+      }
+
+      const { identifiersAtRedirect } = await submit("oidc", record)
+
+      expect(readLastIdentifier()).toBeUndefined()
+      expect(identifiersAtRedirect).toEqual([undefined])
     })
   })
 })

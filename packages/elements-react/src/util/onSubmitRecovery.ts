@@ -18,6 +18,7 @@ import { replaceWindowFlowId } from "./internal"
 import { OnSubmitHandlerProps } from "./submitHandler"
 import { handleFlowError } from "./sdk-helpers"
 import { flowHasErrors } from "./flowHasErrors"
+import { forgetLastIdentifier } from "./lastIdentifier"
 
 /**
  * Use this method to submit a recovery flow. This method is used in the `onSubmit` handler of the recovery form.
@@ -49,6 +50,9 @@ export async function onSubmitRecovery(
     })
     .then(async (res) => {
       const flow = await res.value()
+      if (flow.state === "passed_challenge") {
+        forgetLastIdentifier()
+      }
 
       await onSuccess?.({
         flowType: FlowType.Recovery,
@@ -102,6 +106,10 @@ export async function onSubmitRecovery(
         config,
         flowType: FlowType.Recovery,
         onError,
+        beforeBrowserLocationChange: () => {
+          forgetLastIdentifier()
+          return Promise.resolve()
+        },
       }),
     )
 }

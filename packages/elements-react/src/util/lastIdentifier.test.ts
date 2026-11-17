@@ -1,7 +1,11 @@
 // Copyright © 2026 Ory Corp
 // SPDX-License-Identifier: Apache-2.0
 
-import { readLastIdentifier, rememberLastIdentifier } from "./lastIdentifier"
+import {
+  forgetLastIdentifier,
+  readLastIdentifier,
+  rememberLastIdentifier,
+} from "./lastIdentifier"
 
 beforeEach(() => {
   window.sessionStorage.clear()
@@ -80,4 +84,32 @@ test("should skip silently when accessing the storage itself throws", () => {
 
   expect(() => rememberLastIdentifier("jane@example.com")).not.toThrow()
   expect(readLastIdentifier()).toBeUndefined()
+})
+
+test("should forget the remembered identifier", () => {
+  rememberLastIdentifier("jane@example.com")
+  window.sessionStorage.setItem("other", "value")
+
+  forgetLastIdentifier()
+  forgetLastIdentifier()
+
+  expect(readLastIdentifier()).toBeUndefined()
+  expect(window.sessionStorage.getItem("other")).toBe("value")
+})
+
+test("should skip forgetting when accessing storage throws", () => {
+  jest.spyOn(window, "sessionStorage", "get").mockImplementation(() => {
+    throw new Error("SecurityError")
+  })
+
+  expect(() => forgetLastIdentifier()).not.toThrow()
+})
+
+test("should skip forgetting when removing from storage throws", () => {
+  rememberLastIdentifier("jane@example.com")
+  jest.spyOn(Storage.prototype, "removeItem").mockImplementation(() => {
+    throw new Error("SecurityError")
+  })
+
+  expect(() => forgetLastIdentifier()).not.toThrow()
 })

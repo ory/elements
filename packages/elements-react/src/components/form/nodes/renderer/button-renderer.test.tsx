@@ -17,8 +17,16 @@ import {
   LastUsedMethodStorage,
   readLastUsedMethod,
 } from "../../../../util/last-used-method"
+import {
+  readLastIdentifier,
+  rememberLastIdentifier,
+} from "../../../../util/lastIdentifier"
 import { OryFormProvider } from "../../form-provider"
 import { Node } from "../node"
+
+beforeEach(() => {
+  window.sessionStorage.clear()
+})
 
 afterEach(() => {
   jest.restoreAllMocks()
@@ -184,4 +192,36 @@ test("should call the trigger when the storage fails", async () => {
 
   expect(trigger).toHaveBeenCalledTimes(1)
   await waitFor(() => expect(storage.set).toHaveBeenCalled())
+})
+
+const identifierButtons = [
+  { group: "passkey", trigger: "oryPasskeyLogin" },
+  { group: "webauthn", trigger: "oryWebAuthnLogin" },
+  { group: "default", trigger: "oryPasskeyLogin" },
+  { group: "passkey", trigger: undefined },
+  { group: "webauthn", trigger: undefined },
+] as const
+identifierButtons.forEach(({ group, trigger }) => {
+  test(`should keep the identifier on a ${group} button with trigger ${trigger ?? "absent"}`, async () => {
+    rememberLastIdentifier("a@example.com")
+    const identifiersAtPrompt: (string | undefined)[] = []
+    if (trigger) {
+      installTrigger(trigger, () =>
+        identifiersAtPrompt.push(readLastIdentifier()),
+      )
+    }
+    const node = { ...button("method", "Continue", trigger), group }
+    renderWithOryElements(
+      <IntlProvider locale="en">
+        <Node node={node} />
+      </IntlProvider>,
+    )
+    const renderedButton = screen.getByRole("button", { name: "Continue" })
+    await waitFor(() => expect(renderedButton).toBeEnabled())
+
+    fireEvent.click(renderedButton)
+
+    expect(readLastIdentifier()).toBe("a@example.com")
+    expect(identifiersAtPrompt).toEqual(trigger ? ["a@example.com"] : [])
+  })
 })

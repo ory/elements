@@ -15,7 +15,7 @@ import { replaceWindowFlowId } from "./internal"
 import { OryElementsConfiguration } from "../context"
 import { handleFlowError } from "./sdk-helpers"
 import { flowHasErrors } from "./flowHasErrors"
-import { rememberLastIdentifier } from "./lastIdentifier"
+import { forgetLastIdentifier, rememberLastIdentifier } from "./lastIdentifier"
 import {
   recordBeforeBrowserLocationChange,
   recordConfirmedMethod,
@@ -75,6 +75,7 @@ export async function onSubmitLogin(
       updateLoginFlowBody: body,
     })
     .then(async (res) => {
+      forgetLastIdentifier()
       const pendingUsage =
         method === "lookup_secret" && onRecoveryCodesLow
           ? readLookupSecretUsage(res.raw)
@@ -140,10 +141,15 @@ export async function onSubmitLogin(
         config,
         flowType: FlowType.Login,
         onError,
-        beforeBrowserLocationChange: recordBeforeBrowserLocationChange(
-          body,
-          onRecordLastUsedMethod,
-        ),
+        beforeBrowserLocationChange: async () => {
+          if (method !== "passkey" && method !== "webauthn") {
+            forgetLastIdentifier()
+          }
+          await recordBeforeBrowserLocationChange(
+            body,
+            onRecordLastUsedMethod,
+          )?.()
+        },
       }),
     )
 }

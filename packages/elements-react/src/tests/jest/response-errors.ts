@@ -14,6 +14,24 @@ export function rateLimitedResponseError() {
   })
 }
 
+export function jsonResponseError(status: number, body: unknown) {
+  const response = {
+    status,
+    json: () => Promise.resolve(body),
+    clone: () => response,
+    text: () => Promise.resolve(JSON.stringify(body)),
+    headers: {
+      get: (name: string) =>
+        name === "content-type" ? "application/json" : null,
+      entries: () => [["content-type", "application/json"]],
+    },
+  }
+  return Object.assign(new Error("ResponseError"), {
+    name: "ResponseError",
+    response,
+  })
+}
+
 export function badRequestResponseError(body: unknown) {
   const response = {
     status: 400,

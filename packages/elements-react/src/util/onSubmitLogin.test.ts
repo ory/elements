@@ -4,11 +4,12 @@
 import { FlowType, LoginFlow, loginUrl } from "@ory/client-fetch"
 import { OryElementsConfiguration } from "../context"
 import { fakeJsonResponse } from "../tests/jest/fake-response"
+import { jsonResponseError } from "../tests/jest/response-errors"
 import { recordSettlingLater } from "../tests/jest/test-utils"
 import { onSubmitLogin } from "./onSubmitLogin"
 import { OrySuccessEvent, OryValidationErrorEvent } from "./events"
 import { LoginFlowContainer } from "./flowContainer"
-import { readLastIdentifier } from "./lastIdentifier"
+import { readLastIdentifier, rememberLastIdentifier } from "./lastIdentifier"
 import { LastUsedMethod } from "./last-used-method"
 
 beforeEach(() => {
@@ -320,9 +321,9 @@ describe("onSubmitLogin", () => {
         .spyOn(await import("./client"), "frontendClient")
         // eslint-disable-next-line @typescript-eslint/no-unsafe-argument
         .mockReturnValue({
-          updateLoginFlowRaw: jest.fn().mockResolvedValue({
-            value: () => Promise.resolve({ continue_with: [] }),
-          }),
+          updateLoginFlowRaw: jest
+            .fn()
+            .mockRejectedValue(jsonResponseError(400, mockFlow.flow)),
         } as any)
 
       await onSubmitLogin(mockFlow, mockConfig, {
@@ -334,6 +335,17 @@ describe("onSubmitLogin", () => {
 
     test("should remember the identifier submitted in the identifier step", async () => {
       await submit({ method: "identifier_first", identifier: "a@example.com" })
+
+      expect(readLastIdentifier()).toBe("a@example.com")
+    })
+
+    test("should keep the identifier after an identifier step and a wrong password", async () => {
+      await submit({ method: "identifier_first", identifier: "a@example.com" })
+      await submit({
+        method: "password",
+        identifier: "a@example.com",
+        password: "wrong",
+      })
 
       expect(readLastIdentifier()).toBe("a@example.com")
     })
@@ -541,24 +553,6 @@ describe("onSubmitLogin", () => {
     const providerUrl = "https://accounts.example.com/authorize"
     const nextStepUrl = "https://example.com/next-step"
 
-    function jsonResponseError(status: number, body: unknown) {
-      const response = {
-        status,
-        json: () => Promise.resolve(body),
-        clone: () => response,
-        text: () => Promise.resolve(JSON.stringify(body)),
-        headers: {
-          get: (name: string) =>
-            name === "content-type" ? "application/json" : null,
-          entries: () => [["content-type", "application/json"]],
-        },
-      }
-      return Object.assign(new Error("ResponseError"), {
-        name: "ResponseError",
-        response,
-      })
-    }
-
     async function respondWith(updateLoginFlowRaw: jest.Mock) {
       jest
         .spyOn(await import("./client"), "frontendClient")
@@ -618,7 +612,7 @@ describe("onSubmitLogin", () => {
         onRecordLastUsedMethod,
         onRedirect = jest.fn(),
       }: {
-        onRecordLastUsedMethod: (entry: LastUsedMethod) => Promise<void>
+        onRecordLastUsedMethod?: (entry: LastUsedMethod) => Promise<void>
         onRedirect?: jest.Mock
       },
     ) {
@@ -629,6 +623,58 @@ describe("onSubmitLogin", () => {
         onRecordLastUsedMethod,
       })
     }
+
+    test("should forget the identifier once the user signs in", async () => {
+      rememberLastIdentifier("a@example.com")
+      await succeed()
+      const onRedirect = jest.fn(() => {
+        expect(readLastIdentifier()).toBeUndefined()
+      })
+
+      await submitLogin({ method: "password" }, { onRedirect })
+
+      expect(onRedirect).toHaveBeenCalledWith(callbackUrl, true)
+      expect(readLastIdentifier()).toBeUndefined()
+    })
+
+    const identifierRedirects = [
+      ["oidc", undefined, { method: "oidc", provider: "google" }],
+      ["saml", undefined, { method: "saml", provider: "google" }],
+      ["password", undefined, { method: "password" }],
+      ["code", undefined, { method: "code" }],
+      ["totp", undefined, undefined],
+      ["passkey", "a@example.com", undefined],
+      ["webauthn", "a@example.com", undefined],
+    ] as const
+    identifierRedirects.forEach(([method, expectedIdentifier, recorded]) => {
+      ;[false, true].forEach((recording) => {
+        test(`should handle the identifier before a ${method} redirect with recording ${recording}`, async () => {
+          rememberLastIdentifier("a@example.com")
+          await requireBrowserLocationChange()
+          const order: unknown[] = []
+          const record = recordSettlingLater(order)
+          const onRedirect = jest.fn((to: string) => {
+            order.push(to)
+            expect(readLastIdentifier()).toBe(expectedIdentifier)
+          })
+
+          await submitLogin(
+            { method, provider: "google" },
+            {
+              onRedirect,
+              onRecordLastUsedMethod: recording ? record : undefined,
+            },
+          )
+
+          expect(readLastIdentifier()).toBe(expectedIdentifier)
+          expect(onRedirect).toHaveBeenCalledWith(providerUrl, true)
+          expect(record).toHaveBeenCalledTimes(recording && recorded ? 1 : 0)
+          expect(order).toEqual(
+            recording && recorded ? [recorded, providerUrl] : [providerUrl],
+          )
+        })
+      })
+    })
 
     test("should record password on success before redirecting", async () => {
       await succeed()
@@ -790,6 +836,7 @@ describe("onSubmitLogin", () => {
 
       test(`should redirect when recording rejects on ${name}`, async () => {
         await respond()
+        rememberLastIdentifier("a@example.com")
         const onRedirect = jest.fn()
 
         await submitLogin(body, {
@@ -798,10 +845,12 @@ describe("onSubmitLogin", () => {
         })
 
         expect(onRedirect).toHaveBeenCalledWith(url, true)
+        expect(readLastIdentifier()).toBeUndefined()
       })
 
       test(`should redirect when recording throws on ${name}`, async () => {
         await respond()
+        rememberLastIdentifier("a@example.com")
         const onRedirect = jest.fn()
 
         await submitLogin(body, {
@@ -812,6 +861,7 @@ describe("onSubmitLogin", () => {
         })
 
         expect(onRedirect).toHaveBeenCalledWith(url, true)
+        expect(readLastIdentifier()).toBeUndefined()
       })
     })
   })

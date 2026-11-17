@@ -3,7 +3,7 @@
 
 const storageKey = "ory_elements_last_identifier"
 
-type IdentifierStorage = Pick<Storage, "getItem" | "setItem">
+type IdentifierStorage = Pick<Storage, "getItem" | "setItem" | "removeItem">
 
 function identifierStorage(): IdentifierStorage | undefined {
   if (typeof window === "undefined") {
@@ -46,5 +46,33 @@ export function readLastIdentifier(): string | undefined {
     return identifierStorage()?.getItem(storageKey) ?? undefined
   } catch {
     return undefined
+  }
+}
+
+/**
+ * Forgets the identifier used to pre-fill recovery. Does nothing when browser
+ * storage is unavailable.
+ *
+ * @group Utilities
+ * @example
+ * ```tsx
+ * "use client"
+ *
+ * import { forgetLastIdentifier } from "@ory/elements-react"
+ *
+ * export function LogoutLink({ logoutUrl }: { logoutUrl: string }) {
+ *   return (
+ *     <a href={logoutUrl} onClick={() => forgetLastIdentifier()}>
+ *       Log out
+ *     </a>
+ *   )
+ * }
+ * ```
+ */
+export function forgetLastIdentifier(): void {
+  try {
+    identifierStorage()?.removeItem(storageKey)
+  } catch {
+    return
   }
 }

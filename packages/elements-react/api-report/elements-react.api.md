@@ -87,6 +87,9 @@ export type FlowContextValue = OryFlowContainer & {
     transientPayload?: OryTransientPayload;
 };
 
+// @public
+export function forgetLastIdentifier(): void;
+
 // Warning: (ae-forgotten-export) The symbol "FlowFormState" needs to be exported by the entry point index.d.ts
 // Warning: (ae-forgotten-export) The symbol "CommonFormStateProperties" needs to be exported by the entry point index.d.ts
 //

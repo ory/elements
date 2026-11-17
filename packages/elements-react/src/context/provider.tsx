@@ -2,7 +2,7 @@
 // SPDX-License-Identifier: Apache-2.0
 
 "use client"
-import { PropsWithChildren } from "react"
+import { PropsWithChildren, useEffect } from "react"
 
 import { OryFlowComponents } from "../components"
 import { withAttachedBaseUrl } from "../util/attachedBaseUrl"
@@ -14,6 +14,7 @@ import {
 } from "../util/events"
 import { OryFlowContainer } from "../util/flowContainer"
 import { LastUsedMethodStorage } from "../util/last-used-method"
+import { forgetLastIdentifier } from "../util/lastIdentifier"
 import { OryTransientPayload } from "../util/transientPayload"
 import { OryComponentProvider } from "./component"
 import { OryConfigurationProvider } from "./config"
@@ -209,6 +210,32 @@ export function OryProvider({
   lastUsedMethodStorage,
   ...oryFlowProps
 }: OryProviderProps) {
+  useEffect(() => {
+    const credentialFields = [
+      "passkey_login",
+      "passkey_register",
+      "webauthn_login",
+      "webauthn_register",
+    ]
+    const onFormData = (event: Event) => {
+      if (!("formData" in event) || !(event.formData instanceof FormData)) {
+        return
+      }
+      const data = event.formData
+      if (
+        credentialFields.some((field) =>
+          data.getAll(field).some((value) => value !== ""),
+        )
+      ) {
+        forgetLastIdentifier()
+      }
+    }
+
+    // Native form.submit() skips submit events but still fires formdata.
+    document.addEventListener("formdata", onFormData, true)
+    return () => document.removeEventListener("formdata", onFormData, true)
+  }, [])
+
   return (
     <OryConfigurationProvider
       sdk={withAttachedBaseUrl(config.sdk, oryFlowProps.flow)}

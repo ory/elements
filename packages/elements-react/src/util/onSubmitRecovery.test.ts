@@ -3,12 +3,15 @@
 
 import { FlowType, RecoveryFlow } from "@ory/client-fetch"
 import { OryElementsConfiguration } from "../context"
+import { jsonResponseError } from "../tests/jest/response-errors"
+import { readLastIdentifier, rememberLastIdentifier } from "./lastIdentifier"
 import { onSubmitRecovery } from "./onSubmitRecovery"
 import { OrySuccessEvent, OryValidationErrorEvent } from "./events"
 import { OryFlowContainer } from "./flowContainer"
 
 beforeEach(() => {
   jest.clearAllMocks()
+  window.sessionStorage.clear()
   console.warn = jest.fn()
   console.error = jest.fn()
 })
@@ -268,5 +271,102 @@ describe("onSubmitRecovery", () => {
         },
       ),
     ).resolves.not.toThrow()
+  })
+})
+
+describe("last typed identifier", () => {
+  function submit() {
+    const identifiersAtRedirect: (string | undefined)[] = []
+    const onRedirect = jest.fn(() =>
+      identifiersAtRedirect.push(readLastIdentifier()),
+    )
+    const setFlowContainer = jest.fn()
+    return onSubmitRecovery(
+      mockFlow,
+      mockConfig as unknown as OryElementsConfiguration,
+      {
+        body: { method: "code", code: "123456" },
+        onRedirect,
+        setFlowContainer,
+      },
+    ).then(() => ({ onRedirect, identifiersAtRedirect, setFlowContainer }))
+  }
+
+  const continuations = [
+    undefined,
+    [{ action: "show_settings_ui", flow: { id: "settings-id" } }],
+    [{ action: "set_ory_session_token", ory_session_token: "session-token" }],
+  ]
+  continuations.forEach((continueWith) => {
+    test(`should forget the identifier after passing the recovery challenge with ${continueWith?.[0]?.action ?? "no continuation"}`, async () => {
+      rememberLastIdentifier("a@example.com")
+      mockConfig.sdk.frontend.updateRecoveryFlowRaw.mockResolvedValue({
+        value: () =>
+          Promise.resolve({
+            ...mockFlow.flow,
+            state: "passed_challenge",
+            continue_with: continueWith,
+          }),
+      })
+
+      if (continueWith?.[0]?.action === "set_ory_session_token") {
+        await expect(submit()).rejects.toThrow(
+          "Ory Elements does not support API flows yet.",
+        )
+      } else {
+        await submit()
+      }
+
+      expect(readLastIdentifier()).toBeUndefined()
+    })
+  })
+  ;["choose_method", "sent_email", "recovery_awaiting_code"].forEach(
+    (state) => {
+      test(`should keep the identifier during recovery in state ${state}`, async () => {
+        rememberLastIdentifier("a@example.com")
+        mockConfig.sdk.frontend.updateRecoveryFlowRaw.mockResolvedValue({
+          value: () => Promise.resolve({ ...mockFlow.flow, state }),
+        })
+
+        const { setFlowContainer } = await submit()
+
+        expect(readLastIdentifier()).toBe("a@example.com")
+        expect(setFlowContainer).toHaveBeenCalledWith({
+          flowType: FlowType.Recovery,
+          flow: { ...mockFlow.flow, state },
+        })
+      })
+    },
+  )
+
+  test("should forget the identifier before a recovery redirect", async () => {
+    rememberLastIdentifier("a@example.com")
+    mockConfig.sdk.frontend.updateRecoveryFlowRaw.mockRejectedValue(
+      jsonResponseError(422, {
+        error: { id: "browser_location_change_required", code: 422 },
+        redirect_browser_to: "https://example.com/settings",
+      }),
+    )
+
+    const { onRedirect, identifiersAtRedirect } = await submit()
+
+    expect(readLastIdentifier()).toBeUndefined()
+    expect(onRedirect).toHaveBeenCalledWith(
+      "https://example.com/settings",
+      true,
+    )
+    expect(identifiersAtRedirect).toEqual([undefined])
+  })
+
+  test("should keep the identifier after a recovery validation error", async () => {
+    rememberLastIdentifier("a@example.com")
+    mockConfig.sdk.frontend.updateRecoveryFlowRaw.mockRejectedValue(
+      jsonResponseError(400, mockFlow.flow),
+    )
+
+    const { onRedirect } = await submit()
+
+    expect(readLastIdentifier()).toBe("a@example.com")
+    expect(onRedirect).not.toHaveBeenCalled()
   })
 })

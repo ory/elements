@@ -10,6 +10,10 @@ import {
   defaultConfiguration,
   memoryLastUsedMethodStorage,
 } from "../../../../tests/jest/test-utils"
+import {
+  readLastIdentifier,
+  rememberLastIdentifier,
+} from "../../../../util/lastIdentifier"
 import { readLastUsedMethod } from "../../../../util/last-used-method"
 import { Login } from "../../flows/login"
 import { Registration } from "../../flows/registration"
@@ -23,6 +27,7 @@ jest.mock(
 )
 
 beforeEach(() => {
+  window.sessionStorage.clear()
   installTrigger("oryPasskeyLoginAutocompleteInit")
 })
 
@@ -175,5 +180,65 @@ test("should still open the passkey method and record it when a custom list item
   await waitFor(() => expect(storage.set).toHaveBeenCalled())
   await expect(readLastUsedMethod(storage, "dev@ory.dev")).resolves.toEqual({
     method: "passkey",
+  })
+})
+
+const identifierPickers = [
+  {
+    name: "login",
+    Component: Login,
+    flow: LoginFlowFromJSON(loginPasskeyTrigger),
+    triggerName: "oryPasskeyLogin",
+  },
+  {
+    name: "registration",
+    Component: Registration,
+    flow: RegistrationFlowFromJSON(registrationPasskeyTrigger),
+    triggerName: "oryPasskeyRegistration",
+  },
+] as const
+identifierPickers.forEach(({ name, Component, flow, triggerName }) => {
+  test(`should keep the identifier when the ${name} picker starts a passkey prompt`, async () => {
+    rememberLastIdentifier("a@example.com")
+    const identifiersAtPrompt: (string | undefined)[] = []
+    installTrigger(triggerName).mockImplementation(() =>
+      identifiersAtPrompt.push(readLastIdentifier()),
+    )
+    render(
+      <Component
+        flow={flow as never}
+        config={{
+          ...config,
+          project: { ...config.project, show_last_used_method: false },
+        }}
+        components={components}
+      />,
+    )
+
+    await clickPasskeyOption()
+
+    expect(readLastIdentifier()).toBe("a@example.com")
+    expect(identifiersAtPrompt).toEqual(["a@example.com"])
+  })
+
+  test(`should keep the identifier when the ${name} picker trigger function is missing`, async () => {
+    rememberLastIdentifier("a@example.com")
+    installTrigger(triggerName)
+    jest.spyOn(console, "error").mockImplementation(() => {})
+    jest.spyOn(console, "debug").mockImplementation(() => {})
+    render(
+      <Component
+        flow={flow as never}
+        config={config}
+        components={components}
+      />,
+    )
+    const option = screen.getByTestId("ory/form/auth-picker/passkey")
+    await waitFor(() => expect(option).toBeEnabled())
+    Reflect.deleteProperty(window, triggerName)
+
+    fireEvent.click(option)
+
+    expect(readLastIdentifier()).toBe("a@example.com")
   })
 })

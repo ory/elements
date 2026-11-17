@@ -693,6 +693,34 @@
           }
         },
         {
+          "kind": "Function",
+          "canonicalReference": "@ory/elements-react!forgetLastIdentifier:function(1)",
+          "docComment": "/**\n * Forgets the identifier used to pre-fill recovery. Does nothing when browser storage is unavailable.\n *\n * @group\n *\n * Utilities\n *\n * @example\n * ```tsx\n * \"use client\"\n *\n * import { forgetLastIdentifier } from \"@ory/elements-react\"\n *\n * export function LogoutLink({ logoutUrl }: { logoutUrl: string }) {\n *   return (\n *     <a href={logoutUrl} onClick={() => forgetLastIdentifier()}>\n *       Log out\n *     </a>\n *   )\n * }\n * ```\n *\n */\n",
+          "excerptTokens": [
+            {
+              "kind": "Content",
+              "text": "export declare function forgetLastIdentifier(): "
+            },
+            {
+              "kind": "Content",
+              "text": "void"
+            },
+            {
+              "kind": "Content",
+              "text": ";"
+            }
+          ],
+          "fileUrlPath": "dist/util/lastIdentifier.d.ts",
+          "returnTypeTokenRange": {
+            "startIndex": 1,
+            "endIndex": 2
+          },
+          "releaseTag": "Public",
+          "overloadIndex": 1,
+          "parameters": [],
+          "name": "forgetLastIdentifier"
+        },
+        {
           "kind": "TypeAlias",
           "canonicalReference": "@ory/elements-react!FormState:type",
           "docComment": "/**\n * Represents the state of the form based on the flow type and active method. This type is used to determine which part of the form should be displayed.\n *\n * It can be one of the following: - `select_method`: The user is selecting an authentication method. - `provide_identifier`: The user is providing an identifier (e.g., email or username). - `method_active`: An authentication method is active, and the user is interacting with it. - `recovery_codes_reminder`: A login with a backup recovery code succeeded, and few codes are left (only used in the login flow). - `success_screen`: The flow has successfully completed (only used in the verification flow). - `settings`: The user is in the settings flow.\n *\n * In addition, it includes a common properties: - `isSubmitting`: A boolean indicating whether the form is currently being submitted. - `isReady`: A boolean indicating that no input group reported `form_input_loading` without a matching `form_input_ready`.\n */\n",

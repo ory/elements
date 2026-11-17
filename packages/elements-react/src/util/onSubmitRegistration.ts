@@ -14,6 +14,7 @@ import { replaceWindowFlowId } from "./internal"
 import { OnSubmitHandlerProps } from "./submitHandler"
 import { handleFlowError } from "./sdk-helpers"
 import { flowHasErrors } from "./flowHasErrors"
+import { forgetLastIdentifier } from "./lastIdentifier"
 import {
   recordBeforeBrowserLocationChange,
   recordConfirmedMethod,
@@ -49,6 +50,7 @@ export async function onSubmitRegistration(
       updateRegistrationFlowBody: body,
     })
     .then(async (res) => {
+      forgetLastIdentifier()
       const body = await res.value()
 
       await onSuccess?.({
@@ -99,10 +101,15 @@ export async function onSubmitRegistration(
         config,
         flowType: FlowType.Registration,
         onError,
-        beforeBrowserLocationChange: recordBeforeBrowserLocationChange(
-          body,
-          onRecordLastUsedMethod,
-        ),
+        beforeBrowserLocationChange: async () => {
+          if (method !== "passkey" && method !== "webauthn") {
+            forgetLastIdentifier()
+          }
+          await recordBeforeBrowserLocationChange(
+            body,
+            onRecordLastUsedMethod,
+          )?.()
+        },
       }),
     )
 }
