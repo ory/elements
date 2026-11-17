@@ -596,3 +596,60 @@ describe("constructCardHeaderText", () => {
     })
   })
 })
+
+describe("consent header for a client resolved from a metadata document", () => {
+  const header = (client: Record<string, unknown>) =>
+    renderHook(
+      () =>
+        useCardHeaderText(
+          { nodes: [], action: "", method: "", messages: [] },
+          {
+            flowType: FlowType.OAuth2Consent,
+            flow: {
+              consent_request: { challenge: "consent-challenge", client },
+              session: {
+                id: "session-id",
+                identity: {
+                  id: "identity-id",
+                  schema_id: "default",
+                  schema_url: "https://example.com/schema",
+                  traits: { email: "user@example.com" },
+                },
+              },
+            },
+          },
+        ),
+      { wrapper: wrapper("en") },
+    ).result.current
+
+  test("names the host serving the document", () => {
+    const text = header({
+      client_id: "https://chatgpt.com/oauth/codex/abc/client.json",
+      client_name: "Codex",
+    })
+    expect(text.title).toBe("Authorize Codex")
+    expect(text.description).toBe(
+      "An application served from chatgpt.com wants to access information associated with your account user@example.com.",
+    )
+  })
+
+  test("falls back to the host when the document names no client", () => {
+    const text = header({
+      client_id: "https://chatgpt.com/oauth/codex/abc/client.json",
+    })
+    expect(text.title).toBe("Authorize chatgpt.com")
+  })
+
+  test("names no host for a client with a plain http ID", () => {
+    const text = header({
+      client_id: "http://app.example.com/client.json",
+      client_name: "Example",
+    })
+    expect(text.title).toBe("Authorize Example")
+    expect(text.description).not.toContain("app.example.com")
+  })
+
+  test("falls back to the client ID for a stored client without a name", () => {
+    expect(header({ client_id: "abcd" }).title).toBe("Authorize abcd")
+  })
+})

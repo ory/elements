@@ -6,6 +6,7 @@ import {
   FlowType,
   LoginFlow,
   LogoutFlow,
+  OAuth2Client,
   UiContainer,
   UiNodeGroupEnum,
 } from "@ory/client-fetch"
@@ -332,6 +333,34 @@ describe("DefaultCardFooter", () => {
       expect(
         screen.getByTestId("ory/screen/consent/redirect-notice"),
       ).toHaveTextContent("Authorizing will redirect to Example App")
+    })
+
+    it("names the host of a client resolved from a metadata document", () => {
+      const client = {
+        client_id: "https://chatgpt.com/oauth/codex/abc/client.json",
+        client_name: "Codex",
+      } as OAuth2Client
+      jest.spyOn(oryFlow, "useOryFlow").mockReturnValue({
+        flowType: FlowType.OAuth2Consent,
+        flow: {
+          ui: {
+            nodes: [],
+            action: "https://example.com/action",
+            method: "POST",
+          } as UiContainer,
+          consent_request: {
+            challenge: "consent-challenge",
+            client,
+            request_url: "https://ory.example.com/oauth2/auth?client_id=abcd",
+          },
+        } as ConsentFlow,
+        formState: { current: "provide_identifier" } as FormState,
+      } as FlowContextValue)
+      renderWithIntl(<DefaultCardFooter />)
+      expect(
+        screen.getByText("Make sure you trust Codex (chatgpt.com)"),
+      ).toBeInTheDocument()
+      expect(screen.queryByText(/described itself/)).not.toBeInTheDocument()
     })
 
     it("omits the redirect notice for a device flow", () => {

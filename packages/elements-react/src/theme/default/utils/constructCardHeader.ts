@@ -16,6 +16,7 @@ import { uiTextToFormattedMessage } from "../../../util"
 import { kratosMessages } from "../../../util/i18n/generated/kratosMessages"
 import { resolveLabel } from "../../../util/nodes"
 import { findCodeChannel, findNode } from "../../../util/ui"
+import { consentClient } from "./consent-client"
 
 function joinWithCommaOr(list: string[], orText = "or"): string {
   if (list.length === 0) {
@@ -537,7 +538,10 @@ export function useCardHeaderText(
             : "",
       }
     }
-    case FlowType.OAuth2Consent:
+    case FlowType.OAuth2Consent: {
+      const client = consentClient(opts.flow.consent_request.client)
+      const identifier = (opts.flow.session.identity?.traits.email ??
+        "") as string
       return {
         title: intl.formatMessage(
           {
@@ -545,21 +549,28 @@ export function useCardHeaderText(
             defaultMessage: "Authorize {party}",
           },
           {
-            party: opts.flow.consent_request.client?.client_name,
+            party: client.name,
           },
         ),
-        description: intl.formatMessage(
-          {
-            id: "consent.subtitle",
-            defaultMessage:
-              "A third party application wants to access information associated with your account {identifier}.",
-          },
-          {
-            identifier: (opts.flow.session.identity?.traits.email ??
-              "") as string,
-          },
-        ),
+        description: client.host
+          ? intl.formatMessage(
+              {
+                id: "consent.subtitle-client-id-metadata-document",
+                defaultMessage:
+                  "An application served from {host} wants to access information associated with your account {identifier}.",
+              },
+              { host: client.host, identifier },
+            )
+          : intl.formatMessage(
+              {
+                id: "consent.subtitle",
+                defaultMessage:
+                  "A third party application wants to access information associated with your account {identifier}.",
+              },
+              { identifier },
+            ),
       }
+    }
   }
 
   // TODO: This should not happen, as the switch is exhaustive, but typescript doesn't think so
