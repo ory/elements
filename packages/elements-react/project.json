@@ -30,7 +30,7 @@
       "options": {
         "jestConfig": "packages/elements-react/jest.config.ts",
         "coverage": true,
-        "coverageReporters": ["text", "cobertura"]
+        "coverageReporters": ["text", "cobertura", "lcovonly"]
       }
     },
     "test-refresh": {

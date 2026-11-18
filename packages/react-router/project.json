@@ -23,7 +23,7 @@
       "options": {
         "jestConfig": "packages/react-router/jest.config.ts",
         "coverage": true,
-        "coverageReporters": ["text", "cobertura"]
+        "coverageReporters": ["text", "cobertura", "lcovonly"]
       }
     },
     "api-extractor": {
