@@ -21,10 +21,10 @@
     "@tanstack/router-core": "1.171.34",
     "react": "19.2.7",
     "react-dom": "19.2.7",
-    "seroval": "1.6.9",
+    "seroval": "1.6.11",
     "tsdown": "0.23.3",
     "typescript": "5.9.3",
-    "vitest": "4.1.11"
+    "vitest": "4.1.12"
   },
   "peerDependencies": {
     "@tanstack/react-router": "^1.170.41",
