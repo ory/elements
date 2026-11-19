@@ -799,12 +799,6 @@ export const kratosMessages = defineMessages({
     description:
       "Error message shown to the user. Shown during the login flow.",
   },
-  4010013: {
-    id: "identities.messages.4010013",
-    defaultMessage: `You have too many active sessions. Sign out on another device, then try again.`,
-    description:
-      "Error message shown to the user. Shown during the login flow.",
-  },
   4040001: {
     id: "identities.messages.4040001",
     defaultMessage: `The interaction expired. Please try again.`,
