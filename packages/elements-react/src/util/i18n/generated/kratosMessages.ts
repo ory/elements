@@ -717,7 +717,7 @@ export const kratosMessages = defineMessages({
   },
   4000047: {
     id: "identities.messages.4000047",
-    defaultMessage: `You must accept this to continue.`,
+    defaultMessage: `Please accept this to continue.`,
     description:
       "Error message shown to the user. Shown when a form field fails validation.",
   },
