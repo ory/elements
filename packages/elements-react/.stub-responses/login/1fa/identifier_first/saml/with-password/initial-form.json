@@ -11,6 +11,50 @@
     "nodes": [
       {
         "type": "input",
+        "group": "identifier_first",
+        "attributes": {
+          "name": "identifier",
+          "type": "text",
+          "value": "",
+          "required": true,
+          "autocomplete": "username webauthn",
+          "disabled": false,
+          "node_type": "input"
+        },
+        "messages": [],
+        "meta": {
+          "label": {
+            "id": 1070002,
+            "text": "E-Mail",
+            "type": "info",
+            "context": {
+              "name": "traits.email",
+              "title": "E-Mail"
+            }
+          }
+        }
+      },
+      {
+        "type": "input",
+        "group": "identifier_first",
+        "attributes": {
+          "name": "method",
+          "type": "submit",
+          "value": "identifier_first",
+          "disabled": false,
+          "node_type": "input"
+        },
+        "messages": [],
+        "meta": {
+          "label": {
+            "id": 1070009,
+            "text": "Continue",
+            "type": "info"
+          }
+        }
+      },
+      {
+        "type": "input",
         "group": "saml",
         "attributes": {
           "name": "provider",
@@ -144,50 +188,6 @@
               "provider": "PingFederate",
               "provider_id": "pingfederate"
             }
-          }
-        }
-      },
-      {
-        "type": "input",
-        "group": "identifier_first",
-        "attributes": {
-          "name": "identifier",
-          "type": "text",
-          "value": "",
-          "required": true,
-          "autocomplete": "username webauthn",
-          "disabled": false,
-          "node_type": "input"
-        },
-        "messages": [],
-        "meta": {
-          "label": {
-            "id": 1070002,
-            "text": "E-Mail",
-            "type": "info",
-            "context": {
-              "name": "traits.email",
-              "title": "E-Mail"
-            }
-          }
-        }
-      },
-      {
-        "type": "input",
-        "group": "identifier_first",
-        "attributes": {
-          "name": "method",
-          "type": "submit",
-          "value": "identifier_first",
-          "disabled": false,
-          "node_type": "input"
-        },
-        "messages": [],
-        "meta": {
-          "label": {
-            "id": 1070009,
-            "text": "Continue",
-            "type": "info"
           }
         }
       },
