@@ -829,6 +829,12 @@ export const kratosMessages = defineMessages({
     description:
       "Error message shown to the user. Shown during the settings flow.",
   },
+  4060000: {
+    id: "identities.messages.4060000",
+    defaultMessage: `This identity is not allowed to recover accounts because it is managed through an SSO organization.`,
+    description:
+      "Error message shown to the user. Shown during the recovery flow.",
+  },
   4060001: {
     id: "identities.messages.4060001",
     defaultMessage: `The request was already completed successfully and can not be retried.`,
