@@ -232,6 +232,7 @@
           "type": "text",
           "value": "",
           "disabled": false,
+          "maxlength": 128,
           "node_type": "input"
         },
         "messages": [],
