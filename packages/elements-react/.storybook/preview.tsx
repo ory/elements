@@ -5,7 +5,7 @@ import type { Decorator, Preview } from "@storybook/react-vite"
 import { merge } from "lodash"
 import "../src/theme/default/global.css"
 import "./global.css"
-import { mockDateDecorator } from "storybook-mock-date-decorator"
+import MockDate from "mockdate"
 
 const preview: Preview = {
   parameters: {
@@ -23,24 +23,6 @@ const preview: Preview = {
       },
     },
 
-    mockAddonConfigs: {
-      globalMockData: [
-        {
-          // An array of mock objects which will add in every story
-          url: "http://localhost:0000/self-service/logout/browser",
-          method: "GET",
-          status: 201,
-          response: {
-            logout_url:
-              "http://localhost:0000/self-service/logout?token=ory_lo_XXXXXXXXX",
-            logout_token: "ory_lo_XXXXXXXXX",
-          },
-        },
-      ],
-      ignoreQueryParams: true, // Whether or not to ignore query parameters globally
-      refreshStoryOnUpdate: true, // This property re-renders the story if there's any data changes
-      disableUsingOriginal: false, // This property disables the toggle (on/off) option to use the original endpoint
-    },
     a11y: {
       config: {},
       /*
@@ -82,8 +64,34 @@ const withProviders: Decorator = (Story, context) => {
   )
 }
 
+const withMockDate: Decorator = (Story, { parameters }) => {
+  MockDate.reset()
+  if (parameters.date instanceof Date) {
+    MockDate.set(parameters.date)
+  }
+  return <Story />
+}
+
+const originalFetch = window.fetch.bind(window)
+window.fetch = (input, init) => {
+  const url = new URL(
+    input instanceof Request ? input.url : String(input),
+    window.location.href,
+  )
+  if (url.pathname === "/self-service/logout/browser") {
+    return Promise.resolve(
+      Response.json({
+        logout_url:
+          "http://localhost:0000/self-service/logout?token=ory_lo_XXXXXXXXX",
+        logout_token: "ory_lo_XXXXXXXXX",
+      }),
+    )
+  }
+  return originalFetch(input, init)
+}
+
 // export decorators for storybook to wrap your stories in
-export const decorators = [withProviders, mockDateDecorator]
+export const decorators = [withProviders, withMockDate]
 
 export const globalTypes = {
   locale: {

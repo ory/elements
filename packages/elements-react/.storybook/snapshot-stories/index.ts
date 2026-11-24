@@ -14,7 +14,7 @@ import {
   type SnapshotFlow,
 } from "./naming"
 
-const PACKAGE_ROOT = path.resolve(__dirname, "../..")
+const PACKAGE_ROOT = path.resolve(import.meta.dirname, "../..")
 const SNAPSHOT_DIR = path.join(PACKAGE_ROOT, ".stub-responses")
 const STORY_DIR = path.join(PACKAGE_ROOT, "stories")
 

@@ -16,7 +16,7 @@ export default {
       "jest-transform-stub",
   },
   transformIgnorePatterns: [
-    "node_modules/(?!(\\.pnpm/@marsidev\\+react-turnstile|@marsidev/react-turnstile))",
+    "node_modules/(?!(\\.pnpm/@marsidev\\+react-turnstile|@marsidev/react-turnstile|\\.pnpm/storybook@|storybook/))",
   ],
   collectCoverageFrom: [
     "src/**/*.ts",

@@ -4,12 +4,19 @@
 // Copyright © 2024 Ory Corp
 // SPDX-License-Identifier: Apache-2.0
 
+import { execFileSync } from "node:child_process"
 import fs from "node:fs"
 import path from "node:path"
-import { buildIndex } from "storybook/internal/core-server"
 import storyIds from "./story-ids.json"
 
 const FIXTURE = path.join(__dirname, "story-ids.json")
+
+// Storybook ships ESM only, so the index is built in a separate Node process.
+const BUILD_INDEX = `
+const { buildIndex } = await import("storybook/internal/core-server")
+const index = await buildIndex({ configDir: process.argv[1], disableTelemetry: true })
+console.log(JSON.stringify(Object.keys(index.entries).sort()))
+`
 
 /**
  * Story ids are the keys Chromatic files its baselines under, so a story that
@@ -19,12 +26,13 @@ const FIXTURE = path.join(__dirname, "story-ids.json")
  *
  * Regenerate with `UPDATE_STORY_IDS=1 pnpm exec nx run @ory/elements-react:test`.
  */
-test("every story keeps the id its Chromatic baseline is filed under", async () => {
-  const index = await buildIndex({
-    configDir: __dirname,
-    disableTelemetry: true,
-  })
-  const ids = Object.keys(index.entries).sort()
+test("every story keeps the id its Chromatic baseline is filed under", () => {
+  const output = execFileSync(
+    process.execPath,
+    ["--input-type=module", "-e", BUILD_INDEX, __dirname],
+    { cwd: __dirname, encoding: "utf8" },
+  )
+  const ids: unknown = JSON.parse(output.trim().split("\n").pop() ?? "[]")
 
   if (process.env.UPDATE_STORY_IDS) {
     fs.writeFileSync(FIXTURE, `${JSON.stringify(ids, null, 2)}\n`)

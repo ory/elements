@@ -3,20 +3,23 @@
 
 import type { StorybookConfig } from "@storybook/react-vite"
 
+import { createRequire } from "node:module"
 import path from "path"
 import { mergeConfig } from "vite"
-import vitePluginRequire from "vite-plugin-require"
 import svgr from "vite-plugin-svgr"
-import { snapshotIndexer, snapshotStoriesPlugin } from "./snapshot-stories"
+import {
+  snapshotIndexer,
+  snapshotStoriesPlugin,
+} from "./snapshot-stories/index"
+
+// vite-plugin-require is CommonJS, so an ES import gets its exports object, not the plugin.
+const vitePluginRequire: typeof import("vite-plugin-require").default =
+  createRequire(import.meta.url)("vite-plugin-require").default
 
 const config: StorybookConfig = {
   stories: ["../**/*.stories.@(ts|tsx)", "../.stub-responses/**/*.json"],
   experimental_indexers: (indexers = []) => [snapshotIndexer, ...indexers],
-  addons: [
-    "@storybook/addon-docs",
-    "@storybook/addon-a11y",
-    "storybook-addon-mock",
-  ],
+  addons: ["@storybook/addon-docs", "@storybook/addon-a11y"],
   framework: {
     name: "@storybook/react-vite",
     options: {},
@@ -42,11 +45,14 @@ const config: StorybookConfig = {
         alias: [
           {
             find: "$snapshots",
-            replacement: path.resolve(__dirname, "../.stub-responses"),
+            replacement: path.resolve(
+              import.meta.dirname,
+              "../.stub-responses",
+            ),
           },
           {
             find: "@ory/elements-react",
-            replacement: path.resolve(__dirname, "../src"),
+            replacement: path.resolve(import.meta.dirname, "../src"),
           },
         ],
       },
