@@ -22,13 +22,12 @@ export function browserFlowUrl(
 ) {
   // Take advantage of the fact, that Ory handles the flow creation for us and redirects the user to the default
   // return to automatically if they're logged in already.
-  return new URL(
-    "/self-service/" +
-      flowType.toString() +
-      "/browser?" +
-      urlQueryToSearchParams(params).toString(),
+  const url = new URL(
+    "/self-service/" + flowType.toString() + "/browser",
     baseUrl,
-  ).toString()
+  )
+  url.search = urlQueryToSearchParams(params).toString()
+  return url.toString()
 }
 
 // Copied over from https://github.com/vercel/next.js/blob/dbd5e1b274d30f9107141475eba116a8118bc346/packages/next/src/shared/lib/router/utils/querystring.ts

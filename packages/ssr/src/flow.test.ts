@@ -46,7 +46,7 @@ describe("resolveFlow", () => {
     expect(
       await resolveFlow(FlowType.Login, {}, fetchFlowRaw, options),
     ).toEqual({
-      redirectTo: "https://example.com/self-service/login/browser?",
+      redirectTo: "https://example.com/self-service/login/browser",
       restart: true,
     })
     expect(fetchFlowRaw).not.toHaveBeenCalled()

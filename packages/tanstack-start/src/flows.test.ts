@@ -175,7 +175,7 @@ describe("flow helpers", () => {
 
     const href = await redirectHref(getLoginFlow(config, {}))
 
-    expect(href).toBe(`${sdkUrl}/self-service/login/browser?`)
+    expect(href).toBe(`${sdkUrl}/self-service/login/browser`)
   })
 
   test("redirects to the SDK URL when the proxy marked an untrusted origin", async () => {
@@ -185,7 +185,7 @@ describe("flow helpers", () => {
 
     const href = await redirectHref(getLoginFlow(config, {}))
 
-    expect(href).toBe(`${sdkUrl}/self-service/login/browser?`)
+    expect(href).toBe(`${sdkUrl}/self-service/login/browser`)
   })
 
   test("marks a flow response as private and not storable", async () => {

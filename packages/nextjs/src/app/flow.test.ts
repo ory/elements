@@ -122,7 +122,7 @@ for (const tc of testCases) {
       const queryParams = {}
       await tc.fn(config, queryParams)
       expect(redirect).toHaveBeenCalledWith(
-        `https://example.com/self-service/${tc.flowType}/browser?`,
+        `https://example.com/self-service/${tc.flowType}/browser`,
         "replace",
       )
     })
