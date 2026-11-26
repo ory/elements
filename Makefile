@@ -4,8 +4,8 @@ export PATH               := .bin:${PATH}
 
 ORY_META_INSTALL = https://raw.githubusercontent.com/ory/meta/acbf1878c12e483e882f478bad9aeceb6f030965/install.sh
 ORY_META_INSTALL_SHA256 = 4fe2b338f3b8a2efe5b0a5993c3667bc86a5bd864299bc865bdc7a207e385d49
-ORY_CI_REF = 35878b67f40c377bcb14dce2c26cf92e53586b4a
-ORY_CI_LICENSES_INSTALL_SHA256 = 94024ec2da0627c38c438286d650b3913fd85e2c1aaa7944deeaf2935b96a65b
+ORY_CI_REF = 3d7461b365de1bbdb102ecc50d5b9bc8af47e641
+ORY_CI_LICENSES_INSTALL_SHA256 = 477b92a8334842c11e4a8e6697d25847ae95925b8d408afd7c52d855a552fd5a
 
 # Downloads $(1) to $(2) and fails, removing the file, unless its SHA-256 digest is $(3).
 define download_verified
