@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "Isetshenziswe ngo-{date}",
   "forms.resend-code.sent": "Ikhodi ithunyelwe",
   "login.last-used-badge": "Kugcine ukusetshenziswa",
-  "consent.subtitle-client-id-metadata-document": "Uhlelo lokusebenza oluvela ku-{host} lufuna ukufinyelela olwazini oluhambisana ne-akhawunti yakho {identifier}."
+  "consent.subtitle-client-id-metadata-document": "Uhlelo lokusebenza oluvela ku-{host} lufuna ukufinyelela olwazini oluhambisana ne-akhawunti yakho {identifier}.",
+  "identities.messages.4000047": "Sicela ukwamukele lokhu ukuze uqhubeke.",
+  "identities.messages.4060000": "Lobu bunikazi abuvunyelwe ukusetshenziselwa ukubuyisela ama-akhawunti ngoba buphathwa yinhlangano ye-SSO."
 }

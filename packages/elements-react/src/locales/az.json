@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "{date} tarixində istifadə olunub",
   "forms.resend-code.sent": "Kod göndərildi",
   "login.last-used-badge": "Sonuncu dəfə istifadə edilib",
-  "consent.subtitle-client-id-metadata-document": "{host} ünvanından təqdim olunan tətbiq {identifier} hesabınızla əlaqəli məlumatlara giriş istəyir."
+  "consent.subtitle-client-id-metadata-document": "{host} ünvanından təqdim olunan tətbiq {identifier} hesabınızla əlaqəli məlumatlara giriş istəyir.",
+  "identities.messages.4000047": "Davam etmək üçün bunu qəbul edin.",
+  "identities.messages.4060000": "Bu hesab SSO təşkilatı tərəfindən idarə olunduğu üçün onun bərpasına icazə verilmir."
 }

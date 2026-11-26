@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "Utilisé le {date}",
   "forms.resend-code.sent": "Code envoyé",
   "login.last-used-badge": "Dernière utilisation",
-  "consent.subtitle-client-id-metadata-document": "Une application hébergée sur {host} souhaite accéder aux informations associées à votre compte {identifier}."
+  "consent.subtitle-client-id-metadata-document": "Une application hébergée sur {host} souhaite accéder aux informations associées à votre compte {identifier}.",
+  "identities.messages.4000047": "Veuillez accepter ceci pour continuer.",
+  "identities.messages.4060000": "Cette identité ne peut pas être utilisée pour récupérer des comptes, car elle est gérée par une organisation SSO."
 }

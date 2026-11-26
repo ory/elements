@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "په {date} کې کارول شوی",
   "forms.resend-code.sent": "کوډ واستول شو",
   "login.last-used-badge": "وروستی ځل کارول شوی",
-  "consent.subtitle-client-id-metadata-document": "له {host} څخه وړاندې شوی یو اپلیکیشن غواړي ستاسو له حساب {identifier} سره تړلو معلوماتو ته لاسرسی ترلاسه کړي."
+  "consent.subtitle-client-id-metadata-document": "له {host} څخه وړاندې شوی یو اپلیکیشن غواړي ستاسو له حساب {identifier} سره تړلو معلوماتو ته لاسرسی ترلاسه کړي.",
+  "identities.messages.4000047": "مهرباني وکړئ د دوام لپاره دا ومنئ.",
+  "identities.messages.4060000": "دا هویت د حسابونو د بېرته ترلاسه کولو اجازه نه لري، ځکه چې د SSO سازمان له لارې اداره کېږي."
 }

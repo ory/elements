@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "بەکارهاتووە لە {date}",
   "forms.resend-code.sent": "کۆد نێردرا",
   "login.last-used-badge": "دوایین جار بەکارهاتووە",
-  "consent.subtitle-client-id-metadata-document": "ئەپێک کە لە {host}ەوە پێشکەش دەکرێت، دەیەوێت دەست بە زانیارییە پەیوەستکراوەکان بە هەژمارەکەت {identifier} بگات."
+  "consent.subtitle-client-id-metadata-document": "ئەپێک کە لە {host}ەوە پێشکەش دەکرێت، دەیەوێت دەست بە زانیارییە پەیوەستکراوەکان بە هەژمارەکەت {identifier} بگات.",
+  "identities.messages.4000047": "تکایە ئەمە قبوڵ بکە بۆ بەردەوامبوون.",
+  "identities.messages.4060000": "ئەم ناسنامەیە ڕێگەی پێنادرێت حسابەکان بگەڕێنێتەوە، چونکە لە ڕێگەی ڕێکخراوێکی SSOەوە بەڕێوە دەبرێت."
 }

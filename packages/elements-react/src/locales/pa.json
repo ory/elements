@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "{date} ਨੂੰ ਵਰਤਿਆ ਗਿਆ",
   "forms.resend-code.sent": "ਕੋਡ ਭੇਜਿਆ ਗਿਆ",
   "login.last-used-badge": "ਪਿਛਲੀ ਵਾਰ ਵਰਤਿਆ",
-  "consent.subtitle-client-id-metadata-document": "{host} ਤੋਂ ਚੱਲ ਰਹੀ ਇੱਕ ਐਪਲੀਕੇਸ਼ਨ ਤੁਹਾਡੇ ਖਾਤੇ {identifier} ਨਾਲ ਸੰਬੰਧਿਤ ਜਾਣਕਾਰੀ ਤੱਕ ਪਹੁੰਚ ਕਰਨਾ ਚਾਹੁੰਦੀ ਹੈ।"
+  "consent.subtitle-client-id-metadata-document": "{host} ਤੋਂ ਚੱਲ ਰਹੀ ਇੱਕ ਐਪਲੀਕੇਸ਼ਨ ਤੁਹਾਡੇ ਖਾਤੇ {identifier} ਨਾਲ ਸੰਬੰਧਿਤ ਜਾਣਕਾਰੀ ਤੱਕ ਪਹੁੰਚ ਕਰਨਾ ਚਾਹੁੰਦੀ ਹੈ।",
+  "identities.messages.4000047": "ਜਾਰੀ ਰੱਖਣ ਲਈ ਕਿਰਪਾ ਕਰਕੇ ਇਸਨੂੰ ਸਵੀਕਾਰ ਕਰੋ।",
+  "identities.messages.4060000": "ਇਸ ਪਛਾਣ ਰਾਹੀਂ ਖਾਤਿਆਂ ਦੀ ਮੁੜ-ਪ੍ਰਾਪਤੀ ਦੀ ਇਜਾਜ਼ਤ ਨਹੀਂ ਹੈ ਕਿਉਂਕਿ ਇਸ ਦਾ ਪ੍ਰਬੰਧ ਇੱਕ SSO ਸੰਸਥਾ ਰਾਹੀਂ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।"
 }

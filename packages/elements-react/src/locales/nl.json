@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "Gebruikt op {date}",
   "forms.resend-code.sent": "Code verzonden",
   "login.last-used-badge": "Laatst gebruikt",
-  "consent.subtitle-client-id-metadata-document": "Een applicatie van {host} wil toegang tot informatie die aan uw account {identifier} is gekoppeld."
+  "consent.subtitle-client-id-metadata-document": "Een applicatie van {host} wil toegang tot informatie die aan uw account {identifier} is gekoppeld.",
+  "identities.messages.4000047": "Accepteer dit om door te gaan.",
+  "identities.messages.4060000": "U kunt met deze identiteit geen accounts herstellen, omdat deze wordt beheerd door een organisatie die SSO gebruikt."
 }

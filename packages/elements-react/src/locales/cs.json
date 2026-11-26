@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "Použito {date}",
   "forms.resend-code.sent": "Kód odeslán",
   "login.last-used-badge": "Naposledy použito",
-  "consent.subtitle-client-id-metadata-document": "Aplikace provozovaná na {host} chce získat přístup k informacím spojeným s vaším účtem {identifier}."
+  "consent.subtitle-client-id-metadata-document": "Aplikace provozovaná na {host} chce získat přístup k informacím spojeným s vaším účtem {identifier}.",
+  "identities.messages.4000047": "Chcete-li pokračovat, přijměte to prosím.",
+  "identities.messages.4060000": "Pomocí této identity nelze obnovovat účty, protože ji spravuje organizace využívající SSO."
 }

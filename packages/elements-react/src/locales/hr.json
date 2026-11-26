@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "Iskorišten {date}",
   "forms.resend-code.sent": "Kod je poslan",
   "login.last-used-badge": "Posljednji put korišteno",
-  "consent.subtitle-client-id-metadata-document": "Aplikacija koja se poslužuje s {host} želi pristupiti informacijama povezanima s vašim računom {identifier}."
+  "consent.subtitle-client-id-metadata-document": "Aplikacija koja se poslužuje s {host} želi pristupiti informacijama povezanima s vašim računom {identifier}.",
+  "identities.messages.4000047": "Prihvatite ovo za nastavak.",
+  "identities.messages.4060000": "Ovaj identitet ne može se koristiti za oporavak računa jer njime upravlja organizacija putem SSO-a."
 }

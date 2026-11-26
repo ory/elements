@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "Panaudotas {date}",
   "forms.resend-code.sent": "Kodas išsiųstas",
   "login.last-used-badge": "Naudota paskutinį kartą",
-  "consent.subtitle-client-id-metadata-document": "Iš {host} teikiama programa nori pasiekti informaciją, susietą su jūsų paskyra {identifier}."
+  "consent.subtitle-client-id-metadata-document": "Iš {host} teikiama programa nori pasiekti informaciją, susietą su jūsų paskyra {identifier}.",
+  "identities.messages.4000047": "Norėdami tęsti, sutikite su tuo.",
+  "identities.messages.4060000": "Naudojant šią tapatybę paskyrų atkurti negalima, nes ją administruoja organizacija per SSO."
 }

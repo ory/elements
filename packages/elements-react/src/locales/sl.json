@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "Uporabljeno {date}",
   "forms.resend-code.sent": "Koda je poslana",
   "login.last-used-badge": "Nazadnje uporabljeno",
-  "consent.subtitle-client-id-metadata-document": "Aplikacija, ki se izvaja na {host}, želi dostop do informacij, povezanih z vašim računom {identifier}."
+  "consent.subtitle-client-id-metadata-document": "Aplikacija, ki se izvaja na {host}, želi dostop do informacij, povezanih z vašim računom {identifier}.",
+  "identities.messages.4000047": "Za nadaljevanje to sprejmite.",
+  "identities.messages.4060000": "S to identiteto ni mogoče obnoviti računa, ker ga upravlja organizacija prek SSO."
 }

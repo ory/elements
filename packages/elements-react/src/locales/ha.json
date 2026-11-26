@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "An yi amfani da shi {date}",
   "forms.resend-code.sent": "An aika lambar",
   "login.last-used-badge": "An yi amfani da shi na ƙarshe",
-  "consent.subtitle-client-id-metadata-document": "Wani manhaja da ake bayarwa daga {host} tana son samun bayanan da ke da alaƙa da asusunka {identifier}."
+  "consent.subtitle-client-id-metadata-document": "Wani manhaja da ake bayarwa daga {host} tana son samun bayanan da ke da alaƙa da asusunka {identifier}.",
+  "identities.messages.4000047": "Don Allah ka amince da wannan don ci gaba.",
+  "identities.messages.4060000": "Ba a yarda a yi amfani da wannan shaidar ainihi don dawo da asusun ba, saboda ƙungiyar SSO ce ke kula da ita."
 }

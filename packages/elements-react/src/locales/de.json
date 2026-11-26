@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "Verwendet am {date}",
   "forms.resend-code.sent": "Code gesendet",
   "login.last-used-badge": "Zuletzt verwendet",
-  "consent.subtitle-client-id-metadata-document": "Eine von {host} bereitgestellte Anwendung möchte auf Informationen zugreifen, die mit Ihrem Konto {identifier} verknüpft sind."
+  "consent.subtitle-client-id-metadata-document": "Eine von {host} bereitgestellte Anwendung möchte auf Informationen zugreifen, die mit Ihrem Konto {identifier} verknüpft sind.",
+  "identities.messages.4000047": "Bitte stimmen Sie dem zu, um fortzufahren.",
+  "identities.messages.4060000": "Mit dieser Identität ist die Kontowiederherstellung nicht möglich, da sie von einer SSO-Organisation verwaltet wird."
 }

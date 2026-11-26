@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "{date}ত ব্যৱহৃত",
   "forms.resend-code.sent": "ক'ড প্ৰেৰণ কৰা হৈছে",
   "login.last-used-badge": "শেষবাৰ ব্যৱহৃত",
-  "consent.subtitle-client-id-metadata-document": "{host}ৰ পৰা পৰিবেশিত এটা এপ্লিকেশ্বনে আপোনাৰ একাউণ্ট {identifier}ৰ সৈতে সংযুক্ত তথ্যলৈ প্ৰৱেশ কৰিব বিচাৰে।"
+  "consent.subtitle-client-id-metadata-document": "{host}ৰ পৰা পৰিবেশিত এটা এপ্লিকেশ্বনে আপোনাৰ একাউণ্ট {identifier}ৰ সৈতে সংযুক্ত তথ্যলৈ প্ৰৱেশ কৰিব বিচাৰে।",
+  "identities.messages.4000047": "অব্যাহত ৰাখিবলৈ অনুগ্ৰহ কৰি ইয়াক গ্ৰহণ কৰক।",
+  "identities.messages.4060000": "এই পৰিচয়ৰ জৰিয়তে একাউণ্ট পুনৰুদ্ধাৰ কৰাৰ অনুমতি নাই, কাৰণ ইয়াক এটা SSO সংস্থাৰ জৰিয়তে পৰিচালনা কৰা হয়।"
 }

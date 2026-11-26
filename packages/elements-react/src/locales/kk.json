@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "{date} күні пайдаланылды",
   "forms.resend-code.sent": "Код жіберілді",
   "login.last-used-badge": "Соңғы рет пайдаланылған",
-  "consent.subtitle-client-id-metadata-document": "{host} мекенжайынан ұсынылатын қолданба {identifier} тіркелгіңізбен байланысты ақпаратқа қол жеткізгісі келеді."
+  "consent.subtitle-client-id-metadata-document": "{host} мекенжайынан ұсынылатын қолданба {identifier} тіркелгіңізбен байланысты ақпаратқа қол жеткізгісі келеді.",
+  "identities.messages.4000047": "Жалғастыру үшін мұны қабылдаңыз.",
+  "identities.messages.4060000": "Бұл пайдаланушының аккаунттарды қалпына келтіруіне рұқсат жоқ, себебі оның аккаунты SSO ұйымы арқылы басқарылады."
 }

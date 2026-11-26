@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "استفاده‌شده در {date}",
   "forms.resend-code.sent": "کد ارسال شد",
   "login.last-used-badge": "آخرین بار استفاده‌شده",
-  "consent.subtitle-client-id-metadata-document": "برنامه‌ای که از {host} ارائه می‌شود، می‌خواهد به اطلاعات مرتبط با حساب شما {identifier} دسترسی پیدا کند."
+  "consent.subtitle-client-id-metadata-document": "برنامه‌ای که از {host} ارائه می‌شود، می‌خواهد به اطلاعات مرتبط با حساب شما {identifier} دسترسی پیدا کند.",
+  "identities.messages.4000047": "لطفاً برای ادامه، این مورد را بپذیرید.",
+  "identities.messages.4060000": "بازیابی حساب با این شناسه مجاز نیست، زیرا این حساب توسط سازمانی با سیستم SSO مدیریت می‌شود."
 }

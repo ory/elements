@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "{date} ላይ ጥቅም ላይ ውሏል",
   "forms.resend-code.sent": "ኮድ ተልኳል",
   "login.last-used-badge": "ለመጨረሻ ጊዜ የተጠቀሙበት",
-  "consent.subtitle-client-id-metadata-document": "ከ{host} የሚቀርብ መተግበሪያ ከመለያዎ {identifier} ጋር የተያያዘ መረጃን ማግኘት ይፈልጋል።"
+  "consent.subtitle-client-id-metadata-document": "ከ{host} የሚቀርብ መተግበሪያ ከመለያዎ {identifier} ጋር የተያያዘ መረጃን ማግኘት ይፈልጋል።",
+  "identities.messages.4000047": "ለመቀጠል እባክዎ ይህን ይቀበሉ።",
+  "identities.messages.4060000": "ይህ መለያ በSSO ድርጅት ስለሚተዳደር፣ መለያዎችን መልሶ ለማግኘት መጠቀም አይፈቀድም።"
 }

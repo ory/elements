@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "Использован {date}",
   "forms.resend-code.sent": "Код отправлен",
   "login.last-used-badge": "Использовался в прошлый раз",
-  "consent.subtitle-client-id-metadata-document": "Приложение, размещённое на {host}, хочет получить доступ к информации, связанной с вашей учётной записью {identifier}."
+  "consent.subtitle-client-id-metadata-document": "Приложение, размещённое на {host}, хочет получить доступ к информации, связанной с вашей учётной записью {identifier}.",
+  "identities.messages.4000047": "Чтобы продолжить, примите это.",
+  "identities.messages.4060000": "Эта учётная запись управляется организацией через SSO, поэтому её нельзя восстановить таким способом."
 }

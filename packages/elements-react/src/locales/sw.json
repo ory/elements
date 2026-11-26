@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "Ilitumika {date}",
   "forms.resend-code.sent": "Nambari imetumwa",
   "login.last-used-badge": "Ilitumika mara ya mwisho",
-  "consent.subtitle-client-id-metadata-document": "Programu inayotolewa kutoka {host} inataka kufikia taarifa zinazohusiana na akaunti yako {identifier}."
+  "consent.subtitle-client-id-metadata-document": "Programu inayotolewa kutoka {host} inataka kufikia taarifa zinazohusiana na akaunti yako {identifier}.",
+  "identities.messages.4000047": "Tafadhali kubali hili ili kuendelea.",
+  "identities.messages.4060000": "Utambulisho huu hauwezi kutumika kurejesha akaunti kwa sababu unadhibitiwa na shirika linalotumia SSO."
 }

@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "{date} දින භාවිතා කර ඇත",
   "forms.resend-code.sent": "කේතය යවා ඇත",
   "login.last-used-badge": "අවසන් වරට භාවිතා කළ",
-  "consent.subtitle-client-id-metadata-document": "{host} වෙතින් සපයන යෙදුමක් ඔබේ {identifier} ගිණුමට සම්බන්ධ තොරතුරු වෙත ප්‍රවේශ වීමට අවසර ඉල්ලා සිටී."
+  "consent.subtitle-client-id-metadata-document": "{host} වෙතින් සපයන යෙදුමක් ඔබේ {identifier} ගිණුමට සම්බන්ධ තොරතුරු වෙත ප්‍රවේශ වීමට අවසර ඉල්ලා සිටී.",
+  "identities.messages.4000047": "ඉදිරියට යාමට කරුණාකර මෙය පිළිගන්න.",
+  "identities.messages.4060000": "මෙම අනන්‍යතාව SSO සංවිධානයක් හරහා කළමනාකරණය වන බැවින්, එය භාවිතයෙන් ගිණුම් ප්‍රතිසාධනය කිරීමට අවසර නැත."
 }

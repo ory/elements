@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "Χρησιμοποιήθηκε στις {date}",
   "forms.resend-code.sent": "Ο κωδικός στάλθηκε",
   "login.last-used-badge": "Χρησιμοποιήθηκε τελευταία φορά",
-  "consent.subtitle-client-id-metadata-document": "Μια εφαρμογή που παρέχεται από το {host} θέλει πρόσβαση σε πληροφορίες που σχετίζονται με τον λογαριασμό σας {identifier}."
+  "consent.subtitle-client-id-metadata-document": "Μια εφαρμογή που παρέχεται από το {host} θέλει πρόσβαση σε πληροφορίες που σχετίζονται με τον λογαριασμό σας {identifier}.",
+  "identities.messages.4000047": "Παρακαλούμε αποδεχτείτε το για να συνεχίσετε.",
+  "identities.messages.4060000": "Δεν επιτρέπεται η ανάκτηση λογαριασμών με αυτήν την ταυτότητα, επειδή η διαχείρισή της γίνεται μέσω ενός οργανισμού SSO."
 }

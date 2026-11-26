@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "{date} அன்று பயன்படுத்தப்பட்டது",
   "forms.resend-code.sent": "குறியீடு அனுப்பப்பட்டது",
   "login.last-used-badge": "கடைசியாகப் பயன்படுத்தியது",
-  "consent.subtitle-client-id-metadata-document": "{host} இலிருந்து வழங்கப்படும் ஒரு பயன்பாடு, உங்கள் {identifier} கணக்குடன் தொடர்புடைய தகவல்களை அணுக விரும்புகிறது."
+  "consent.subtitle-client-id-metadata-document": "{host} இலிருந்து வழங்கப்படும் ஒரு பயன்பாடு, உங்கள் {identifier} கணக்குடன் தொடர்புடைய தகவல்களை அணுக விரும்புகிறது.",
+  "identities.messages.4000047": "தொடர, இதை ஏற்றுக்கொள்ளவும்.",
+  "identities.messages.4060000": "இந்த அடையாளம் SSO அமைப்பின் மூலம் நிர்வகிக்கப்படுவதால், இதைப் பயன்படுத்தி கணக்குகளை மீட்டெடுக்க முடியாது."
 }

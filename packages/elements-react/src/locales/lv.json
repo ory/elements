@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "Izmantots {date}",
   "forms.resend-code.sent": "Kods nosūtīts",
   "login.last-used-badge": "Pēdējoreiz izmantots",
-  "consent.subtitle-client-id-metadata-document": "Lietotne, kas tiek nodrošināta no {host}, vēlas piekļūt informācijai, kas saistīta ar jūsu kontu {identifier}."
+  "consent.subtitle-client-id-metadata-document": "Lietotne, kas tiek nodrošināta no {host}, vēlas piekļūt informācijai, kas saistīta ar jūsu kontu {identifier}.",
+  "identities.messages.4000047": "Lai turpinātu, lūdzu, piekrītiet šim.",
+  "identities.messages.4060000": "Šo identitāti nevar izmantot kontu atjaunošanai, jo to pārvalda organizācija, kas izmanto SSO."
 }

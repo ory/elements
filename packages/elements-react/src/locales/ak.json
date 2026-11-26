@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "Wɔde dii dwuma {date}",
   "forms.resend-code.sent": "Wɔasoma koodu no",
   "login.last-used-badge": "Nea wode dii dwuma a etwa to",
-  "consent.subtitle-client-id-metadata-document": "Aplikehyɛn bi a efi {host} pɛ sɛ ɛkɔ nsɛm a ɛfa wo akɔnt {identifier} ho no so."
+  "consent.subtitle-client-id-metadata-document": "Aplikehyɛn bi a efi {host} pɛ sɛ ɛkɔ nsɛm a ɛfa wo akɔnt {identifier} ho no so.",
+  "identities.messages.4000047": "Yɛsrɛ wo, gye eyi tom na woatumi akɔ so.",
+  "identities.messages.4060000": "Wɔmma saa onipa yi kwan sɛ ɔnsan nya akawnt no, efisɛ SSO ahyehyɛde bi na ɛhwɛ so."
 }

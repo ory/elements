@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "Օգտագործվել է {date}",
   "forms.resend-code.sent": "Կոդն ուղարկված է",
   "login.last-used-badge": "Վերջին անգամ օգտագործված",
-  "consent.subtitle-client-id-metadata-document": "{host} հասցեից տրամադրվող հավելվածը ցանկանում է մուտք ստանալ ձեր {identifier} հաշվի հետ կապված տեղեկություններին։"
+  "consent.subtitle-client-id-metadata-document": "{host} հասցեից տրամադրվող հավելվածը ցանկանում է մուտք ստանալ ձեր {identifier} հաշվի հետ կապված տեղեկություններին։",
+  "identities.messages.4000047": "Շարունակելու համար խնդրում ենք ընդունել սա։",
+  "identities.messages.4060000": "Այս ինքնությամբ չի թույլատրվում վերականգնել հաշիվները, քանի որ այն կառավարվում է SSO կազմակերպության միջոցով։"
 }

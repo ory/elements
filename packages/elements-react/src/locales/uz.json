@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "{date} da ishlatilgan",
   "forms.resend-code.sent": "Kod yuborildi",
   "login.last-used-badge": "Oxirgi marta ishlatilgan",
-  "consent.subtitle-client-id-metadata-document": "{host} manzilidan taqdim etilayotgan ilova {identifier} hisobingiz bilan bog‘liq ma’lumotlarga kirishni so‘ramoqda."
+  "consent.subtitle-client-id-metadata-document": "{host} manzilidan taqdim etilayotgan ilova {identifier} hisobingiz bilan bog‘liq ma’lumotlarga kirishni so‘ramoqda.",
+  "identities.messages.4000047": "Davom etish uchun buni qabul qiling.",
+  "identities.messages.4060000": "Bu hisob SSO tashkiloti tomonidan boshqarilgani sababli, undan akkauntlarni tiklash uchun foydalanib bo‘lmaydi."
 }

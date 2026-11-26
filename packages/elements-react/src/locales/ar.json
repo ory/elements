@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "استُخدم في {date}",
   "forms.resend-code.sent": "تم إرسال الرمز",
   "login.last-used-badge": "آخر استخدام",
-  "consent.subtitle-client-id-metadata-document": "يريد تطبيق مستضاف على {host} الوصول إلى المعلومات المرتبطة بحسابك {identifier}."
+  "consent.subtitle-client-id-metadata-document": "يريد تطبيق مستضاف على {host} الوصول إلى المعلومات المرتبطة بحسابك {identifier}.",
+  "identities.messages.4000047": "يرجى الموافقة على هذا للمتابعة.",
+  "identities.messages.4060000": "لا يمكن استخدام هذه الهوية لاسترداد الحسابات لأنها تُدار من خلال مؤسسة تستخدم SSO."
 }

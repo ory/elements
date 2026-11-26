@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "{date} کو استعمال کیا گیا",
   "forms.resend-code.sent": "کوڈ بھیج دیا گیا",
   "login.last-used-badge": "پچھلی بار استعمال کیا گیا",
-  "consent.subtitle-client-id-metadata-document": "{host} سے فراہم کردہ ایک ایپلیکیشن آپ کے اکاؤنٹ {identifier} سے منسلک معلومات تک رسائی چاہتی ہے۔"
+  "consent.subtitle-client-id-metadata-document": "{host} سے فراہم کردہ ایک ایپلیکیشن آپ کے اکاؤنٹ {identifier} سے منسلک معلومات تک رسائی چاہتی ہے۔",
+  "identities.messages.4000047": "جاری رکھنے کے لیے براہ کرم اسے قبول کریں۔",
+  "identities.messages.4060000": "اس شناخت کے ذریعے اکاؤنٹس بحال کرنے کی اجازت نہیں ہے کیونکہ اس کا انتظام ایک SSO تنظیم کے ذریعے کیا جاتا ہے۔"
 }

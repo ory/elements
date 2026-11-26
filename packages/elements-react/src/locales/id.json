@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "Digunakan {date}",
   "forms.resend-code.sent": "Kode terkirim",
   "login.last-used-badge": "Terakhir digunakan",
-  "consent.subtitle-client-id-metadata-document": "Aplikasi yang disajikan dari {host} ingin mengakses informasi yang terkait dengan akun Anda {identifier}."
+  "consent.subtitle-client-id-metadata-document": "Aplikasi yang disajikan dari {host} ingin mengakses informasi yang terkait dengan akun Anda {identifier}.",
+  "identities.messages.4000047": "Harap setujui ini untuk melanjutkan.",
+  "identities.messages.4060000": "Identitas ini tidak dapat digunakan untuk memulihkan akun karena dikelola oleh organisasi SSO."
 }

@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "La isticmaalay {date}",
   "forms.resend-code.sent": "Koodka waa la diray",
   "login.last-used-badge": "Markii ugu dambeysay la isticmaalay",
-  "consent.subtitle-client-id-metadata-document": "Barnaamij laga bixiyo {host} ayaa doonaya inuu helo macluumaadka la xidhiidha koontadaada {identifier}."
+  "consent.subtitle-client-id-metadata-document": "Barnaamij laga bixiyo {host} ayaa doonaya inuu helo macluumaadka la xidhiidha koontadaada {identifier}.",
+  "identities.messages.4000047": "Fadlan aqbal tan si aad u sii waddo.",
+  "identities.messages.4060000": "Aqoonsigan looma oggola in lagu soo ceshado koontooyinka, sababtoo ah waxaa maamusha hay’ad SSO ah."
 }

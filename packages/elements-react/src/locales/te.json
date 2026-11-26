@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "{date} ఉపయోగించబడింది",
   "forms.resend-code.sent": "కోడ్ పంపబడింది",
   "login.last-used-badge": "చివరిసారి ఉపయోగించినది",
-  "consent.subtitle-client-id-metadata-document": "{host} నుండి అందించబడుతున్న ఒక అప్లికేషన్, మీ {identifier} ఖాతాకు సంబంధించిన సమాచారాన్ని యాక్సెస్ చేయాలనుకుంటోంది."
+  "consent.subtitle-client-id-metadata-document": "{host} నుండి అందించబడుతున్న ఒక అప్లికేషన్, మీ {identifier} ఖాతాకు సంబంధించిన సమాచారాన్ని యాక్సెస్ చేయాలనుకుంటోంది.",
+  "identities.messages.4000047": "కొనసాగించడానికి దయచేసి దీన్ని అంగీకరించండి.",
+  "identities.messages.4060000": "ఈ గుర్తింపు SSO సంస్థ ద్వారా నిర్వహించబడుతున్నందున, దీని ద్వారా ఖాతాలను పునరుద్ధరించడానికి అనుమతి లేదు."
 }

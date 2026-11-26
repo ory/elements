@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "Isetyenziswe ngo-{date}",
   "forms.resend-code.sent": "Ikhowudi ithunyelwe",
   "login.last-used-badge": "Igqityelwe ukusetyenziswa",
-  "consent.subtitle-client-id-metadata-document": "Usetyenziso oluvela ku-{host} lufuna ukufikelela kulwazi olunxulumene neakhawunti yakho {identifier}."
+  "consent.subtitle-client-id-metadata-document": "Usetyenziso oluvela ku-{host} lufuna ukufikelela kulwazi olunxulumene neakhawunti yakho {identifier}.",
+  "identities.messages.4000047": "Nceda wamkele oku ukuze uqhubeke.",
+  "identities.messages.4060000": "Esi sazisi asivumelekanga ukubuyisela ii-akhawunti kuba silawulwa ngumbutho we-SSO."
 }

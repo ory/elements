@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "{date} دا ئىشلىتىلگەن",
   "forms.resend-code.sent": "كود ئەۋەتىلدى",
   "login.last-used-badge": "ئالدىنقى قېتىم ئىشلىتىلگەن",
-  "consent.subtitle-client-id-metadata-document": "{host} دىن تەمىنلەنگەن بىر ئەپ ھېسابىڭىز {identifier} غا باغلانغان ئۇچۇرلارغا ئېرىشمەكچى."
+  "consent.subtitle-client-id-metadata-document": "{host} دىن تەمىنلەنگەن بىر ئەپ ھېسابىڭىز {identifier} غا باغلانغان ئۇچۇرلارغا ئېرىشمەكچى.",
+  "identities.messages.4000047": "داۋاملاشتۇرۇش ئۈچۈن بۇنى قوبۇل قىلىڭ.",
+  "identities.messages.4060000": "بۇ كىملىك ئارقىلىق ھېساباتنى ئەسلىگە كەلتۈرۈشكە بولمايدۇ، چۈنكى ئۇ SSO تەشكىلاتى تەرىپىدىن باشقۇرۇلىدۇ."
 }

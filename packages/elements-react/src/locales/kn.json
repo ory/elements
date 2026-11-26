@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "{date} ರಂದು ಬಳಸಲಾಗಿದೆ",
   "forms.resend-code.sent": "ಕೋಡ್ ಕಳುಹಿಸಲಾಗಿದೆ",
   "login.last-used-badge": "ಕೊನೆಯ ಬಾರಿ ಬಳಸಿದ್ದು",
-  "consent.subtitle-client-id-metadata-document": "{host} ನಿಂದ ಒದಗಿಸಲಾದ ಅಪ್ಲಿಕೇಶನ್ ನಿಮ್ಮ ಖಾತೆ {identifier} ಗೆ ಸಂಬಂಧಿಸಿದ ಮಾಹಿತಿಗೆ ಪ್ರವೇಶವನ್ನು ಬಯಸುತ್ತದೆ."
+  "consent.subtitle-client-id-metadata-document": "{host} ನಿಂದ ಒದಗಿಸಲಾದ ಅಪ್ಲಿಕೇಶನ್ ನಿಮ್ಮ ಖಾತೆ {identifier} ಗೆ ಸಂಬಂಧಿಸಿದ ಮಾಹಿತಿಗೆ ಪ್ರವೇಶವನ್ನು ಬಯಸುತ್ತದೆ.",
+  "identities.messages.4000047": "ಮುಂದುವರಿಸಲು ದಯವಿಟ್ಟು ಇದನ್ನು ಒಪ್ಪಿಕೊಳ್ಳಿ.",
+  "identities.messages.4060000": "ಈ ಗುರುತನ್ನು SSO ಸಂಸ್ಥೆಯ ಮೂಲಕ ನಿರ್ವಹಿಸುವುದರಿಂದ, ಇದನ್ನು ಬಳಸಿಕೊಂಡು ಖಾತೆಗಳನ್ನು ಮರುಪಡೆಯಲು ಅನುಮತಿ ಇಲ್ಲ."
 }

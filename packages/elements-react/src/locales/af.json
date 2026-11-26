@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "Gebruik op {date}",
   "forms.resend-code.sent": "Kode gestuur",
   "login.last-used-badge": "Laas gebruik",
-  "consent.subtitle-client-id-metadata-document": "'n Toepassing wat vanaf {host} bedien word, wil toegang verkry tot inligting wat met jou rekening {identifier} geassosieer is."
+  "consent.subtitle-client-id-metadata-document": "'n Toepassing wat vanaf {host} bedien word, wil toegang verkry tot inligting wat met jou rekening {identifier} geassosieer is.",
+  "identities.messages.4000047": "Aanvaar dit asseblief om voort te gaan.",
+  "identities.messages.4060000": "Hierdie identiteit kan nie gebruik word om rekeninge te herstel nie, omdat dit deur 'n SSO-organisasie bestuur word."
 }

@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "{date} ulanyldy",
   "forms.resend-code.sent": "Kod iberildi",
   "login.last-used-badge": "Soňky gezek ulanylan",
-  "consent.subtitle-client-id-metadata-document": "{host} salgysyndan hödürlenýän programma {identifier} hasabyňyz bilen baglanyşykly maglumatlara girmek isleýär."
+  "consent.subtitle-client-id-metadata-document": "{host} salgysyndan hödürlenýän programma {identifier} hasabyňyz bilen baglanyşykly maglumatlara girmek isleýär.",
+  "identities.messages.4000047": "Dowam etmek üçin muny kabul ediň.",
+  "identities.messages.4060000": "Bu şahsyýet arkaly hasaplary dikeltmäge rugsat berilmeýär, sebäbi ol SSO guramasy tarapyndan dolandyrylýar."
 }

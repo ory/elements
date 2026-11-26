@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "{date} रोजी वापरला",
   "forms.resend-code.sent": "कोड पाठवला",
   "login.last-used-badge": "शेवटचा वापर",
-  "consent.subtitle-client-id-metadata-document": "{host} वरून उपलब्ध करून दिलेले एक ॲप्लिकेशन आपल्या {identifier} खात्याशी संबंधित माहितीमध्ये प्रवेश करू इच्छिते."
+  "consent.subtitle-client-id-metadata-document": "{host} वरून उपलब्ध करून दिलेले एक ॲप्लिकेशन आपल्या {identifier} खात्याशी संबंधित माहितीमध्ये प्रवेश करू इच्छिते.",
+  "identities.messages.4000047": "पुढे जाण्यासाठी कृपया हे स्वीकारा.",
+  "identities.messages.4060000": "ही ओळख खाते पुनर्प्राप्तीसाठी वापरता येणार नाही, कारण ती SSO संस्थेद्वारे व्यवस्थापित केली जाते."
 }

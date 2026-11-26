@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "Wykorzystany {date}",
   "forms.resend-code.sent": "Kod został wysłany",
   "login.last-used-badge": "Ostatnio użyto",
-  "consent.subtitle-client-id-metadata-document": "Aplikacja dostępna pod adresem {host} chce uzyskać dostęp do informacji powiązanych z Twoim kontem {identifier}."
+  "consent.subtitle-client-id-metadata-document": "Aplikacja dostępna pod adresem {host} chce uzyskać dostęp do informacji powiązanych z Twoim kontem {identifier}.",
+  "identities.messages.4000047": "Aby kontynuować, zaakceptuj to.",
+  "identities.messages.4060000": "Nie można użyć tej tożsamości do odzyskiwania kont, ponieważ jest zarządzana przez organizację korzystającą z SSO."
 }

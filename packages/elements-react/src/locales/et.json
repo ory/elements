@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "Kasutatud {date}",
   "forms.resend-code.sent": "Kood saadetud",
   "login.last-used-badge": "Viimati kasutatud",
-  "consent.subtitle-client-id-metadata-document": "Aadressil {host} töötav rakendus soovib juurdepääsu teie kontoga {identifier} seotud teabele."
+  "consent.subtitle-client-id-metadata-document": "Aadressil {host} töötav rakendus soovib juurdepääsu teie kontoga {identifier} seotud teabele.",
+  "identities.messages.4000047": "Jätkamiseks palun nõustuge sellega.",
+  "identities.messages.4060000": "Selle identiteediga ei saa kontosid taastada, kuna seda haldab SSO-organisatsioon."
 }

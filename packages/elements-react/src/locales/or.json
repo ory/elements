@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "{date}ରେ ବ୍ୟବହୃତ",
   "forms.resend-code.sent": "କୋଡ ପଠାଯାଇଛି",
   "login.last-used-badge": "ଶେଷଥର ବ୍ୟବହୃତ",
-  "consent.subtitle-client-id-metadata-document": "{host} ରୁ ପ୍ରଦାନ କରାଯାଉଥିବା ଏକ ଆପ୍ଲିକେସନ ଆପଣଙ୍କ ଖାତା {identifier} ସହିତ ସଂପୃକ୍ତ ସୂଚନାକୁ ଆକ୍ସେସ୍ କରିବାକୁ ଚାହୁଁଛି।"
+  "consent.subtitle-client-id-metadata-document": "{host} ରୁ ପ୍ରଦାନ କରାଯାଉଥିବା ଏକ ଆପ୍ଲିକେସନ ଆପଣଙ୍କ ଖାତା {identifier} ସହିତ ସଂପୃକ୍ତ ସୂଚନାକୁ ଆକ୍ସେସ୍ କରିବାକୁ ଚାହୁଁଛି।",
+  "identities.messages.4000047": "ଜାରି ରଖିବା ପାଇଁ ଦୟାକରି ଏହାକୁ ସ୍ୱୀକାର କରନ୍ତୁ।",
+  "identities.messages.4060000": "ଏହି ପରିଚୟ ମାଧ୍ୟମରେ ଆକାଉଣ୍ଟ୍ ପୁନରୁଦ୍ଧାର କରିବାକୁ ଅନୁମତି ନାହିଁ, କାରଣ ଏହା ଏକ SSO ସଂସ୍ଥା ଦ୍ୱାରା ପରିଚାଳିତ।"
 }

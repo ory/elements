@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "Utilizat la {date}",
   "forms.resend-code.sent": "Cod trimis",
   "login.last-used-badge": "Utilizat ultima dată",
-  "consent.subtitle-client-id-metadata-document": "O aplicație găzduită pe {host} dorește să acceseze informații asociate cu contul dumneavoastră {identifier}."
+  "consent.subtitle-client-id-metadata-document": "O aplicație găzduită pe {host} dorește să acceseze informații asociate cu contul dumneavoastră {identifier}.",
+  "identities.messages.4000047": "Vă rugăm să acceptați acest lucru pentru a continua.",
+  "identities.messages.4060000": "Această identitate nu poate fi utilizată pentru recuperarea conturilor, deoarece este gestionată de o organizație SSO."
 }

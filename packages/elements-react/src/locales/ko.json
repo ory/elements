@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "{date}에 사용됨",
   "forms.resend-code.sent": "코드 전송 완료",
   "login.last-used-badge": "최근 사용",
-  "consent.subtitle-client-id-metadata-document": "{host}에서 제공하는 애플리케이션이 귀하의 계정 {identifier}와 관련된 정보에 접근하고자 합니다."
+  "consent.subtitle-client-id-metadata-document": "{host}에서 제공하는 애플리케이션이 귀하의 계정 {identifier}와 관련된 정보에 접근하고자 합니다.",
+  "identities.messages.4000047": "계속하려면 동의해 주세요.",
+  "identities.messages.4060000": "이 계정은 SSO 조직에서 관리하므로 계정 복구에 사용할 수 없습니다."
 }

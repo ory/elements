@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "Utilitzat el {date}",
   "forms.resend-code.sent": "Codi enviat",
   "login.last-used-badge": "Utilitzat per última vegada",
-  "consent.subtitle-client-id-metadata-document": "Una aplicació allotjada a {host} vol accedir a la informació associada al vostre compte {identifier}."
+  "consent.subtitle-client-id-metadata-document": "Una aplicació allotjada a {host} vol accedir a la informació associada al vostre compte {identifier}.",
+  "identities.messages.4000047": "Accepteu-ho per continuar.",
+  "identities.messages.4060000": "Aquesta identitat no pot recuperar comptes perquè està gestionada per una organització amb SSO."
 }

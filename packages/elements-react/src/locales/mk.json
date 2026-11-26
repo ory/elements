@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "Искористен на {date}",
   "forms.resend-code.sent": "Кодот е испратен",
   "login.last-used-badge": "Последно користено",
-  "consent.subtitle-client-id-metadata-document": "Апликација од {host} сака да пристапи до информации поврзани со вашата сметка {identifier}."
+  "consent.subtitle-client-id-metadata-document": "Апликација од {host} сака да пристапи до информации поврзани со вашата сметка {identifier}.",
+  "identities.messages.4000047": "Ве молиме прифатете го ова за да продолжите.",
+  "identities.messages.4060000": "Со овој идентитет не е дозволено враќање на пристапот до кориснички профили бидејќи со него управува организација преку SSO."
 }

@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "ใช้แล้วเมื่อ {date}",
   "forms.resend-code.sent": "ส่งรหัสแล้ว",
   "login.last-used-badge": "ใช้ล่าสุด",
-  "consent.subtitle-client-id-metadata-document": "แอปพลิเคชันที่ให้บริการจาก {host} ต้องการเข้าถึงข้อมูลที่เชื่อมโยงกับบัญชีของคุณ {identifier}"
+  "consent.subtitle-client-id-metadata-document": "แอปพลิเคชันที่ให้บริการจาก {host} ต้องการเข้าถึงข้อมูลที่เชื่อมโยงกับบัญชีของคุณ {identifier}",
+  "identities.messages.4000047": "โปรดยอมรับข้อตกลงนี้เพื่อดำเนินการต่อ",
+  "identities.messages.4060000": "ไม่สามารถใช้ข้อมูลระบุตัวตนนี้เพื่อกู้คืนบัญชีได้ เนื่องจากบัญชีอยู่ภายใต้การจัดการขององค์กรผ่าน SSO"
 }

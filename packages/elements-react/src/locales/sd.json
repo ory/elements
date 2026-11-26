@@ -282,5 +282,7 @@
   "settings.lookup_secret.used-at": "{date} تي استعمال ٿيل",
   "forms.resend-code.sent": "ڪوڊ موڪليو ويو",
   "login.last-used-badge": "آخري ڀيرو استعمال ٿيل",
-  "consent.subtitle-client-id-metadata-document": "{host} تان هلندڙ هڪ ايپليڪيشن توهان جي اڪائونٽ {identifier} سان لاڳاپيل معلومات تائين رسائي چاهي ٿي."
+  "consent.subtitle-client-id-metadata-document": "{host} تان هلندڙ هڪ ايپليڪيشن توهان جي اڪائونٽ {identifier} سان لاڳاپيل معلومات تائين رسائي چاهي ٿي.",
+  "identities.messages.4000047": "مهرباني ڪري جاري رکڻ لاءِ هن کي قبول ڪريو.",
+  "identities.messages.4060000": "هن سڃاڻپ کي اڪائونٽ بحال ڪرڻ جي اجازت ناهي، ڇاڪاڻ ته اهو هڪ SSO تنظيم جي انتظام هيٺ آهي."
 }
