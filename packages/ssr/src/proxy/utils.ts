@@ -121,3 +121,13 @@ export function joinUrlPaths(baseUrl: string, relativeUrl: string): string {
 
   return new URL(relative.toString(), baseUrl).href
 }
+
+/**
+ * Escapes the characters of `value` that have a meaning in a regular
+ * expression.
+ *
+ * @internal
+ */
+export function escapeRegExp(value: string): string {
+  return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
+}

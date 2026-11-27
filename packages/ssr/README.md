@@ -71,6 +71,12 @@ package name as the prefix.
 Ory so the browser talks to the app's origin and Ory's cookies are first-party.
 It returns `null` for every other path, so the framework handles the request.
 
+The proxy rewrites Ory URLs in responses to the app's origin, except OAuth2 and
+OpenID Connect URLs such as `/oauth2/auth`. These keep the Ory origin, because
+the proxy does not serve them and their cookies are set on the Ory origin. After
+a login for an OAuth2 client, the browser therefore continues to your Ory
+project's domain.
+
 ```ts
 import { handleOryProxy } from "@ory/ssr/proxy"
 

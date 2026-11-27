@@ -271,6 +271,71 @@ describe("handleOryProxy", () => {
     expect(response?.status).toBe(302)
   })
 
+  it("keeps an OAuth2 location on the Ory origin", async () => {
+    const location =
+      "https://playground.projects.oryapis.com/oauth2/auth?client_id=c&login_verifier=v"
+    mockFetch({ headers: { location }, status: 303 })
+
+    const response = await handleOryProxy(
+      createLoginRequest("/self-service/login/browser?login_challenge=lc"),
+      createOptions(),
+    )
+
+    expect(response?.headers.get("location")).toBe(location)
+    expect(response?.status).toBe(303)
+  })
+
+  it("keeps the OAuth2 browser redirect on the Ory origin after a login, with every cookie and the signed rewrite", async () => {
+    const redirectBrowserTo =
+      "https://playground.projects.oryapis.com/oauth2/auth?client_id=c&login_verifier=v&redirect_uri=https%3A%2F%2Fclient.example.org%2Fcb&scope=openid+offline_access"
+    const fetch = mockFetch({
+      headers: [
+        ["content-type", "application/json"],
+        ["set-cookie", "ory_session_playground=s1; Path=/; HttpOnly; Secure"],
+        [
+          "set-cookie",
+          "csrf_token_playground=c1; Path=/; Domain=playground.projects.oryapis.com; HttpOnly; Secure",
+        ],
+      ],
+      status: 422,
+      body: stringToReadableStream(
+        JSON.stringify({
+          error: { id: "browser_location_change_required", code: 422 },
+          redirect_browser_to: redirectBrowserTo,
+          return_to:
+            "https://playground.projects.oryapis.com/self-service/settings/browser",
+        }).replace(/&/g, "\\u0026"),
+      ),
+    })
+
+    const response = await handleOryProxy(
+      createLoginRequest(
+        "/self-service/login?flow=f",
+        { origin: "http://localhost" },
+        { method: "POST", body: "{}" },
+      ),
+      {
+        ...createOptions(),
+        projectApiKey: "ory_pat_test",
+        trustedOrigins: ["http://localhost"],
+      },
+    )
+
+    expect(upstreamHeaders(fetch).get("Ory-Base-URL-Rewrite")).toBe(
+      "http://localhost",
+    )
+    expect(response?.status).toBe(422)
+    expect(response?.headers.getSetCookie()).toEqual([
+      "ory_session_playground=s1; Path=/; HttpOnly",
+      "csrf_token_playground=c1; Path=/; HttpOnly",
+    ])
+    const body = JSON.parse((await response?.text()) ?? "")
+    expect(body.redirect_browser_to).toBe(redirectBrowserTo)
+    expect(body.return_to).toBe(
+      "http://localhost/self-service/settings/browser",
+    )
+  })
+
   it("modifies relative location header for redirects", async () => {
     mockFetch({
       headers: { location: "/ui/welcome" },

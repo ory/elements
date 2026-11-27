@@ -4,15 +4,12 @@
 import { get } from "psl"
 
 import { parseOrigin } from "../url"
+import { escapeRegExp } from "./utils"
 
 const docsLink =
   "https://www.ory.com/docs/elements/guides/configuration#trusted-origins"
 
 const patternShape = /^(https?:\/\/)([^/:]+)(:\d+)?\/?$/
-
-function escapeRegExp(value: string): string {
-  return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
-}
 
 function compilePattern(entry: string): RegExp | null {
   const shape = patternShape.exec(entry)

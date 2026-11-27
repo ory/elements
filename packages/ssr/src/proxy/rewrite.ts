@@ -2,11 +2,26 @@
 // SPDX-License-Identifier: Apache-2.0
 
 import type { OryProxyOptions } from "./proxy"
-import { joinUrlPaths } from "./utils"
+import { escapeRegExp, joinUrlPaths } from "./utils"
+
+// The proxy does not serve Ory OAuth2 and OpenID Connect, whose browser cookies
+// live on the Ory origin, so their URLs keep the Ory origin.
+const oryOriginOnlyPaths = [
+  "/oauth2",
+  "/.well-known/openid-configuration",
+  "/.well-known/oauth-authorization-server",
+  "/.well-known/jwks.json",
+  "/userinfo",
+]
+
+// RFC 3986 path segment characters, except the quote and parentheses that also
+// delimit URLs in HTML, JavaScript, and Markdown.
+const pathSegmentChars = "A-Za-z0-9._~!$&*+,;=:@%-"
 
 /**
  * Replaces Ory URLs in `source` with URLs of the app, mapping the Ory Account
- * Experience pages to the pages configured in the project.
+ * Experience pages to the pages configured in the project. OAuth2 and OpenID
+ * Connect URLs, such as `/oauth2/auth`, keep the Ory origin.
  *
  * @param source - The text to rewrite.
  * @param matchBaseUrl - The Ory SDK URL.
@@ -47,8 +62,14 @@ export function rewriteUrls(
       )
     }
   }
-  return source.replaceAll(
-    matchBaseUrl.replace(/\/$/, ""),
-    new URL(selfUrl).toString().replace(/\/$/, ""),
+  const replacement = new URL(selfUrl).toString().replace(/\/$/, "")
+  const originOnly = oryOriginOnlyPaths.map(escapeRegExp).join("|")
+  return source.replace(
+    new RegExp(
+      escapeRegExp(matchBaseUrl.replace(/\/$/, "")) +
+        `(?!(?:${originOnly})(?![${pathSegmentChars}]))`,
+      "g",
+    ),
+    () => replacement,
   )
 }
