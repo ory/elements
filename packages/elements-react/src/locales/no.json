@@ -284,5 +284,8 @@
   "login.last-used-badge": "Sist brukt",
   "consent.subtitle-client-id-metadata-document": "En applikasjon fra {host} ønsker tilgang til informasjon knyttet til kontoen din {identifier}.",
   "identities.messages.4000047": "Vennligst godta dette for å fortsette.",
-  "identities.messages.4060000": "Denne identiteten kan ikke brukes til å gjenopprette kontoer fordi den administreres av en organisasjon med SSO."
+  "identities.messages.4060000": "Denne identiteten kan ikke brukes til å gjenopprette kontoer fordi den administreres av en organisasjon med SSO.",
+  "identities.messages.1050026": "Angi passord",
+  "settings.password.set.description": "Legg til et passord for kontoen din",
+  "settings.password.set.title": "Angi passord"
 }

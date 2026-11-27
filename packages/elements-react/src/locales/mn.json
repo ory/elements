@@ -284,5 +284,8 @@
   "login.last-used-badge": "Сүүлд ашигласан",
   "consent.subtitle-client-id-metadata-document": "{host}-ээс ажиллаж буй аппликейшн таны {identifier} бүртгэлтэй холбоотой мэдээлэлд хандахыг хүсэж байна.",
   "identities.messages.4000047": "Үргэлжлүүлэхийн тулд үүнийг зөвшөөрнө үү.",
-  "identities.messages.4060000": "Энэ хэрэглэгчийн бүртгэлийг SSO байгууллага удирддаг тул үүнийг ашиглан данс сэргээх боломжгүй."
+  "identities.messages.4060000": "Энэ хэрэглэгчийн бүртгэлийг SSO байгууллага удирддаг тул үүнийг ашиглан данс сэргээх боломжгүй.",
+  "identities.messages.1050026": "Нууц үг тохируулах",
+  "settings.password.set.description": "Бүртгэлдээ нууц үг нэмэх",
+  "settings.password.set.title": "Нууц үг тохируулах"
 }

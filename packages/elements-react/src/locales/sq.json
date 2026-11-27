@@ -284,5 +284,8 @@
   "login.last-used-badge": "Përdorur së fundmi",
   "consent.subtitle-client-id-metadata-document": "Një aplikacion i ofruar nga {host} dëshiron të ketë qasje në informacionin e lidhur me llogarinë tuaj {identifier}.",
   "identities.messages.4000047": "Ju lutemi pranojeni këtë për të vazhduar.",
-  "identities.messages.4060000": "Ky identitet nuk lejohet të përdoret për rikuperimin e llogarive, sepse menaxhohet nga një organizatë SSO."
+  "identities.messages.4060000": "Ky identitet nuk lejohet të përdoret për rikuperimin e llogarive, sepse menaxhohet nga një organizatë SSO.",
+  "identities.messages.1050026": "Vendos fjalëkalimin",
+  "settings.password.set.description": "Shtoni një fjalëkalim në llogarinë tuaj",
+  "settings.password.set.title": "Vendos fjalëkalimin"
 }

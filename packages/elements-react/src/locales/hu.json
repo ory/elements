@@ -284,5 +284,8 @@
   "login.last-used-badge": "Legutóbb használt",
   "consent.subtitle-client-id-metadata-document": "A {host} címről kiszolgált alkalmazás hozzá szeretne férni a(z) {identifier} fiókjához tartozó információkhoz.",
   "identities.messages.4000047": "A folytatáshoz kérjük, fogadja el ezt.",
-  "identities.messages.4060000": "Ezzel az azonosítóval nem állíthatók helyre fiókok, mert egy SSO-szervezet kezeli."
+  "identities.messages.4060000": "Ezzel az azonosítóval nem állíthatók helyre fiókok, mert egy SSO-szervezet kezeli.",
+  "identities.messages.1050026": "Jelszó beállítása",
+  "settings.password.set.description": "Adjon meg jelszót a fiókjához",
+  "settings.password.set.title": "Jelszó beállítása"
 }

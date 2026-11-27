@@ -284,5 +284,8 @@
   "login.last-used-badge": "છેલ્લે વપરાયેલ",
   "consent.subtitle-client-id-metadata-document": "{host} પરથી ચાલતી એક એપ્લિકેશન તમારા એકાઉન્ટ {identifier} સાથે સંકળાયેલ માહિતી ઍક્સેસ કરવા માંગે છે.",
   "identities.messages.4000047": "ચાલુ રાખવા માટે કૃપા કરીને આ સ્વીકારો.",
-  "identities.messages.4060000": "આ ઓળખ દ્વારા ખાતાં પુનઃપ્રાપ્ત કરવાની મંજૂરી નથી, કારણ કે તેનું સંચાલન SSO સંસ્થા દ્વારા થાય છે."
+  "identities.messages.4060000": "આ ઓળખ દ્વારા ખાતાં પુનઃપ્રાપ્ત કરવાની મંજૂરી નથી, કારણ કે તેનું સંચાલન SSO સંસ્થા દ્વારા થાય છે.",
+  "identities.messages.1050026": "પાસવર્ડ સેટ કરો",
+  "settings.password.set.description": "તમારા એકાઉન્ટમાં પાસવર્ડ ઉમેરો",
+  "settings.password.set.title": "પાસવર્ડ સેટ કરો"
 }

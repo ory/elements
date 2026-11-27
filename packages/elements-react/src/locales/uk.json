@@ -284,5 +284,8 @@
   "login.last-used-badge": "Використано востаннє",
   "consent.subtitle-client-id-metadata-document": "Застосунок із сайту {host} хоче отримати доступ до інформації, пов’язаної з вашим обліковим записом {identifier}.",
   "identities.messages.4000047": "Щоб продовжити, прийміть це.",
-  "identities.messages.4060000": "Цей обліковий запис не можна відновити, оскільки ним керує організація через SSO."
+  "identities.messages.4060000": "Цей обліковий запис не можна відновити, оскільки ним керує організація через SSO.",
+  "identities.messages.1050026": "Установити пароль",
+  "settings.password.set.description": "Додайте пароль до свого облікового запису",
+  "settings.password.set.title": "Установити пароль"
 }

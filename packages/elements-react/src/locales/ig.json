@@ -284,5 +284,8 @@
   "login.last-used-badge": "Nke e jiri ikpeazụ",
   "consent.subtitle-client-id-metadata-document": "Ngwa sitere na {host} chọrọ ịnweta ozi ejikọtara na akaụntụ gị {identifier}.",
   "identities.messages.4000047": "Biko nabata nke a ka ị gaa n'ihu.",
-  "identities.messages.4060000": "A naghị ekwe ka e jiri njirimara a weghachite akaụntụ n'ihi na otu SSO na-elekọta ya."
+  "identities.messages.4060000": "A naghị ekwe ka e jiri njirimara a weghachite akaụntụ n'ihi na otu SSO na-elekọta ya.",
+  "identities.messages.1050026": "Tọọ okwuntughe",
+  "settings.password.set.description": "Tinye okwuntughe na akaụntụ gị",
+  "settings.password.set.title": "Tọọ Okwuntughe"
 }

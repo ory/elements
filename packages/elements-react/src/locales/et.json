@@ -284,5 +284,8 @@
   "login.last-used-badge": "Viimati kasutatud",
   "consent.subtitle-client-id-metadata-document": "Aadressil {host} töötav rakendus soovib juurdepääsu teie kontoga {identifier} seotud teabele.",
   "identities.messages.4000047": "Jätkamiseks palun nõustuge sellega.",
-  "identities.messages.4060000": "Selle identiteediga ei saa kontosid taastada, kuna seda haldab SSO-organisatsioon."
+  "identities.messages.4060000": "Selle identiteediga ei saa kontosid taastada, kuna seda haldab SSO-organisatsioon.",
+  "identities.messages.1050026": "Määra parool",
+  "settings.password.set.description": "Lisage oma kontole parool",
+  "settings.password.set.title": "Määra parool"
 }

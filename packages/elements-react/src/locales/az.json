@@ -284,5 +284,8 @@
   "login.last-used-badge": "Sonuncu dəfə istifadə edilib",
   "consent.subtitle-client-id-metadata-document": "{host} ünvanından təqdim olunan tətbiq {identifier} hesabınızla əlaqəli məlumatlara giriş istəyir.",
   "identities.messages.4000047": "Davam etmək üçün bunu qəbul edin.",
-  "identities.messages.4060000": "Bu hesab SSO təşkilatı tərəfindən idarə olunduğu üçün onun bərpasına icazə verilmir."
+  "identities.messages.4060000": "Bu hesab SSO təşkilatı tərəfindən idarə olunduğu üçün onun bərpasına icazə verilmir.",
+  "identities.messages.1050026": "Şifrə təyin edin",
+  "settings.password.set.description": "Hesabınıza şifrə əlavə edin",
+  "settings.password.set.title": "Şifrə təyin edin"
 }

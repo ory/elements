@@ -284,5 +284,8 @@
   "login.last-used-badge": "Laatst gebruikt",
   "consent.subtitle-client-id-metadata-document": "Een applicatie van {host} wil toegang tot informatie die aan uw account {identifier} is gekoppeld.",
   "identities.messages.4000047": "Accepteer dit om door te gaan.",
-  "identities.messages.4060000": "U kunt met deze identiteit geen accounts herstellen, omdat deze wordt beheerd door een organisatie die SSO gebruikt."
+  "identities.messages.4060000": "U kunt met deze identiteit geen accounts herstellen, omdat deze wordt beheerd door een organisatie die SSO gebruikt.",
+  "identities.messages.1050026": "Wachtwoord instellen",
+  "settings.password.set.description": "Voeg een wachtwoord toe aan uw account",
+  "settings.password.set.title": "Wachtwoord instellen"
 }

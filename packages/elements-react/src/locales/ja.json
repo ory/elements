@@ -284,5 +284,8 @@
   "login.last-used-badge": "前回使用",
   "consent.subtitle-client-id-metadata-document": "{host}から提供されているアプリケーションが、あなたのアカウント{identifier}に関連する情報へのアクセスを要求しています。",
   "identities.messages.4000047": "続行するには、これに同意してください。",
-  "identities.messages.4060000": "このアカウントはSSOを利用する組織によって管理されているため、この方法でアカウントを復旧することはできません。"
+  "identities.messages.4060000": "このアカウントはSSOを利用する組織によって管理されているため、この方法でアカウントを復旧することはできません。",
+  "identities.messages.1050026": "パスワードを設定",
+  "settings.password.set.description": "アカウントにパスワードを設定",
+  "settings.password.set.title": "パスワードを設定"
 }

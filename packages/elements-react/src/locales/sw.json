@@ -284,5 +284,8 @@
   "login.last-used-badge": "Ilitumika mara ya mwisho",
   "consent.subtitle-client-id-metadata-document": "Programu inayotolewa kutoka {host} inataka kufikia taarifa zinazohusiana na akaunti yako {identifier}.",
   "identities.messages.4000047": "Tafadhali kubali hili ili kuendelea.",
-  "identities.messages.4060000": "Utambulisho huu hauwezi kutumika kurejesha akaunti kwa sababu unadhibitiwa na shirika linalotumia SSO."
+  "identities.messages.4060000": "Utambulisho huu hauwezi kutumika kurejesha akaunti kwa sababu unadhibitiwa na shirika linalotumia SSO.",
+  "identities.messages.1050026": "Weka nenosiri",
+  "settings.password.set.description": "Ongeza nenosiri kwenye akaunti yako",
+  "settings.password.set.title": "Weka Nenosiri"
 }

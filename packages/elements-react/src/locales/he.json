@@ -284,5 +284,8 @@
   "login.last-used-badge": "בשימוש לאחרונה",
   "consent.subtitle-client-id-metadata-document": "אפליקציה המוגשת מ־{host} רוצה לגשת למידע המשויך לחשבונך {identifier}.",
   "identities.messages.4000047": "נא לאשר זאת כדי להמשיך.",
-  "identities.messages.4060000": "לא ניתן להשתמש בזהות זו לשחזור חשבונות, מכיוון שהיא מנוהלת על ידי ארגון המשתמש ב-SSO."
+  "identities.messages.4060000": "לא ניתן להשתמש בזהות זו לשחזור חשבונות, מכיוון שהיא מנוהלת על ידי ארגון המשתמש ב-SSO.",
+  "identities.messages.1050026": "הגדרת סיסמה",
+  "settings.password.set.description": "הוסף סיסמה לחשבונך",
+  "settings.password.set.title": "הגדרת סיסמה"
 }

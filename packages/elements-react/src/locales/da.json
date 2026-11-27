@@ -284,5 +284,8 @@
   "login.last-used-badge": "Sidst brugt",
   "consent.subtitle-client-id-metadata-document": "En applikation fra {host} ønsker adgang til oplysninger, der er knyttet til din konto {identifier}.",
   "identities.messages.4000047": "Acceptér venligst dette for at fortsætte.",
-  "identities.messages.4060000": "Denne identitet kan ikke bruges til at gendanne konti, fordi den administreres via en SSO-organisation."
+  "identities.messages.4060000": "Denne identitet kan ikke bruges til at gendanne konti, fordi den administreres via en SSO-organisation.",
+  "identities.messages.1050026": "Angiv adgangskode",
+  "settings.password.set.description": "Tilføj en adgangskode til din konto",
+  "settings.password.set.title": "Angiv adgangskode"
 }

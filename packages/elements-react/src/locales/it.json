@@ -284,5 +284,8 @@
   "login.last-used-badge": "Usato l'ultima volta",
   "consent.subtitle-client-id-metadata-document": "Un'applicazione ospitata su {host} vuole accedere alle informazioni associate al tuo account {identifier}.",
   "identities.messages.4000047": "Accetta per continuare.",
-  "identities.messages.4060000": "Questa identità non può essere utilizzata per recuperare account perché è gestita tramite un'organizzazione SSO."
+  "identities.messages.4060000": "Questa identità non può essere utilizzata per recuperare account perché è gestita tramite un'organizzazione SSO.",
+  "identities.messages.1050026": "Imposta password",
+  "settings.password.set.description": "Aggiungi una password al tuo account",
+  "settings.password.set.title": "Imposta password"
 }

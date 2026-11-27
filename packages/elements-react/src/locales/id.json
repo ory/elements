@@ -284,5 +284,8 @@
   "login.last-used-badge": "Terakhir digunakan",
   "consent.subtitle-client-id-metadata-document": "Aplikasi yang disajikan dari {host} ingin mengakses informasi yang terkait dengan akun Anda {identifier}.",
   "identities.messages.4000047": "Harap setujui ini untuk melanjutkan.",
-  "identities.messages.4060000": "Identitas ini tidak dapat digunakan untuk memulihkan akun karena dikelola oleh organisasi SSO."
+  "identities.messages.4060000": "Identitas ini tidak dapat digunakan untuk memulihkan akun karena dikelola oleh organisasi SSO.",
+  "identities.messages.1050026": "Atur kata sandi",
+  "settings.password.set.description": "Tambahkan kata sandi ke akun Anda",
+  "settings.password.set.title": "Atur Kata Sandi"
 }

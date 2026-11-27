@@ -284,5 +284,8 @@
   "login.last-used-badge": "Son kullanılan",
   "consent.subtitle-client-id-metadata-document": "{host} üzerinden sunulan bir uygulama, {identifier} hesabınızla ilişkili bilgilere erişmek istiyor.",
   "identities.messages.4000047": "Devam etmek için lütfen bunu kabul edin.",
-  "identities.messages.4060000": "Bu kimlik, bir SSO kuruluşu tarafından yönetildiği için hesap kurtarma işlemlerinde kullanılamaz."
+  "identities.messages.4060000": "Bu kimlik, bir SSO kuruluşu tarafından yönetildiği için hesap kurtarma işlemlerinde kullanılamaz.",
+  "identities.messages.1050026": "Şifre belirle",
+  "settings.password.set.description": "Hesabınıza şifre ekleyin",
+  "settings.password.set.title": "Şifre Belirle"
 }

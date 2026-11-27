@@ -284,5 +284,8 @@
   "login.last-used-badge": "Tí a lò kẹ́yìn",
   "consent.subtitle-client-id-metadata-document": "Ohun èlò kan tí a pèsè láti {host} fẹ́ wọlé sí ìwífún tí ó ní í ṣe pẹ̀lú àkọ́ọ̀lẹ̀ rẹ {identifier}.",
   "identities.messages.4000047": "Jọ̀wọ́ gba èyí láti tẹ̀síwájú.",
-  "identities.messages.4060000": "A kò gba ìdánimọ̀ yìí láyè láti mú àwọn àkọ́ọ́ntì padà bọ̀ sípò nítorí pé àjọ SSO kan ni ń ṣàkóso rẹ̀."
+  "identities.messages.4060000": "A kò gba ìdánimọ̀ yìí láyè láti mú àwọn àkọ́ọ́ntì padà bọ̀ sípò nítorí pé àjọ SSO kan ni ń ṣàkóso rẹ̀.",
+  "identities.messages.1050026": "Ṣètò ọ̀rọ̀ aṣínà",
+  "settings.password.set.description": "Fi ọ̀rọ̀ aṣínà kún àkọ́ọ̀lẹ̀ rẹ",
+  "settings.password.set.title": "Ṣètò Ọ̀rọ̀ Aṣínà"
 }

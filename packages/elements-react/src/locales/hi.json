@@ -284,5 +284,8 @@
   "login.last-used-badge": "पिछली बार इस्तेमाल किया गया",
   "consent.subtitle-client-id-metadata-document": "{host} से संचालित एक एप्लिकेशन आपके खाते {identifier} से जुड़ी जानकारी एक्सेस करना चाहता है।",
   "identities.messages.4000047": "जारी रखने के लिए कृपया इसे स्वीकार करें।",
-  "identities.messages.4060000": "इस पहचान का उपयोग करके खाता रिकवर नहीं किया जा सकता, क्योंकि इसे SSO संगठन के माध्यम से प्रबंधित किया जाता है।"
+  "identities.messages.4060000": "इस पहचान का उपयोग करके खाता रिकवर नहीं किया जा सकता, क्योंकि इसे SSO संगठन के माध्यम से प्रबंधित किया जाता है।",
+  "identities.messages.1050026": "पासवर्ड सेट करें",
+  "settings.password.set.description": "अपने खाते में एक पासवर्ड जोड़ें",
+  "settings.password.set.title": "पासवर्ड सेट करें"
 }

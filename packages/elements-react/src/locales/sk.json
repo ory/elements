@@ -284,5 +284,8 @@
   "login.last-used-badge": "Naposledy použité",
   "consent.subtitle-client-id-metadata-document": "Aplikácia poskytovaná z adresy {host} chce získať prístup k informáciám priradeným k vášmu účtu {identifier}.",
   "identities.messages.4000047": "Ak chcete pokračovať, prijmite to.",
-  "identities.messages.4060000": "Pomocou tejto identity nie je možné obnoviť účty, pretože ju spravuje organizácia prostredníctvom SSO."
+  "identities.messages.4060000": "Pomocou tejto identity nie je možné obnoviť účty, pretože ju spravuje organizácia prostredníctvom SSO.",
+  "identities.messages.1050026": "Nastaviť heslo",
+  "settings.password.set.description": "Pridať heslo k účtu",
+  "settings.password.set.title": "Nastaviť heslo"
 }

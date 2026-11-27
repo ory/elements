@@ -284,5 +284,8 @@
   "login.last-used-badge": "ئالدىنقى قېتىم ئىشلىتىلگەن",
   "consent.subtitle-client-id-metadata-document": "{host} دىن تەمىنلەنگەن بىر ئەپ ھېسابىڭىز {identifier} غا باغلانغان ئۇچۇرلارغا ئېرىشمەكچى.",
   "identities.messages.4000047": "داۋاملاشتۇرۇش ئۈچۈن بۇنى قوبۇل قىلىڭ.",
-  "identities.messages.4060000": "بۇ كىملىك ئارقىلىق ھېساباتنى ئەسلىگە كەلتۈرۈشكە بولمايدۇ، چۈنكى ئۇ SSO تەشكىلاتى تەرىپىدىن باشقۇرۇلىدۇ."
+  "identities.messages.4060000": "بۇ كىملىك ئارقىلىق ھېساباتنى ئەسلىگە كەلتۈرۈشكە بولمايدۇ، چۈنكى ئۇ SSO تەشكىلاتى تەرىپىدىن باشقۇرۇلىدۇ.",
+  "identities.messages.1050026": "پارول بەلگىلەش",
+  "settings.password.set.description": "ھېساباتىڭىزغا پارول قوشۇڭ",
+  "settings.password.set.title": "پارول بەلگىلەش"
 }

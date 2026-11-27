@@ -284,5 +284,8 @@
   "login.last-used-badge": "Viimeksi käytetty",
   "consent.subtitle-client-id-metadata-document": "Osoitteesta {host} tarjottava sovellus haluaa käyttää tiliisi {identifier} liittyviä tietoja.",
   "identities.messages.4000047": "Hyväksy tämä jatkaaksesi.",
-  "identities.messages.4060000": "Tällä tunnuksella ei voi palauttaa tilejä, koska sitä hallinnoidaan SSO-organisaation kautta."
+  "identities.messages.4060000": "Tällä tunnuksella ei voi palauttaa tilejä, koska sitä hallinnoidaan SSO-organisaation kautta.",
+  "identities.messages.1050026": "Aseta salasana",
+  "settings.password.set.description": "Lisää tilillesi salasana",
+  "settings.password.set.title": "Aseta salasana"
 }

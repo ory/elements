@@ -284,5 +284,8 @@
   "login.last-used-badge": "上次使用",
   "consent.subtitle-client-id-metadata-document": "来自 {host} 的应用程序希望访问与您的账户 {identifier} 关联的信息。",
   "identities.messages.4000047": "请接受此项以继续。",
-  "identities.messages.4060000": "此身份由使用 SSO 的组织管理，因此无法用于恢复账户。"
+  "identities.messages.4060000": "此身份由使用 SSO 的组织管理，因此无法用于恢复账户。",
+  "identities.messages.1050026": "设置密码",
+  "settings.password.set.description": "为您的账户设置密码",
+  "settings.password.set.title": "设置密码"
 }

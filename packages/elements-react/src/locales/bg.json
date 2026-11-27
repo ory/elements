@@ -284,5 +284,8 @@
   "login.last-used-badge": "Последно използвано",
   "consent.subtitle-client-id-metadata-document": "Приложение, предоставено от {host}, иска достъп до информация, свързана с вашия акаунт {identifier}.",
   "identities.messages.4000047": "Моля, приемете това, за да продължите.",
-  "identities.messages.4060000": "С този профил не може да се възстановяват акаунти, тъй като той се управлява от организация чрез SSO."
+  "identities.messages.4060000": "С този профил не може да се възстановяват акаунти, тъй като той се управлява от организация чрез SSO.",
+  "identities.messages.1050026": "Задаване на парола",
+  "settings.password.set.description": "Добавете парола към акаунта си",
+  "settings.password.set.title": "Задаване на парола"
 }

@@ -284,5 +284,8 @@
   "login.last-used-badge": "Kɛlen baara la laban na",
   "consent.subtitle-client-id-metadata-document": "Porogaramu dɔ min bɛ bɔ {host} la, o b'a fɛ ka kunnafoniw sɔrɔ minnu bɛ jɛɲɔgɔnya kɛ ni i ka jatebɔsɛbɛn {identifier} ye.",
   "identities.messages.4000047": "I ka nin sɔn walasa ka taa fɛ.",
-  "identities.messages.4060000": "Nin jɔyɔrɔ in tɛ se ka jatew segin, bawo a bɛ ɲɛnabɔ SSO tɔn dɔ fɛ."
+  "identities.messages.4060000": "Nin jɔyɔrɔ in tɛ se ka jatew segin, bawo a bɛ ɲɛnabɔ SSO tɔn dɔ fɛ.",
+  "identities.messages.1050026": "Daɲɛgafe sigi",
+  "settings.password.set.description": "Daɲɛgafe dɔ fara i ka jatebɔsɛbɛn kan",
+  "settings.password.set.title": "Daɲɛgafe sigi"
 }

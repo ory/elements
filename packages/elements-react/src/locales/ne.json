@@ -284,5 +284,8 @@
   "login.last-used-badge": "पछिल्लो पटक प्रयोग गरिएको",
   "consent.subtitle-client-id-metadata-document": "{host} बाट सञ्चालित एप्लिकेसनले तपाईंको खाता {identifier} सँग सम्बन्धित जानकारीमा पहुँच चाहन्छ।",
   "identities.messages.4000047": "जारी राख्न कृपया यसलाई स्वीकार गर्नुहोस्।",
-  "identities.messages.4060000": "यो पहिचान SSO संस्थामार्फत व्यवस्थापन गरिने भएकाले यसबाट खाता पुनःप्राप्ति गर्न अनुमति छैन।"
+  "identities.messages.4060000": "यो पहिचान SSO संस्थामार्फत व्यवस्थापन गरिने भएकाले यसबाट खाता पुनःप्राप्ति गर्न अनुमति छैन।",
+  "identities.messages.1050026": "पासवर्ड सेट गर्नुहोस्",
+  "settings.password.set.description": "आफ्नो खातामा पासवर्ड थप्नुहोस्",
+  "settings.password.set.title": "पासवर्ड सेट गर्नुहोस्"
 }

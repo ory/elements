@@ -284,5 +284,8 @@
   "login.last-used-badge": "Terakhir digunakan",
   "consent.subtitle-client-id-metadata-document": "Aplikasi yang disediakan dari {host} ingin mengakses maklumat yang dikaitkan dengan akaun {identifier} anda.",
   "identities.messages.4000047": "Sila terima ini untuk meneruskan.",
-  "identities.messages.4060000": "Identiti ini tidak dibenarkan untuk memulihkan akaun kerana ia diurus melalui organisasi SSO."
+  "identities.messages.4060000": "Identiti ini tidak dibenarkan untuk memulihkan akaun kerana ia diurus melalui organisasi SSO.",
+  "identities.messages.1050026": "Tetapkan kata laluan",
+  "settings.password.set.description": "Tambahkan kata laluan pada akaun anda",
+  "settings.password.set.title": "Tetapkan Kata Laluan"
 }

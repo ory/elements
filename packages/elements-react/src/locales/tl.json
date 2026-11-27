@@ -284,5 +284,8 @@
   "login.last-used-badge": "Huling ginamit",
   "consent.subtitle-client-id-metadata-document": "Nais ng isang application mula sa {host} na i-access ang impormasyong nauugnay sa iyong account {identifier}.",
   "identities.messages.4000047": "Mangyaring tanggapin ito upang magpatuloy.",
-  "identities.messages.4060000": "Hindi pinapayagang gamitin ang pagkakakilanlang ito upang mabawi ang mga account dahil pinamamahalaan ito ng isang organisasyong gumagamit ng SSO."
+  "identities.messages.4060000": "Hindi pinapayagang gamitin ang pagkakakilanlang ito upang mabawi ang mga account dahil pinamamahalaan ito ng isang organisasyong gumagamit ng SSO.",
+  "identities.messages.1050026": "Magtakda ng password",
+  "settings.password.set.description": "Magdagdag ng password sa iyong account",
+  "settings.password.set.title": "Magtakda ng Password"
 }

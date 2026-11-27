@@ -284,5 +284,8 @@
   "login.last-used-badge": "Användes senast",
   "consent.subtitle-client-id-metadata-document": "En applikation från {host} vill få tillgång till information kopplad till ditt konto {identifier}.",
   "identities.messages.4000047": "Godkänn detta för att fortsätta.",
-  "identities.messages.4060000": "Det går inte att återställa konton med den här identiteten eftersom den hanteras av en organisation via SSO."
+  "identities.messages.4060000": "Det går inte att återställa konton med den här identiteten eftersom den hanteras av en organisation via SSO.",
+  "identities.messages.1050026": "Ange lösenord",
+  "settings.password.set.description": "Lägg till ett lösenord till ditt konto",
+  "settings.password.set.title": "Ange lösenord"
 }

@@ -284,5 +284,8 @@
   "login.last-used-badge": "ለመጨረሻ ጊዜ የተጠቀሙበት",
   "consent.subtitle-client-id-metadata-document": "ከ{host} የሚቀርብ መተግበሪያ ከመለያዎ {identifier} ጋር የተያያዘ መረጃን ማግኘት ይፈልጋል።",
   "identities.messages.4000047": "ለመቀጠል እባክዎ ይህን ይቀበሉ።",
-  "identities.messages.4060000": "ይህ መለያ በSSO ድርጅት ስለሚተዳደር፣ መለያዎችን መልሶ ለማግኘት መጠቀም አይፈቀድም።"
+  "identities.messages.4060000": "ይህ መለያ በSSO ድርጅት ስለሚተዳደር፣ መለያዎችን መልሶ ለማግኘት መጠቀም አይፈቀድም።",
+  "identities.messages.1050026": "የይለፍ ቃል ያዘጋጁ",
+  "settings.password.set.description": "ወደ መለያዎ የይለፍ ቃል ያክሉ",
+  "settings.password.set.title": "የይለፍ ቃል ያዘጋጁ"
 }

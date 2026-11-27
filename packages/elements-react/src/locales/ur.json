@@ -284,5 +284,8 @@
   "login.last-used-badge": "پچھلی بار استعمال کیا گیا",
   "consent.subtitle-client-id-metadata-document": "{host} سے فراہم کردہ ایک ایپلیکیشن آپ کے اکاؤنٹ {identifier} سے منسلک معلومات تک رسائی چاہتی ہے۔",
   "identities.messages.4000047": "جاری رکھنے کے لیے براہ کرم اسے قبول کریں۔",
-  "identities.messages.4060000": "اس شناخت کے ذریعے اکاؤنٹس بحال کرنے کی اجازت نہیں ہے کیونکہ اس کا انتظام ایک SSO تنظیم کے ذریعے کیا جاتا ہے۔"
+  "identities.messages.4060000": "اس شناخت کے ذریعے اکاؤنٹس بحال کرنے کی اجازت نہیں ہے کیونکہ اس کا انتظام ایک SSO تنظیم کے ذریعے کیا جاتا ہے۔",
+  "identities.messages.1050026": "پاس ورڈ مقرر کریں",
+  "settings.password.set.description": "اپنے اکاؤنٹ کے لیے پاس ورڈ شامل کریں",
+  "settings.password.set.title": "پاس ورڈ مقرر کریں"
 }

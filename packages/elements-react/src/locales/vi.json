@@ -284,5 +284,8 @@
   "login.last-used-badge": "Dùng lần trước",
   "consent.subtitle-client-id-metadata-document": "Một ứng dụng từ {host} muốn truy cập thông tin liên quan đến tài khoản {identifier} của bạn.",
   "identities.messages.4000047": "Vui lòng chấp nhận điều này để tiếp tục.",
-  "identities.messages.4060000": "Không thể dùng danh tính này để khôi phục tài khoản vì danh tính này do một tổ chức SSO quản lý."
+  "identities.messages.4060000": "Không thể dùng danh tính này để khôi phục tài khoản vì danh tính này do một tổ chức SSO quản lý.",
+  "identities.messages.1050026": "Đặt mật khẩu",
+  "settings.password.set.description": "Thêm mật khẩu cho tài khoản của bạn",
+  "settings.password.set.title": "Đặt mật khẩu"
 }

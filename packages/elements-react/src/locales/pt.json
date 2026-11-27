@@ -284,5 +284,8 @@
   "login.last-used-badge": "Usado pela última vez",
   "consent.subtitle-client-id-metadata-document": "Uma aplicação disponibilizada por {host} pretende aceder às informações associadas à sua conta {identifier}.",
   "identities.messages.4000047": "Aceite isto para continuar.",
-  "identities.messages.4060000": "Esta identidade não pode ser utilizada para recuperar contas porque é gerida por uma organização com SSO."
+  "identities.messages.4060000": "Esta identidade não pode ser utilizada para recuperar contas porque é gerida por uma organização com SSO.",
+  "identities.messages.1050026": "Definir palavra-passe",
+  "settings.password.set.description": "Adicione uma palavra-passe à sua conta.",
+  "settings.password.set.title": "Definir palavra-passe"
 }

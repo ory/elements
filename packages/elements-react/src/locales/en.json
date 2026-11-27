@@ -287,5 +287,8 @@
   "login.last-used-badge": "Last used",
   "consent.subtitle-client-id-metadata-document": "An application served from {host} wants to access information associated with your account {identifier}.",
   "identities.messages.4000047": "Please accept this to continue.",
-  "identities.messages.4060000": "This identity is not allowed to recover accounts because it is managed through an SSO organization."
+  "identities.messages.4060000": "This identity is not allowed to recover accounts because it is managed through an SSO organization.",
+  "identities.messages.1050026": "Set password",
+  "settings.password.set.description": "Add a password to your account",
+  "settings.password.set.title": "Set Password"
 }

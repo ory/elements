@@ -284,5 +284,8 @@
   "login.last-used-badge": "ბოლოს გამოყენებული",
   "consent.subtitle-client-id-metadata-document": "{host}-დან მოწოდებულ აპლიკაციას სურს წვდომა თქვენს ანგარიშთან {identifier} დაკავშირებულ ინფორმაციაზე.",
   "identities.messages.4000047": "გასაგრძელებლად, გთხოვთ, დაეთანხმოთ ამას.",
-  "identities.messages.4060000": "ამ იდენტობით ანგარიშების აღდგენა დაუშვებელია, რადგან ის SSO ორგანიზაციის მეშვეობით იმართება."
+  "identities.messages.4060000": "ამ იდენტობით ანგარიშების აღდგენა დაუშვებელია, რადგან ის SSO ორგანიზაციის მეშვეობით იმართება.",
+  "identities.messages.1050026": "პაროლის დაყენება",
+  "settings.password.set.description": "დაამატეთ პაროლი თქვენს ანგარიშს",
+  "settings.password.set.title": "პაროლის დაყენება"
 }
