@@ -71,6 +71,17 @@ export default defineConfig([
     },
   },
   {
+    entry: { "theme/default/tailwind/defaults": "tailwind/defaults.ts" },
+    clean: false,
+    cjsDefault: false,
+    format: ["esm", "cjs"],
+    platform: "neutral",
+    target: "es2019",
+    fixedExtension: false,
+    sourcemap: true,
+    dts: { sourcemap: false },
+  },
+  {
     entry: { "theme/default/index": "src/theme/default/global.css" },
     root: "src",
     clean: false,

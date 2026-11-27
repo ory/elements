@@ -23,9 +23,14 @@
     },
     "./theme/styles.css": "./dist/theme/default/index.css",
     "./theme/tailwind": {
-      "types": "./dist/theme/default/tailwind/defaults.d.ts",
-      "import": "./dist/theme/default/tailwind/defaults.mjs",
-      "require": "./dist/theme/default/tailwind/defaults.js"
+      "import": {
+        "types": "./dist/theme/default/tailwind/defaults.d.mts",
+        "default": "./dist/theme/default/tailwind/defaults.mjs"
+      },
+      "require": {
+        "types": "./dist/theme/default/tailwind/defaults.d.ts",
+        "default": "./dist/theme/default/tailwind/defaults.js"
+      }
     }
   },
   "typesVersions": {
