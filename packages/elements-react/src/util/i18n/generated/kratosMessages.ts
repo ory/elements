@@ -289,6 +289,11 @@ export const kratosMessages = defineMessages({
     defaultMessage: `You have {remaining_codes} of {total_codes} backup recovery codes left.`,
     description: "Informational UI text. Shown during the settings flow.",
   },
+  1050026: {
+    id: "identities.messages.1050026",
+    defaultMessage: `Set password`,
+    description: "Informational UI text. Shown during the settings flow.",
+  },
   1060001: {
     id: "identities.messages.1060001",
     defaultMessage: `You successfully recovered your account. Please change your password or set up an alternative login method (e.g. social sign in) within the next {privileged_session_expires_at_unix_until_minutes} minutes.`,

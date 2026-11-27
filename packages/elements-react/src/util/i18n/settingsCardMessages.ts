@@ -1,8 +1,9 @@
 // Copyright © 2026 Ory Corp
 // SPDX-License-Identifier: Apache-2.0
 
-import { UiNodeGroupEnum } from "@ory/client-fetch"
+import { UiNode, UiNodeGroupEnum } from "@ory/client-fetch"
 import { defineMessages } from "react-intl"
+import { setPasswordLabelId } from "../nodes"
 
 export const settingsCardTitles = defineMessages<string>({
   [UiNodeGroupEnum.Totp]: {
@@ -82,6 +83,38 @@ export const settingsCardDescriptions = defineMessages<string>({
     defaultMessage: "Manage your trusted devices settings",
   },
 })
+
+const setPasswordCard = defineMessages({
+  title: {
+    id: "settings.password.set.title",
+    defaultMessage: "Set Password",
+  },
+  description: {
+    id: "settings.password.set.description",
+    defaultMessage: "Add a password to your account",
+  },
+})
+
+/**
+ * Returns the title and description of a settings section. The password
+ * section offers to set a password when the identity has none.
+ *
+ * @param group - The node group of the section.
+ * @param nodes - The nodes of the section.
+ * @returns The title and description messages.
+ */
+export function settingsCardMessages(group: UiNodeGroupEnum, nodes: UiNode[]) {
+  if (
+    group === UiNodeGroupEnum.Password &&
+    nodes.some((node) => node.meta.label?.id === setPasswordLabelId)
+  ) {
+    return setPasswordCard
+  }
+  return {
+    title: settingsCardTitleMessage(group),
+    description: settingsCardDescriptionMessage(group),
+  }
+}
 
 export function settingsCardDescriptionMessage(group: UiNodeGroupEnum) {
   if (group in settingsCardDescriptions) {

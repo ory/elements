@@ -31,6 +31,12 @@ export function identifierFromUiNodes(nodes: UiNode[]): string | undefined {
  */
 export const resendCodeLabelId = 1070008
 
+/**
+ * The label Ory puts on the password settings button when the identity has no
+ * password.
+ */
+export const setPasswordLabelId = 1050026
+
 export function findScreenSelectionButton(
   nodes: UiNode[],
 ): { attributes: UiNodeInputAttributes } | undefined {
