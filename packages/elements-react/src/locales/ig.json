@@ -287,5 +287,8 @@
   "identities.messages.4060000": "A naghị ekwe ka e jiri njirimara a weghachite akaụntụ n'ihi na otu SSO na-elekọta ya.",
   "identities.messages.1050026": "Tọọ okwuntughe",
   "settings.password.set.description": "Tinye okwuntughe na akaụntụ gị",
-  "settings.password.set.title": "Tọọ Okwuntughe"
+  "settings.password.set.title": "Tọọ Okwuntughe",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Biko dejupụta opekata mpe otu oghere {property}.} other {Biko dejupụta opekata mpe oghere {property} #.}}",
+  "login.lookup_secret.reminder.description": "Ị ka nwere {remaining, plural, =0 {enweghị koodu mweghachi ndabere} other {koodu mweghachi ndabere #}} fọdụrụ. Mepụta ndị ọhụrụ ka a ghara igbochi gị ịbanye na akaụntụ gị.",
+  "settings.lookup_secret.remaining": "Koodu <b>{remaining} n'ime {total}</b> fọdụrụ"
 }

@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Lobu bunikazi abuvunyelwe ukusetshenziselwa ukubuyisela ama-akhawunti ngoba buphathwa yinhlangano ye-SSO.",
   "identities.messages.1050026": "Setha iphasiwedi",
   "settings.password.set.description": "Engeza iphasiwedi ku-akhawunti yakho",
-  "settings.password.set.title": "Setha Iphasiwedi"
+  "settings.password.set.title": "Setha Iphasiwedi",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Sicela ugcwalise okungenani inkambu eyodwa ye-{property}.} one {Sicela ugcwalise okungenani izinkambu ezingu-# ze-{property}.} other {Sicela ugcwalise okungenani izinkambu ezingu-# ze-{property}.}}",
+  "login.lookup_secret.reminder.description": "Ususele {remaining, plural, =0 {ngaphandle kwamakhodi ayisipele okubuyisela ukufinyelela} one {nekhodi eliyisipele elingu-# lokubuyisela ukufinyelela} other {namakhodi ayisipele angu-# okubuyisela ukufinyelela}}. Khiqiza amasha ukuze ungavimbeleki ekufinyeleleni i-akhawunti yakho.",
+  "settings.lookup_secret.remaining": "Kusele amakhodi angu-<b>{remaining} kwangu-{total}</b>"
 }

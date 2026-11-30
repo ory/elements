@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Identitas ini tidak dapat digunakan untuk memulihkan akun karena dikelola oleh organisasi SSO.",
   "identities.messages.1050026": "Atur kata sandi",
   "settings.password.set.description": "Tambahkan kata sandi ke akun Anda",
-  "settings.password.set.title": "Atur Kata Sandi"
+  "settings.password.set.title": "Atur Kata Sandi",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Harap isi setidaknya satu kolom {property}.} other {Harap isi setidaknya # kolom {property}.}}",
+  "login.lookup_secret.reminder.description": "Anda memiliki {remaining, plural, =0 {tidak ada kode pemulihan cadangan} other {# kode pemulihan cadangan}} tersisa. Buat kode baru agar Anda tidak kehilangan akses ke akun Anda.",
+  "settings.lookup_secret.remaining": "Tersisa <b>{remaining} dari {total}</b> kode"
 }

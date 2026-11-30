@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Энэ хэрэглэгчийн бүртгэлийг SSO байгууллага удирддаг тул үүнийг ашиглан данс сэргээх боломжгүй.",
   "identities.messages.1050026": "Нууц үг тохируулах",
   "settings.password.set.description": "Бүртгэлдээ нууц үг нэмэх",
-  "settings.password.set.title": "Нууц үг тохируулах"
+  "settings.password.set.title": "Нууц үг тохируулах",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Дор хаяж нэг {property} талбарыг бөглөнө үү.} one {Дор хаяж нэг {property} талбарыг бөглөнө үү.} other {Дор хаяж # {property} талбарыг бөглөнө үү.}}",
+  "login.lookup_secret.reminder.description": "Танд {remaining, plural, =0 {нөөц сэргээх код үлдээгүй} one {нэг нөөц сэргээх код} other {# нөөц сэргээх код}} үлдсэн байна. Бүртгэлдээ нэвтрэх боломжоо алдахгүйн тулд шинэ кодууд үүсгэнэ үү.",
+  "settings.lookup_secret.remaining": "<b>Нийт {total} кодоос {remaining} нь</b> үлдсэн"
 }

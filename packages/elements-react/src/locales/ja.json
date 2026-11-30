@@ -287,5 +287,8 @@
   "identities.messages.4060000": "このアカウントはSSOを利用する組織によって管理されているため、この方法でアカウントを復旧することはできません。",
   "identities.messages.1050026": "パスワードを設定",
   "settings.password.set.description": "アカウントにパスワードを設定",
-  "settings.password.set.title": "パスワードを設定"
+  "settings.password.set.title": "パスワードを設定",
+  "identities.messages.4000048": "{min_properties, plural, =1 {{property}の項目を1つ以上入力してください。} other {{property}の項目を#個以上入力してください。}}",
+  "login.lookup_secret.reminder.description": "バックアップ復旧コードの残りは{remaining, plural, =0 {ありません} other {#件です}}。アカウントにアクセスできなくならないよう、新しいコードを生成してください。",
+  "settings.lookup_secret.remaining": "コードの残りは<b>{total}件中{remaining}件</b>"
 }

@@ -287,5 +287,8 @@
   "identities.messages.4060000": "இந்த அடையாளம் SSO அமைப்பின் மூலம் நிர்வகிக்கப்படுவதால், இதைப் பயன்படுத்தி கணக்குகளை மீட்டெடுக்க முடியாது.",
   "identities.messages.1050026": "கடவுச்சொல்லை அமைக்கவும்",
   "settings.password.set.description": "உங்கள் கணக்கிற்குக் கடவுச்சொல்லைச் சேர்க்கவும்",
-  "settings.password.set.title": "கடவுச்சொல்லை அமைக்கவும்"
+  "settings.password.set.title": "கடவுச்சொல்லை அமைக்கவும்",
+  "identities.messages.4000048": "{min_properties, plural, =1 {குறைந்தபட்சம் ஒரு {property} புலத்தை நிரப்பவும்.} one {குறைந்தபட்சம் ஒரு {property} புலத்தை நிரப்பவும்.} other {குறைந்தபட்சம் # {property} புலங்களை நிரப்பவும்.}}",
+  "login.lookup_secret.reminder.description": "உங்களிடம் {remaining, plural, =0 {காப்பு மீட்புக் குறியீடுகள் எதுவும்} one {ஒரு காப்பு மீட்புக் குறியீடு} other {# காப்பு மீட்புக் குறியீடுகள்}} மட்டுமே மீதமுள்ளன. உங்கள் கணக்கை அணுக முடியாமல் போகாமல் இருக்க, புதிய குறியீடுகளை உருவாக்குங்கள்.",
+  "settings.lookup_secret.remaining": "<b>{total} குறியீடுகளில் {remaining}</b> மீதமுள்ளன"
 }

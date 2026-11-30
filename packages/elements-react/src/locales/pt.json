@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Esta identidade não pode ser utilizada para recuperar contas porque é gerida por uma organização com SSO.",
   "identities.messages.1050026": "Definir palavra-passe",
   "settings.password.set.description": "Adicione uma palavra-passe à sua conta.",
-  "settings.password.set.title": "Definir palavra-passe"
+  "settings.password.set.title": "Definir palavra-passe",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Preencha pelo menos um campo {property}.} one {Preencha pelo menos # campo {property}.} many {Preencha pelo menos # campos {property}.} other {Preencha pelo menos # campos {property}.}}",
+  "login.lookup_secret.reminder.description": "Restam-lhe {remaining, plural, =0 {nenhum código de recuperação de backup} one {# código de recuperação de backup} many {# códigos de recuperação de backup} other {# códigos de recuperação de backup}}. Gere novos códigos para não ficar sem acesso à sua conta.",
+  "settings.lookup_secret.remaining": "Restam <b>{remaining} de {total}</b> códigos"
 }

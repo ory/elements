@@ -287,5 +287,8 @@
   "identities.messages.4060000": "यो पहिचान SSO संस्थामार्फत व्यवस्थापन गरिने भएकाले यसबाट खाता पुनःप्राप्ति गर्न अनुमति छैन।",
   "identities.messages.1050026": "पासवर्ड सेट गर्नुहोस्",
   "settings.password.set.description": "आफ्नो खातामा पासवर्ड थप्नुहोस्",
-  "settings.password.set.title": "पासवर्ड सेट गर्नुहोस्"
+  "settings.password.set.title": "पासवर्ड सेट गर्नुहोस्",
+  "identities.messages.4000048": "{min_properties, plural, =1 {कृपया कम्तीमा एउटा {property} फिल्ड भर्नुहोस्।} one {कृपया कम्तीमा एउटा {property} फिल्ड भर्नुहोस्।} other {कृपया कम्तीमा # वटा {property} फिल्ड भर्नुहोस्।}}",
+  "login.lookup_secret.reminder.description": "तपाईंसँग {remaining, plural, =0 {कुनै ब्याकअप रिकभरी कोड बाँकी छैनन्} one {एउटा ब्याकअप रिकभरी कोड बाँकी छ} other {# वटा ब्याकअप रिकभरी कोड बाँकी छन्}}। आफ्नो खातामा पहुँच नगुमोस् भनेर नयाँ कोडहरू बनाउनुहोस्।",
+  "settings.lookup_secret.remaining": "<b>{total} मध्ये {remaining}</b> कोड बाँकी छन्"
 }

@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Бул идентификациялык маалымат аркылуу эсепти калыбына келтирүүгө болбойт, анткени ал SSO уюму тарабынан башкарылат.",
   "identities.messages.1050026": "Сырсөздү коюу",
   "settings.password.set.description": "Аккаунтуңузга сырсөз кошуңуз",
-  "settings.password.set.title": "Сырсөздү коюу"
+  "settings.password.set.title": "Сырсөздү коюу",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Сураныч, кеминде бир {property} талаасын толтуруңуз.} one {Сураныч, кеминде бир {property} талаасын толтуруңуз.} other {Сураныч, кеминде # {property} талаасын толтуруңуз.}}",
+  "login.lookup_secret.reminder.description": "Сизде {remaining, plural, =0 {камдык калыбына келтирүү коду калган жок} one {бир камдык калыбына келтирүү коду калды} other {# камдык калыбына келтирүү коду калды}}. Аккаунтуңузга кирүү мүмкүнчүлүгүн жоготпош үчүн жаңы коддорду түзүңүз.",
+  "settings.lookup_secret.remaining": "<b>{total} коддун {remaining}у</b> калды"
 }

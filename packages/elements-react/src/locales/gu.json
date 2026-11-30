@@ -287,5 +287,8 @@
   "identities.messages.4060000": "આ ઓળખ દ્વારા ખાતાં પુનઃપ્રાપ્ત કરવાની મંજૂરી નથી, કારણ કે તેનું સંચાલન SSO સંસ્થા દ્વારા થાય છે.",
   "identities.messages.1050026": "પાસવર્ડ સેટ કરો",
   "settings.password.set.description": "તમારા એકાઉન્ટમાં પાસવર્ડ ઉમેરો",
-  "settings.password.set.title": "પાસવર્ડ સેટ કરો"
+  "settings.password.set.title": "પાસવર્ડ સેટ કરો",
+  "identities.messages.4000048": "{min_properties, plural, =1 {કૃપા કરીને ઓછામાં ઓછું એક {property} ફીલ્ડ ભરો.} one {કૃપા કરીને ઓછામાં ઓછું # {property} ફીલ્ડ ભરો.} other {કૃપા કરીને ઓછામાં ઓછાં # {property} ફીલ્ડ ભરો.}}",
+  "login.lookup_secret.reminder.description": "તમારી પાસે {remaining, plural, =0 {કોઈ બેકઅપ પુનઃપ્રાપ્તિ કોડ બાકી નથી} one {# બેકઅપ પુનઃપ્રાપ્તિ કોડ બાકી છે} other {# બેકઅપ પુનઃપ્રાપ્તિ કોડ બાકી છે}}. તમારા એકાઉન્ટનો પ્રવેશ ન ગુમાવો તે માટે નવા કોડ બનાવો.",
+  "settings.lookup_secret.remaining": "<b>{total}માંથી {remaining}</b> કોડ બાકી છે"
 }

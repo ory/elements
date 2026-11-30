@@ -287,5 +287,8 @@
   "identities.messages.4060000": "С този профил не може да се възстановяват акаунти, тъй като той се управлява от организация чрез SSO.",
   "identities.messages.1050026": "Задаване на парола",
   "settings.password.set.description": "Добавете парола към акаунта си",
-  "settings.password.set.title": "Задаване на парола"
+  "settings.password.set.title": "Задаване на парола",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Моля, попълнете поне едно поле {property}.} one {Моля, попълнете поне едно поле {property}.} other {Моля, попълнете поне # полета {property}.}}",
+  "login.lookup_secret.reminder.description": "Остават ви {remaining, plural, =0 {без резервни кодове за възстановяване} one {един резервен код за възстановяване} other {# резервни кода за възстановяване}}. Генерирайте нови кодове, за да не загубите достъп до профила си.",
+  "settings.lookup_secret.remaining": "Остават <b>{remaining} от {total}</b> кода"
 }

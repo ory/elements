@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Aquesta identitat no pot recuperar comptes perquè està gestionada per una organització amb SSO.",
   "identities.messages.1050026": "Estableix la contrasenya",
   "settings.password.set.description": "Afegiu una contrasenya al vostre compte",
-  "settings.password.set.title": "Estableix la contrasenya"
+  "settings.password.set.title": "Estableix la contrasenya",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Ompliu com a mínim un camp {property}.} one {Ompliu com a mínim un camp {property}.} many {Ompliu com a mínim # camps {property}.} other {Ompliu com a mínim # camps {property}.}}",
+  "login.lookup_secret.reminder.description": "Us queden {remaining, plural, =0 {cap codi de recuperació de còpia de seguretat} one {un codi de recuperació de còpia de seguretat} many {# codis de recuperació de còpia de seguretat} other {# codis de recuperació de còpia de seguretat}}. Genereu-ne de nous per evitar quedar-vos sense accés al vostre compte.",
+  "settings.lookup_secret.remaining": "Queden <b>{remaining} de {total}</b> codis"
 }

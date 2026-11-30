@@ -287,5 +287,8 @@
   "identities.messages.4060000": "អត្តសញ្ញាណនេះមិនត្រូវបានអនុញ្ញាតឱ្យប្រើសម្រាប់ស្ដារគណនីឡើងវិញទេ ព្រោះវាត្រូវបានគ្រប់គ្រងតាមរយៈអង្គការដែលប្រើ SSO។",
   "identities.messages.1050026": "កំណត់ពាក្យសម្ងាត់",
   "settings.password.set.description": "បន្ថែមពាក្យសម្ងាត់ទៅគណនីរបស់អ្នក",
-  "settings.password.set.title": "កំណត់ពាក្យសម្ងាត់"
+  "settings.password.set.title": "កំណត់ពាក្យសម្ងាត់",
+  "identities.messages.4000048": "{min_properties, plural, =1 {សូមបំពេញវាល {property} យ៉ាងហោចណាស់មួយ។} other {សូមបំពេញវាល {property} យ៉ាងហោចណាស់ #។}}",
+  "login.lookup_secret.reminder.description": "អ្នកនៅសល់ {remaining, plural, =0 {គ្មានលេខកូដស្តារបម្រុង} other {លេខកូដស្តារបម្រុង #}}។ សូមបង្កើតលេខកូដថ្មី ដើម្បីកុំឱ្យអ្នកបាត់បង់សិទ្ធិចូលប្រើគណនីរបស់អ្នក។",
+  "settings.lookup_secret.remaining": "នៅសល់លេខកូដ <b>{remaining} ក្នុងចំណោម {total}</b>"
 }

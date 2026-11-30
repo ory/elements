@@ -287,5 +287,8 @@
   "identities.messages.4060000": "هن سڃاڻپ کي اڪائونٽ بحال ڪرڻ جي اجازت ناهي، ڇاڪاڻ ته اهو هڪ SSO تنظيم جي انتظام هيٺ آهي.",
   "identities.messages.1050026": "پاس ورڊ مقرر ڪريو",
   "settings.password.set.description": "پنهنجي اڪائونٽ لاءِ پاس ورڊ شامل ڪريو",
-  "settings.password.set.title": "پاس ورڊ مقرر ڪريو"
+  "settings.password.set.title": "پاس ورڊ مقرر ڪريو",
+  "identities.messages.4000048": "{min_properties, plural, =1 {مهرباني ڪري گهٽ ۾ گهٽ هڪ {property} فيلڊ ڀريو.} one {مهرباني ڪري گهٽ ۾ گهٽ هڪ {property} فيلڊ ڀريو.} other {مهرباني ڪري گهٽ ۾ گهٽ # {property} فيلڊ ڀريو.}}",
+  "login.lookup_secret.reminder.description": "توهان وٽ {remaining, plural, =0 {ڪو به بيڪ اپ بحالي ڪوڊ} one {هڪ بيڪ اپ بحالي ڪوڊ} other {# بيڪ اپ بحالي ڪوڊ}} باقي آهن. نوان ڪوڊ ٺاهيو ته جيئن توهان پنهنجي اڪائونٽ تائين رسائي کان محروم نه ٿي وڃو.",
+  "settings.lookup_secret.remaining": "<b>{total} مان {remaining}</b> ڪوڊ باقي آهن"
 }

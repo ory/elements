@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Δεν επιτρέπεται η ανάκτηση λογαριασμών με αυτήν την ταυτότητα, επειδή η διαχείρισή της γίνεται μέσω ενός οργανισμού SSO.",
   "identities.messages.1050026": "Ορισμός κωδικού πρόσβασης",
   "settings.password.set.description": "Προσθέστε έναν κωδικό πρόσβασης στον λογαριασμό σας",
-  "settings.password.set.title": "Ορισμός Κωδικού Πρόσβασης"
+  "settings.password.set.title": "Ορισμός Κωδικού Πρόσβασης",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Παρακαλούμε συμπληρώστε τουλάχιστον ένα πεδίο {property}.} one {Παρακαλούμε συμπληρώστε τουλάχιστον ένα πεδίο {property}.} other {Παρακαλούμε συμπληρώστε τουλάχιστον # πεδία {property}.}}",
+  "login.lookup_secret.reminder.description": "Έχετε {remaining, plural, =0 {κανέναν εφεδρικό κωδικό ανάκτησης} one {έναν εφεδρικό κωδικό ανάκτησης} other {# εφεδρικούς κωδικούς ανάκτησης}} διαθέσιμους. Δημιουργήστε νέους, ώστε να μη χάσετε την πρόσβαση στον λογαριασμό σας.",
+  "settings.lookup_secret.remaining": "Απομένουν <b>{remaining} από {total}</b> κωδικοί"
 }

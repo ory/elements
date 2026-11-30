@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Эта учётная запись управляется организацией через SSO, поэтому её нельзя восстановить таким способом.",
   "identities.messages.1050026": "Установить пароль",
   "settings.password.set.description": "Добавьте пароль к своей учётной записи",
-  "settings.password.set.title": "Установить пароль"
+  "settings.password.set.title": "Установить пароль",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Пожалуйста, заполните хотя бы одно поле {property}.} one {Пожалуйста, заполните не менее # поля {property}.} few {Пожалуйста, заполните не менее # полей {property}.} many {Пожалуйста, заполните не менее # полей {property}.} other {Пожалуйста, заполните не менее # полей {property}.}}",
+  "login.lookup_secret.reminder.description": "У вас осталось {remaining, plural, =0 {ни одного резервного кода восстановления} one {# резервный код восстановления} few {# резервных кода восстановления} many {# резервных кодов восстановления} other {# резервного кода восстановления}}. Создайте новые коды, чтобы не потерять доступ к аккаунту.",
+  "settings.lookup_secret.remaining": "Осталось <b>{remaining} из {total}</b> кодов"
 }

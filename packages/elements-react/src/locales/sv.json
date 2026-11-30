@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Det går inte att återställa konton med den här identiteten eftersom den hanteras av en organisation via SSO.",
   "identities.messages.1050026": "Ange lösenord",
   "settings.password.set.description": "Lägg till ett lösenord till ditt konto",
-  "settings.password.set.title": "Ange lösenord"
+  "settings.password.set.title": "Ange lösenord",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Fyll i minst ett {property}-fält.} one {Fyll i minst ett {property}-fält.} other {Fyll i minst # {property}-fält.}}",
+  "login.lookup_secret.reminder.description": "Du har {remaining, plural, =0 {inga reservåterställningskoder} one {en reservåterställningskod} other {# reservåterställningskoder}} kvar. Skapa nya så att du inte blir utelåst från ditt konto.",
+  "settings.lookup_secret.remaining": "<b>{remaining} av {total}</b> koder kvar"
 }

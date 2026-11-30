@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Cette identité ne peut pas être utilisée pour récupérer des comptes, car elle est gérée par une organisation SSO.",
   "identities.messages.1050026": "Définir un mot de passe",
   "settings.password.set.description": "Ajoutez un mot de passe à votre compte.",
-  "settings.password.set.title": "Définir un mot de passe"
+  "settings.password.set.title": "Définir un mot de passe",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Veuillez remplir au moins un champ {property}.} one {Veuillez remplir au moins # champ {property}.} many {Veuillez remplir au moins # champs {property}.} other {Veuillez remplir au moins # champs {property}.}}",
+  "login.lookup_secret.reminder.description": "Codes de récupération de secours restants : {remaining, plural, =0 {aucun} one {# code} many {# codes} other {# codes}}. Générez-en de nouveaux pour éviter de perdre l’accès à votre compte.",
+  "settings.lookup_secret.remaining": "<b>{remaining} codes sur {total}</b> restants"
 }

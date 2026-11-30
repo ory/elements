@@ -287,5 +287,8 @@
   "identities.messages.4060000": "ይህ መለያ በSSO ድርጅት ስለሚተዳደር፣ መለያዎችን መልሶ ለማግኘት መጠቀም አይፈቀድም።",
   "identities.messages.1050026": "የይለፍ ቃል ያዘጋጁ",
   "settings.password.set.description": "ወደ መለያዎ የይለፍ ቃል ያክሉ",
-  "settings.password.set.title": "የይለፍ ቃል ያዘጋጁ"
+  "settings.password.set.title": "የይለፍ ቃል ያዘጋጁ",
+  "identities.messages.4000048": "{min_properties, plural, =1 {እባክዎን ቢያንስ አንድ የ{property} መስክ ይሙሉ።} one {እባክዎን ቢያንስ # የ{property} መስክ ይሙሉ።} other {እባክዎን ቢያንስ # የ{property} መስኮችን ይሙሉ።}}",
+  "login.lookup_secret.reminder.description": "{remaining, plural, =0 {ምንም የመጠባበቂያ መልሶ ማግኛ ኮድ አልቀረዎትም} one {# የመጠባበቂያ መልሶ ማግኛ ኮድ ቀርቶዎታል} other {# የመጠባበቂያ መልሶ ማግኛ ኮዶች ቀርተውዎታል}}። ወደ መለያዎ መግባት እንዳይሳንዎት አዳዲስ ኮዶችን ያመንጩ።",
+  "settings.lookup_secret.remaining": "<b>ከ{total} ኮዶች {remaining}</b> ቀርተዋል"
 }

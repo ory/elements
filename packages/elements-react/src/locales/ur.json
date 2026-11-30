@@ -287,5 +287,8 @@
   "identities.messages.4060000": "اس شناخت کے ذریعے اکاؤنٹس بحال کرنے کی اجازت نہیں ہے کیونکہ اس کا انتظام ایک SSO تنظیم کے ذریعے کیا جاتا ہے۔",
   "identities.messages.1050026": "پاس ورڈ مقرر کریں",
   "settings.password.set.description": "اپنے اکاؤنٹ کے لیے پاس ورڈ شامل کریں",
-  "settings.password.set.title": "پاس ورڈ مقرر کریں"
+  "settings.password.set.title": "پاس ورڈ مقرر کریں",
+  "identities.messages.4000048": "{min_properties, plural, =1 {براہ کرم {property} کا کم از کم ایک خانہ پُر کریں۔} one {براہ کرم {property} کا کم از کم ایک خانہ پُر کریں۔} other {براہ کرم {property} کے کم از کم # خانے پُر کریں۔}}",
+  "login.lookup_secret.reminder.description": "آپ کے پاس {remaining, plural, =0 {کوئی بیک اپ ریکوری کوڈ نہیں} one {ایک بیک اپ ریکوری کوڈ} other {# بیک اپ ریکوری کوڈز}} باقی ہیں۔ نئے کوڈز بنائیں تاکہ آپ کے اکاؤنٹ تک آپ کی رسائی بند نہ ہو جائے۔",
+  "settings.lookup_secret.remaining": "<b>{total} میں سے {remaining}</b> کوڈز باقی ہیں"
 }

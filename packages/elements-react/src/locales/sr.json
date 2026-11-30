@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Овим идентитетом управља организација преко SSO-а, па се не може користити за опоравак налога.",
   "identities.messages.1050026": "Postavite lozinku",
   "settings.password.set.description": "Dodajte lozinku svom nalogu",
-  "settings.password.set.title": "Postavite lozinku"
+  "settings.password.set.title": "Postavite lozinku",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Molimo vas popunite najmanje jedno polje {property}.} one {Molimo vas popunite najmanje # polje {property}.} few {Molimo vas popunite najmanje # polja {property}.} other {Molimo vas popunite najmanje # polja {property}.}}",
+  "login.lookup_secret.reminder.description": "Imate još {remaining, plural, =0 {0 rezervnih kodova za oporavak} one {# rezervni kod za oporavak} few {# rezervna koda za oporavak} other {# rezervnih kodova za oporavak}}. Generišite nove kako ne biste izgubili pristup nalogu.",
+  "settings.lookup_secret.remaining": "Preostalo je <b>{remaining} od {total}</b> kodova"
 }

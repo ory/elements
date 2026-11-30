@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Nie można użyć tej tożsamości do odzyskiwania kont, ponieważ jest zarządzana przez organizację korzystającą z SSO.",
   "identities.messages.1050026": "Ustaw hasło",
   "settings.password.set.description": "Dodaj hasło do swojego konta",
-  "settings.password.set.title": "Ustaw hasło"
+  "settings.password.set.title": "Ustaw hasło",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Wypełnij co najmniej jedno pole {property}.} one {Wypełnij co najmniej jedno pole {property}.} few {Wypełnij co najmniej # pola {property}.} many {Wypełnij co najmniej # pól {property}.} other {Wypełnij co najmniej # pól {property}.}}",
+  "login.lookup_secret.reminder.description": "{remaining, plural, =0 {Nie masz już żadnych zapasowych kodów odzyskiwania.} one {Pozostał Ci jeden zapasowy kod odzyskiwania.} few {Pozostały Ci # zapasowe kody odzyskiwania.} many {Pozostało Ci # zapasowych kodów odzyskiwania.} other {Pozostało Ci # zapasowego kodu odzyskiwania.}} Wygeneruj nowe kody, aby nie stracić dostępu do konta.",
+  "settings.lookup_secret.remaining": "Pozostało <b>{remaining} z {total}</b> kodów"
 }

@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Šo identitāti nevar izmantot kontu atjaunošanai, jo to pārvalda organizācija, kas izmanto SSO.",
   "identities.messages.1050026": "Iestatīt paroli",
   "settings.password.set.description": "Pievienojiet savam kontam paroli",
-  "settings.password.set.title": "Iestatīt paroli"
+  "settings.password.set.title": "Iestatīt paroli",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Lūdzu, aizpildiet vismaz vienu {property} lauku.} zero {Lūdzu, aizpildiet vismaz # {property} laukus.} one {Lūdzu, aizpildiet vismaz # {property} lauku.} other {Lūdzu, aizpildiet vismaz # {property} laukus.}}",
+  "login.lookup_secret.reminder.description": "Jums vēl {remaining, plural, =0 {nav neviena rezerves atjaunošanas koda} zero {ir # rezerves atjaunošanas kodu} one {ir # rezerves atjaunošanas kods} other {ir # rezerves atjaunošanas kodi}}. Izveidojiet jaunus kodus, lai nezaudētu piekļuvi savam kontam.",
+  "settings.lookup_secret.remaining": "Atlikuši <b>{remaining} no {total}</b> kodiem"
 }

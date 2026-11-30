@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Mit dieser Identität ist die Kontowiederherstellung nicht möglich, da sie von einer SSO-Organisation verwaltet wird.",
   "identities.messages.1050026": "Passwort festlegen",
   "settings.password.set.description": "Fügen Sie Ihrem Konto ein Passwort hinzu",
-  "settings.password.set.title": "Passwort festlegen"
+  "settings.password.set.title": "Passwort festlegen",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Bitte füllen Sie mindestens ein Feld „{property}“ aus.} one {Bitte füllen Sie mindestens ein Feld „{property}“ aus.} other {Bitte füllen Sie mindestens # Felder „{property}“ aus.}}",
+  "login.lookup_secret.reminder.description": "Sie haben noch {remaining, plural, =0 {keine Backup-Wiederherstellungscodes} one {einen Backup-Wiederherstellungscode} other {# Backup-Wiederherstellungscodes}} übrig. Generieren Sie neue Codes, damit Sie nicht den Zugang zu Ihrem Konto verlieren.",
+  "settings.lookup_secret.remaining": "Noch <b>{remaining} von {total}</b> Codes übrig"
 }

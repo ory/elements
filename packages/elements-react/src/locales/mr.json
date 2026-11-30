@@ -287,5 +287,8 @@
   "identities.messages.4060000": "ही ओळख खाते पुनर्प्राप्तीसाठी वापरता येणार नाही, कारण ती SSO संस्थेद्वारे व्यवस्थापित केली जाते.",
   "identities.messages.1050026": "पासवर्ड सेट करा",
   "settings.password.set.description": "आपल्या खात्यासाठी पासवर्ड जोडा",
-  "settings.password.set.title": "पासवर्ड सेट करा"
+  "settings.password.set.title": "पासवर्ड सेट करा",
+  "identities.messages.4000048": "{min_properties, plural, =1 {कृपया किमान एक {property} फील्ड भरा.} one {कृपया किमान एक {property} फील्ड भरा.} other {कृपया किमान # {property} फील्ड भरा.}}",
+  "login.lookup_secret.reminder.description": "आपल्याकडे {remaining, plural, =0 {एकही राखीव पुनर्प्राप्ती कोड} one {एक राखीव पुनर्प्राप्ती कोड} other {# राखीव पुनर्प्राप्ती कोड}} शिल्लक आहेत. आपल्या खात्यातील प्रवेश गमावू नये म्हणून नवीन कोड तयार करा.",
+  "settings.lookup_secret.remaining": "<b>{total} पैकी {remaining}</b> कोड शिल्लक आहेत"
 }

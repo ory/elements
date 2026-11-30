@@ -287,5 +287,8 @@
   "identities.messages.4060000": "ଏହି ପରିଚୟ ମାଧ୍ୟମରେ ଆକାଉଣ୍ଟ୍ ପୁନରୁଦ୍ଧାର କରିବାକୁ ଅନୁମତି ନାହିଁ, କାରଣ ଏହା ଏକ SSO ସଂସ୍ଥା ଦ୍ୱାରା ପରିଚାଳିତ।",
   "identities.messages.1050026": "ପାସୱାର୍ଡ ସେଟ୍ କରନ୍ତୁ",
   "settings.password.set.description": "ଆପଣଙ୍କ ଖାତାରେ ଏକ ପାସୱାର୍ଡ ଯୋଡ଼ନ୍ତୁ",
-  "settings.password.set.title": "ପାସୱାର୍ଡ ସେଟ୍ କରନ୍ତୁ"
+  "settings.password.set.title": "ପାସୱାର୍ଡ ସେଟ୍ କରନ୍ତୁ",
+  "identities.messages.4000048": "{min_properties, plural, =1 {ଦୟାକରି ଅତିକମରେ ଗୋଟିଏ {property} ଫିଲ୍ଡ ପୂରଣ କରନ୍ତୁ।} one {ଦୟାକରି ଅତିକମରେ ଗୋଟିଏ {property} ଫିଲ୍ଡ ପୂରଣ କରନ୍ତୁ।} other {ଦୟାକରି ଅତିକମରେ #ଟି {property} ଫିଲ୍ଡ ପୂରଣ କରନ୍ତୁ।}}",
+  "login.lookup_secret.reminder.description": "ଆପଣଙ୍କର {remaining, plural, =0 {କୌଣସି ବ୍ୟାକଅପ ପୁନରୁଦ୍ଧାର କୋଡ} one {ଗୋଟିଏ ବ୍ୟାକଅପ ପୁନରୁଦ୍ଧାର କୋଡ} other {#ଟି ବ୍ୟାକଅପ ପୁନରୁଦ୍ଧାର କୋଡ}} ବାକି ଅଛି। ଆପଣଙ୍କ ଖାତାରୁ ଲକ୍ ଆଉଟ୍ ହେବାରୁ ବଞ୍ଚିବା ପାଇଁ ନୂଆ କୋଡ ତିଆରି କରନ୍ତୁ।",
+  "settings.lookup_secret.remaining": "<b>{total}ଟିରୁ {remaining}ଟି</b> କୋଡ ବାକି ଅଛି"
 }

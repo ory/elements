@@ -287,5 +287,8 @@
   "identities.messages.4060000": "ఈ గుర్తింపు SSO సంస్థ ద్వారా నిర్వహించబడుతున్నందున, దీని ద్వారా ఖాతాలను పునరుద్ధరించడానికి అనుమతి లేదు.",
   "identities.messages.1050026": "పాస్‌వర్డ్‌ను సెట్ చేయండి",
   "settings.password.set.description": "మీ ఖాతాకు పాస్‌వర్డ్‌ను జోడించండి",
-  "settings.password.set.title": "పాస్‌వర్డ్ సెట్ చేయండి"
+  "settings.password.set.title": "పాస్‌వర్డ్ సెట్ చేయండి",
+  "identities.messages.4000048": "{min_properties, plural, =1 {దయచేసి కనీసం ఒక {property} ఫీల్డ్‌ను పూరించండి.} one {దయచేసి కనీసం ఒక {property} ఫీల్డ్‌ను పూరించండి.} other {దయచేసి కనీసం # {property} ఫీల్డ్‌లను పూరించండి.}}",
+  "login.lookup_secret.reminder.description": "మీకు {remaining, plural, =0 {బ్యాకప్ పునరుద్ధరణ కోడ్లు ఏవీ} one {ఒక బ్యాకప్ పునరుద్ధరణ కోడ్} other {# బ్యాకప్ పునరుద్ధరణ కోడ్లు}} మిగిలి ఉన్నాయి. మీ ఖాతాకు యాక్సెస్ కోల్పోకుండా ఉండేందుకు కొత్త కోడ్లను రూపొందించండి.",
+  "settings.lookup_secret.remaining": "<b>{total}లో {remaining}</b> కోడ్లు మిగిలి ఉన్నాయి"
 }

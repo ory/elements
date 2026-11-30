@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Aqoonsigan looma oggola in lagu soo ceshado koontooyinka, sababtoo ah waxaa maamusha hay’ad SSO ah.",
   "identities.messages.1050026": "Deji erayga sirta ah",
   "settings.password.set.description": "Ku dar eray sir ah koontadaada",
-  "settings.password.set.title": "Deji Erayga Sirta ah"
+  "settings.password.set.title": "Deji Erayga Sirta ah",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Fadlan buuxi ugu yaraan hal goob oo {property} ah.} one {Fadlan buuxi ugu yaraan hal goob oo {property} ah.} other {Fadlan buuxi ugu yaraan # goobood oo {property} ah.}}",
+  "login.lookup_secret.reminder.description": "Waxaa kuu haray {remaining, plural, =0 {wax koodad soo celin oo kayd ah ma jiraan} one {hal kood oo soo celin oo kayd ah} other {# kood oo soo celin oo kayd ah}}. Samee koodad cusub si aan lagaa xannibin akoonkaaga.",
+  "settings.lookup_secret.remaining": "<b>{remaining} ka mid ah {total}</b> kood ayaa haray"
 }

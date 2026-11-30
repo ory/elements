@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Hierdie identiteit kan nie gebruik word om rekeninge te herstel nie, omdat dit deur 'n SSO-organisasie bestuur word.",
   "identities.messages.1050026": "Stel wagwoord in",
   "settings.password.set.description": "Voeg 'n wagwoord by jou rekening",
-  "settings.password.set.title": "Stel wagwoord in"
+  "settings.password.set.title": "Stel wagwoord in",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Vul asseblief minstens een {property}-veld in.} one {Vul asseblief minstens een {property}-veld in.} other {Vul asseblief minstens # {property}-velde in.}}",
+  "login.lookup_secret.reminder.description": "Jy het {remaining, plural, =0 {geen rugsteunherstelkodes} one {een rugsteunherstelkode} other {# rugsteunherstelkodes}} oor. Genereer nuwes sodat jy nie toegang tot jou rekening verloor nie.",
+  "settings.lookup_secret.remaining": "<b>{remaining} van {total}</b> kodes oor"
 }

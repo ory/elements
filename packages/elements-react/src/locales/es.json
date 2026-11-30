@@ -287,5 +287,8 @@
   "identities.messages.4060000": "No se permite recuperar cuentas con esta identidad porque está gestionada por una organización con SSO.",
   "identities.messages.1050026": "Establecer contraseña",
   "settings.password.set.description": "Añade una contraseña a tu cuenta",
-  "settings.password.set.title": "Establecer contraseña"
+  "settings.password.set.title": "Establecer contraseña",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Por favor, complete al menos un campo de {property}.} one {Por favor, complete al menos un campo de {property}.} many {Por favor, complete al menos # campos de {property}.} other {Por favor, complete al menos # campos de {property}.}}",
+  "login.lookup_secret.reminder.description": "Le quedan {remaining, plural, =0 {ningún código de recuperación de respaldo} one {un código de recuperación de respaldo} many {# códigos de recuperación de respaldo} other {# códigos de recuperación de respaldo}}. Genere nuevos códigos para evitar quedarse sin acceso a su cuenta.",
+  "settings.lookup_secret.remaining": "Quedan <b>{remaining} de {total}</b> códigos"
 }

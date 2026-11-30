@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Այս ինքնությամբ չի թույլատրվում վերականգնել հաշիվները, քանի որ այն կառավարվում է SSO կազմակերպության միջոցով։",
   "identities.messages.1050026": "Սահմանել գաղտնաբառը",
   "settings.password.set.description": "Ավելացրեք գաղտնաբառ ձեր հաշվին",
-  "settings.password.set.title": "Սահմանել գաղտնաբառը"
+  "settings.password.set.title": "Սահմանել գաղտնաբառը",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Խնդրում ենք լրացնել առնվազն մեկ {property} դաշտ։} one {Խնդրում ենք լրացնել առնվազն # {property} դաշտ։} other {Խնդրում ենք լրացնել առնվազն # {property} դաշտ։}}",
+  "login.lookup_secret.reminder.description": "Ձեզ մնացել է {remaining, plural, =0 {ոչ մի պահուստային վերականգնման կոդ} one {# պահուստային վերականգնման կոդ} other {# պահուստային վերականգնման կոդ}}։ Ստեղծեք նոր կոդեր, որպեսզի չկորցնեք ձեր հաշիվ մուտք գործելու հնարավորությունը։",
+  "settings.lookup_secret.remaining": "Մնացել է <b>{total}-ից {remaining}</b> կոդ"
 }

@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Бұл пайдаланушының аккаунттарды қалпына келтіруіне рұқсат жоқ, себебі оның аккаунты SSO ұйымы арқылы басқарылады.",
   "identities.messages.1050026": "Құпия сөзді орнату",
   "settings.password.set.description": "Тіркелгіңізге құпия сөз қосыңыз",
-  "settings.password.set.title": "Құпия сөзді орнату"
+  "settings.password.set.title": "Құпия сөзді орнату",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Кемінде бір {property} өрісін толтырыңыз.} one {Кемінде бір {property} өрісін толтырыңыз.} other {Кемінде # {property} өрісін толтырыңыз.}}",
+  "login.lookup_secret.reminder.description": "Сізде {remaining, plural, =0 {сақтық қалпына келтіру кодтары қалмады} one {бір сақтық қалпына келтіру коды қалды} other {# сақтық қалпына келтіру коды қалды}}. Тіркелгіңізге кіру мүмкіндігін жоғалтпау үшін жаңаларын жасаңыз.",
+  "settings.lookup_secret.remaining": "<b>{total} кодтың {remaining}-і</b> қалды"
 }

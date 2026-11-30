@@ -287,5 +287,8 @@
   "identities.messages.4060000": "此身份由使用 SSO 的组织管理，因此无法用于恢复账户。",
   "identities.messages.1050026": "设置密码",
   "settings.password.set.description": "为您的账户设置密码",
-  "settings.password.set.title": "设置密码"
+  "settings.password.set.title": "设置密码",
+  "identities.messages.4000048": "{min_properties, plural, =1 {请至少填写一个 {property} 字段。} other {请至少填写 # 个 {property} 字段。}}",
+  "login.lookup_secret.reminder.description": "您还剩 {remaining, plural, =0 {没有备用恢复码} other {# 个备用恢复码}}。请生成新的恢复码，以免无法登录账户。",
+  "settings.lookup_secret.remaining": "还剩 <b>{remaining} 个，共 {total} 个</b>恢复码"
 }

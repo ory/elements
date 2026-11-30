@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Bu hisob SSO tashkiloti tomonidan boshqarilgani sababli, undan akkauntlarni tiklash uchun foydalanib bo‘lmaydi.",
   "identities.messages.1050026": "Parol o‘rnatish",
   "settings.password.set.description": "Hisobingizga parol qo'shing",
-  "settings.password.set.title": "Parolni o‘rnatish"
+  "settings.password.set.title": "Parolni o‘rnatish",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Iltimos, kamida bitta {property} maydonini toʻldiring.} one {Iltimos, kamida bitta {property} maydonini toʻldiring.} other {Iltimos, kamida # ta {property} maydonini toʻldiring.}}",
+  "login.lookup_secret.reminder.description": "Sizda {remaining, plural, =0 {zaxira tiklash kodlari qolmagan} one {bitta zaxira tiklash kodi} other {# ta zaxira tiklash kodi}} qoldi. Hisobingizga kirish imkoniyatidan mahrum bo‘lmaslik uchun yangi kodlar yarating.",
+  "settings.lookup_secret.remaining": "<b>{total} ta koddan {remaining} tasi</b> qoldi"
 }

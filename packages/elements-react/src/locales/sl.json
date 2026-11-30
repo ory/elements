@@ -287,5 +287,8 @@
   "identities.messages.4060000": "S to identiteto ni mogoče obnoviti računa, ker ga upravlja organizacija prek SSO.",
   "identities.messages.1050026": "Nastavite geslo",
   "settings.password.set.description": "Dodajte geslo svojemu računu",
-  "settings.password.set.title": "Nastavite geslo"
+  "settings.password.set.title": "Nastavite geslo",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Prosimo, izpolnite vsaj eno polje {property}.} one {Prosimo, izpolnite vsaj # polje {property}.} two {Prosimo, izpolnite vsaj # polji {property}.} few {Prosimo, izpolnite vsaj # polja {property}.} other {Prosimo, izpolnite vsaj # polj {property}.}}",
+  "login.lookup_secret.reminder.description": "{remaining, plural, =0 {Nimate več varnostnih kod za obnovitev} one {Na voljo imate še # varnostno kodo za obnovitev} two {Na voljo imate še # varnostni kodi za obnovitev} few {Na voljo imate še # varnostne kode za obnovitev} other {Na voljo imate še # varnostnih kod za obnovitev}}. Ustvarite nove, da ne izgubite dostopa do računa.",
+  "settings.lookup_secret.remaining": "Preostalo število kod: <b>{remaining} od {total}</b>"
 }

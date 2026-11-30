@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Hindi pinapayagang gamitin ang pagkakakilanlang ito upang mabawi ang mga account dahil pinamamahalaan ito ng isang organisasyong gumagamit ng SSO.",
   "identities.messages.1050026": "Magtakda ng password",
   "settings.password.set.description": "Magdagdag ng password sa iyong account",
-  "settings.password.set.title": "Magtakda ng Password"
+  "settings.password.set.title": "Magtakda ng Password",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Pakipunan ang kahit isang field na {property}.} one {Pakipunan ang kahit # field na {property}.} other {Pakipunan ang kahit # field na {property}.}}",
+  "login.lookup_secret.reminder.description": "May natitira ka pang {remaining, plural, =0 {walang backup recovery code} one {# backup recovery code} other {# na backup recovery code}}. Gumawa ng mga bagong code para hindi ka mawalan ng access sa iyong account.",
+  "settings.lookup_secret.remaining": "<b>{remaining} sa {total}</b> code ang natitira"
 }

@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Nin jɔyɔrɔ in tɛ se ka jatew segin, bawo a bɛ ɲɛnabɔ SSO tɔn dɔ fɛ.",
   "identities.messages.1050026": "Daɲɛgafe sigi",
   "settings.password.set.description": "Daɲɛgafe dɔ fara i ka jatebɔsɛbɛn kan",
-  "settings.password.set.title": "Daɲɛgafe sigi"
+  "settings.password.set.title": "Daɲɛgafe sigi",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Aw ye {property} foro kelen dɔ fara a la, hali ni a ka dɔɔnin ye.} other {Aw ye {property} foro # dɔ fara a la, hali ni a ka dɔɔnin ye.}}",
+  "login.lookup_secret.reminder.description": "{remaining, plural, =0 {Kope seginni kode si tɛ i bolo} other {Kope seginni kode # bɛ i bolo hali bi}}. Kode kura dɔw labɛn walasa i kana bali ka don i ka jatebɔsɛbɛn na.",
+  "settings.lookup_secret.remaining": "Kode <b>{remaining}, {total} kɔnɔ</b>, bɛ i bolo hali bi"
 }

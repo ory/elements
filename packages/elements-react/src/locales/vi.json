@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Không thể dùng danh tính này để khôi phục tài khoản vì danh tính này do một tổ chức SSO quản lý.",
   "identities.messages.1050026": "Đặt mật khẩu",
   "settings.password.set.description": "Thêm mật khẩu cho tài khoản của bạn",
-  "settings.password.set.title": "Đặt mật khẩu"
+  "settings.password.set.title": "Đặt mật khẩu",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Vui lòng điền vào ít nhất một trường {property}.} other {Vui lòng điền vào ít nhất # trường {property}.}}",
+  "login.lookup_secret.reminder.description": "Bạn còn {remaining, plural, =0 {không có mã khôi phục dự phòng nào} other {# mã khôi phục dự phòng}}. Hãy tạo mã mới để tránh bị khóa khỏi tài khoản.",
+  "settings.lookup_secret.remaining": "Còn <b>{remaining} trong tổng số {total}</b> mã"
 }

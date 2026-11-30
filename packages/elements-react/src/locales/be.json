@@ -287,5 +287,8 @@
   "identities.messages.4060000": "З дапамогай гэтага ўліковага запісу нельга аднавіць доступ, бо ён кіруецца арганізацыяй праз SSO.",
   "identities.messages.1050026": "Усталяваць пароль",
   "settings.password.set.description": "Дадайце пароль да свайго ўліковага запісу",
-  "settings.password.set.title": "Усталяваць пароль"
+  "settings.password.set.title": "Усталяваць пароль",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Калі ласка, запоўніце хаця б адно поле {property}.} one {Калі ласка, запоўніце хаця б # поле {property}.} few {Калі ласка, запоўніце хаця б # палі {property}.} many {Калі ласка, запоўніце хаця б # палёў {property}.} other {Калі ласка, запоўніце хаця б # палёў {property}.}}",
+  "login.lookup_secret.reminder.description": "У вас засталося {remaining, plural, =0 {ніводнага рэзервовага кода аднаўлення} one {# рэзервовы код аднаўлення} few {# рэзервовыя коды аднаўлення} many {# рэзервовых кодаў аднаўлення} other {# рэзервовага кода аднаўлення}}. Стварыце новыя коды, каб не страціць доступ да свайго ўліковага запісу.",
+  "settings.lookup_secret.remaining": "Засталося <b>{remaining} з {total}</b> кодаў"
 }

@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Со овој идентитет не е дозволено враќање на пристапот до кориснички профили бидејќи со него управува организација преку SSO.",
   "identities.messages.1050026": "Постави лозинка",
   "settings.password.set.description": "Додајте лозинка на вашата сметка",
-  "settings.password.set.title": "Постави лозинка"
+  "settings.password.set.title": "Постави лозинка",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Ве молиме пополнете барем едно поле {property}.} one {Ве молиме пополнете барем # поле {property}.} other {Ве молиме пополнете барем # полиња {property}.}}",
+  "login.lookup_secret.reminder.description": "Ви преостануваат {remaining, plural, =0 {нема резервни кодови за обновување} one {# резервен код за обновување} other {# резервни кодови за обновување}}. Создајте нови за да не го изгубите пристапот до вашата сметка.",
+  "settings.lookup_secret.remaining": "Преостануваат <b>{remaining} од {total}</b> кодови"
 }

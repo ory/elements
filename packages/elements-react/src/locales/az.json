@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Bu hesab SSO təşkilatı tərəfindən idarə olunduğu üçün onun bərpasına icazə verilmir.",
   "identities.messages.1050026": "Şifrə təyin edin",
   "settings.password.set.description": "Hesabınıza şifrə əlavə edin",
-  "settings.password.set.title": "Şifrə təyin edin"
+  "settings.password.set.title": "Şifrə təyin edin",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Zəhmət olmasa, ən azı bir {property} sahəsini doldurun.} one {Zəhmət olmasa, ən azı bir {property} sahəsini doldurun.} other {Zəhmət olmasa, ən azı # {property} sahəsini doldurun.}}",
+  "login.lookup_secret.reminder.description": "{remaining, plural, =0 {Ehtiyat bərpa kodunuz qalmayıb.} one {Bir ehtiyat bərpa kodunuz qalıb.} other {# ehtiyat bərpa kodunuz qalıb.}} Hesabınıza giriş imkanını itirməmək üçün yeni kodlar yaradın.",
+  "settings.lookup_secret.remaining": "<b>{total} koddan {remaining}-i</b> qalıb"
 }

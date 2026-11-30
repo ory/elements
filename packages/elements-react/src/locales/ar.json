@@ -287,5 +287,8 @@
   "identities.messages.4060000": "لا يمكن استخدام هذه الهوية لاسترداد الحسابات لأنها تُدار من خلال مؤسسة تستخدم SSO.",
   "identities.messages.1050026": "تعيين كلمة المرور",
   "settings.password.set.description": "أضف كلمة مرور إلى حسابك",
-  "settings.password.set.title": "تعيين كلمة المرور"
+  "settings.password.set.title": "تعيين كلمة المرور",
+  "identities.messages.4000048": "{min_properties, plural, =1 {يرجى ملء حقل {property} واحد على الأقل.} zero {يرجى ملء حقول {property}.} one {يرجى ملء حقل {property} واحد على الأقل.} two {يرجى ملء حقلين من حقول {property} على الأقل.} few {يرجى ملء # حقول من {property} على الأقل.} many {يرجى ملء # حقلًا من {property} على الأقل.} other {يرجى ملء # حقل من {property} على الأقل.}}",
+  "login.lookup_secret.reminder.description": "تبقّى لديك {remaining, plural, =0 {لا توجد رموز استرداد احتياطية} zero {لا توجد رموز استرداد احتياطية} one {رمز استرداد احتياطي واحد} two {رمزا استرداد احتياطي} few {# رموز استرداد احتياطية} many {# رمز استرداد احتياطي} other {# رمز استرداد احتياطي}}. أنشئ رموزًا جديدة حتى لا تفقد إمكانية الوصول إلى حسابك.",
+  "settings.lookup_secret.remaining": "تبقّى <b>{remaining} من أصل {total}</b> رموز"
 }

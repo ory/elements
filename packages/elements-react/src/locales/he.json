@@ -287,5 +287,8 @@
   "identities.messages.4060000": "לא ניתן להשתמש בזהות זו לשחזור חשבונות, מכיוון שהיא מנוהלת על ידי ארגון המשתמש ב-SSO.",
   "identities.messages.1050026": "הגדרת סיסמה",
   "settings.password.set.description": "הוסף סיסמה לחשבונך",
-  "settings.password.set.title": "הגדרת סיסמה"
+  "settings.password.set.title": "הגדרת סיסמה",
+  "identities.messages.4000048": "{min_properties, plural, =1 {יש למלא לפחות שדה {property} אחד.} one {יש למלא לפחות שדה {property} אחד.} two {יש למלא לפחות שני שדות {property}.} other {יש למלא לפחות # שדות {property}.}}",
+  "login.lookup_secret.reminder.description": "{remaining, plural, =0 {לא נותרו לך קודי שחזור לגיבוי} one {נותר לך קוד שחזור אחד לגיבוי} two {נותרו לך שני קודי שחזור לגיבוי} other {נותרו לך # קודי שחזור לגיבוי}}. יש ליצור קודים חדשים כדי שלא תאבד את הגישה לחשבונך.",
+  "settings.lookup_secret.remaining": "נותרו <b>{remaining} מתוך {total}</b> קודים"
 }

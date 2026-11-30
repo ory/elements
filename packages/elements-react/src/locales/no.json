@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Denne identiteten kan ikke brukes til å gjenopprette kontoer fordi den administreres av en organisasjon med SSO.",
   "identities.messages.1050026": "Angi passord",
   "settings.password.set.description": "Legg til et passord for kontoen din",
-  "settings.password.set.title": "Angi passord"
+  "settings.password.set.title": "Angi passord",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Vennligst fyll ut minst ett {property}-felt.} one {Vennligst fyll ut minst ett {property}-felt.} other {Vennligst fyll ut minst # {property}-felt.}}",
+  "login.lookup_secret.reminder.description": "Du har {remaining, plural, =0 {ingen reservekoder for gjenoppretting} one {én reservekode for gjenoppretting} other {# reservekoder for gjenoppretting}} igjen. Generer nye, slik at du ikke mister tilgangen til kontoen din.",
+  "settings.lookup_secret.remaining": "<b>{remaining} av {total}</b> koder igjen"
 }

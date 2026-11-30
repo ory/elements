@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Pomocou tejto identity nie je možné obnoviť účty, pretože ju spravuje organizácia prostredníctvom SSO.",
   "identities.messages.1050026": "Nastaviť heslo",
   "settings.password.set.description": "Pridať heslo k účtu",
-  "settings.password.set.title": "Nastaviť heslo"
+  "settings.password.set.title": "Nastaviť heslo",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Vyplňte aspoň jedno pole {property}.} one {Vyplňte aspoň jedno pole {property}.} few {Vyplňte aspoň # polia {property}.} many {Vyplňte aspoň # polí {property}.} other {Vyplňte aspoň # polí {property}.}}",
+  "login.lookup_secret.reminder.description": "Zostáva vám {remaining, plural, =0 {žiadny záložný kód na obnovu} one {jeden záložný kód na obnovu} few {# záložné kódy na obnovu} many {# záložného kódu na obnovu} other {# záložných kódov na obnovu}}. Vygenerujte si nové, aby ste nestratili prístup k svojmu účtu.",
+  "settings.lookup_secret.remaining": "Zostáva <b>{remaining} z {total}</b> kódov"
 }

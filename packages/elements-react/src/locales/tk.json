@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Bu şahsyýet arkaly hasaplary dikeltmäge rugsat berilmeýär, sebäbi ol SSO guramasy tarapyndan dolandyrylýar.",
   "identities.messages.1050026": "Parol goýmak",
   "settings.password.set.description": "Hasabyňyza parol goşuň",
-  "settings.password.set.title": "Parol goýmak"
+  "settings.password.set.title": "Parol goýmak",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Iň bolmanda bir {property} meýdançasyny dolduryň.} one {Iň bolmanda bir {property} meýdançasyny dolduryň.} other {Iň bolmanda # sany {property} meýdançasyny dolduryň.}}",
+  "login.lookup_secret.reminder.description": "Sizde {remaining, plural, =0 {ätiýaçlyk dikeltme kody galmady} one {bir ätiýaçlyk dikeltme kody} other {# ätiýaçlyk dikeltme kody}} galdy. Hasabyňyza girip bilmän galmazlyk üçin täze kodlary dörediň.",
+  "settings.lookup_secret.remaining": "<b>{total} koddan {remaining}-si</b> galdy"
 }

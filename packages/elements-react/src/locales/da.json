@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Denne identitet kan ikke bruges til at gendanne konti, fordi den administreres via en SSO-organisation.",
   "identities.messages.1050026": "Angiv adgangskode",
   "settings.password.set.description": "Tilføj en adgangskode til din konto",
-  "settings.password.set.title": "Angiv adgangskode"
+  "settings.password.set.title": "Angiv adgangskode",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Udfyld venligst mindst ét {property}-felt.} one {Udfyld venligst mindst ét {property}-felt.} other {Udfyld venligst mindst # {property}-felter.}}",
+  "login.lookup_secret.reminder.description": "Du har {remaining, plural, =0 {ingen backup-gendannelseskoder} one {én backup-gendannelseskode} other {# backup-gendannelseskoder}} tilbage. Opret nye koder, så du ikke mister adgangen til din konto.",
+  "settings.lookup_secret.remaining": "<b>{remaining} ud af {total}</b> koder tilbage"
 }

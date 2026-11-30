@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Această identitate nu poate fi utilizată pentru recuperarea conturilor, deoarece este gestionată de o organizație SSO.",
   "identities.messages.1050026": "Setați parola",
   "settings.password.set.description": "Adăugați o parolă la contul dumneavoastră",
-  "settings.password.set.title": "Setați parola"
+  "settings.password.set.title": "Setați parola",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Vă rugăm să completați cel puțin un câmp {property}.} one {Vă rugăm să completați cel puțin un câmp {property}.} few {Vă rugăm să completați cel puțin # câmpuri {property}.} other {Vă rugăm să completați cel puțin # de câmpuri {property}.}}",
+  "login.lookup_secret.reminder.description": "V-au rămas {remaining, plural, =0 {niciun cod de recuperare de rezervă} one {un cod de recuperare de rezervă} few {# coduri de recuperare de rezervă} other {# coduri de recuperare de rezervă}}. Generați coduri noi pentru a nu pierde accesul la cont.",
+  "settings.lookup_secret.remaining": "<b>{remaining} din {total}</b> coduri rămase"
 }

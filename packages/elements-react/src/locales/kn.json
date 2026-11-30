@@ -287,5 +287,8 @@
   "identities.messages.4060000": "ಈ ಗುರುತನ್ನು SSO ಸಂಸ್ಥೆಯ ಮೂಲಕ ನಿರ್ವಹಿಸುವುದರಿಂದ, ಇದನ್ನು ಬಳಸಿಕೊಂಡು ಖಾತೆಗಳನ್ನು ಮರುಪಡೆಯಲು ಅನುಮತಿ ಇಲ್ಲ.",
   "identities.messages.1050026": "ಪಾಸ್‌ವರ್ಡ್ ಹೊಂದಿಸಿ",
   "settings.password.set.description": "ನಿಮ್ಮ ಖಾತೆಗೆ ಪಾಸ್‌ವರ್ಡ್ ಸೇರಿಸಿ",
-  "settings.password.set.title": "ಪಾಸ್‌ವರ್ಡ್ ಹೊಂದಿಸಿ"
+  "settings.password.set.title": "ಪಾಸ್‌ವರ್ಡ್ ಹೊಂದಿಸಿ",
+  "identities.messages.4000048": "{min_properties, plural, =1 {ದಯವಿಟ್ಟು ಕನಿಷ್ಠ ಒಂದು {property} ಕ್ಷೇತ್ರವನ್ನು ಭರ್ತಿ ಮಾಡಿ.} one {ದಯವಿಟ್ಟು ಕನಿಷ್ಠ # {property} ಕ್ಷೇತ್ರವನ್ನು ಭರ್ತಿ ಮಾಡಿ.} other {ದಯವಿಟ್ಟು ಕನಿಷ್ಠ # {property} ಕ್ಷೇತ್ರಗಳನ್ನು ಭರ್ತಿ ಮಾಡಿ.}}",
+  "login.lookup_secret.reminder.description": "ನಿಮ್ಮ ಬಳಿ {remaining, plural, =0 {ಯಾವುದೇ ಬ್ಯಾಕಪ್ ಮರುಪಡೆಯುವಿಕೆ ಕೋಡ್‌ಗಳು} one {# ಬ್ಯಾಕಪ್ ಮರುಪಡೆಯುವಿಕೆ ಕೋಡ್} other {# ಬ್ಯಾಕಪ್ ಮರುಪಡೆಯುವಿಕೆ ಕೋಡ್‌ಗಳು}} ಉಳಿದಿವೆ. ನಿಮ್ಮ ಖಾತೆಗೆ ಪ್ರವೇಶ ಕಳೆದುಕೊಳ್ಳದಿರಲು ಹೊಸ ಕೋಡ್‌ಗಳನ್ನು ರಚಿಸಿ.",
+  "settings.lookup_secret.remaining": "<b>{total} ಕೋಡ್‌ಗಳಲ್ಲಿ {remaining}</b> ಕೋಡ್‌ಗಳು ಉಳಿದಿವೆ"
 }

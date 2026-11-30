@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Naudojant šią tapatybę paskyrų atkurti negalima, nes ją administruoja organizacija per SSO.",
   "identities.messages.1050026": "Nustatyti slaptažodį",
   "settings.password.set.description": "Pridėkite slaptažodį prie savo paskyros",
-  "settings.password.set.title": "Nustatyti slaptažodį"
+  "settings.password.set.title": "Nustatyti slaptažodį",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Prašome užpildyti bent vieną {property} lauką.} one {Prašome užpildyti bent # {property} lauką.} few {Prašome užpildyti bent # {property} laukus.} many {Prašome užpildyti bent # {property} laukų.} other {Prašome užpildyti bent # {property} laukų.}}",
+  "login.lookup_secret.reminder.description": "Jums liko {remaining, plural, =0 {nė vieno atsarginio atkūrimo kodo} one {# atsarginis atkūrimo kodas} few {# atsarginiai atkūrimo kodai} many {# atsarginių atkūrimo kodų} other {# atsarginių atkūrimo kodų}}. Sugeneruokite naujų, kad neprarastumėte prieigos prie savo paskyros.",
+  "settings.lookup_secret.remaining": "Liko <b>{remaining} iš {total}</b> kodų"
 }

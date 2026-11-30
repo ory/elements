@@ -287,5 +287,8 @@
   "identities.messages.4060000": "بازیابی حساب با این شناسه مجاز نیست، زیرا این حساب توسط سازمانی با سیستم SSO مدیریت می‌شود.",
   "identities.messages.1050026": "تعیین رمز عبور",
   "settings.password.set.description": "برای حساب خود رمز عبور تعیین کنید.",
-  "settings.password.set.title": "تعیین رمز عبور"
+  "settings.password.set.title": "تعیین رمز عبور",
+  "identities.messages.4000048": "{min_properties, plural, =1 {لطفاً دست‌کم یک فیلد {property} را پر کنید.} one {لطفاً دست‌کم # فیلد {property} را پر کنید.} other {لطفاً دست‌کم # فیلد {property} را پر کنید.}}",
+  "login.lookup_secret.reminder.description": "{remaining, plural, =0 {هیچ کد بازیابی پشتیبانی} one {# کد بازیابی پشتیبان} other {# کد بازیابی پشتیبان}} برایتان باقی مانده است. کدهای جدیدی ایجاد کنید تا دسترسی‌تان به حسابتان قطع نشود.",
+  "settings.lookup_secret.remaining": "<b>{remaining} کد از {total} کد</b> باقی مانده است"
 }

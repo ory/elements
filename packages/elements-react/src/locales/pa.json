@@ -287,5 +287,8 @@
   "identities.messages.4060000": "ਇਸ ਪਛਾਣ ਰਾਹੀਂ ਖਾਤਿਆਂ ਦੀ ਮੁੜ-ਪ੍ਰਾਪਤੀ ਦੀ ਇਜਾਜ਼ਤ ਨਹੀਂ ਹੈ ਕਿਉਂਕਿ ਇਸ ਦਾ ਪ੍ਰਬੰਧ ਇੱਕ SSO ਸੰਸਥਾ ਰਾਹੀਂ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।",
   "identities.messages.1050026": "ਪਾਸਵਰਡ ਸੈੱਟ ਕਰੋ",
   "settings.password.set.description": "ਆਪਣੇ ਖਾਤੇ ਲਈ ਪਾਸਵਰਡ ਜੋੜੋ",
-  "settings.password.set.title": "ਪਾਸਵਰਡ ਸੈੱਟ ਕਰੋ"
+  "settings.password.set.title": "ਪਾਸਵਰਡ ਸੈੱਟ ਕਰੋ",
+  "identities.messages.4000048": "{min_properties, plural, =1 {ਕਿਰਪਾ ਕਰਕੇ ਘੱਟੋ-ਘੱਟ ਇੱਕ {property} ਖੇਤਰ ਭਰੋ।} one {ਕਿਰਪਾ ਕਰਕੇ ਘੱਟੋ-ਘੱਟ # {property} ਖੇਤਰ ਭਰੋ।} other {ਕਿਰਪਾ ਕਰਕੇ ਘੱਟੋ-ਘੱਟ # {property} ਖੇਤਰ ਭਰੋ।}}",
+  "login.lookup_secret.reminder.description": "ਤੁਹਾਡੇ ਕੋਲ {remaining, plural, =0 {ਕੋਈ ਬੈਕਅੱਪ ਰਿਕਵਰੀ ਕੋਡ ਨਹੀਂ} one {# ਬੈਕਅੱਪ ਰਿਕਵਰੀ ਕੋਡ} other {# ਬੈਕਅੱਪ ਰਿਕਵਰੀ ਕੋਡ}} ਬਾਕੀ ਹਨ। ਨਵੇਂ ਕੋਡ ਬਣਾਓ ਤਾਂ ਜੋ ਤੁਹਾਡੇ ਖਾਤੇ ਤੱਕ ਤੁਹਾਡੀ ਪਹੁੰਚ ਬੰਦ ਨਾ ਹੋ ਜਾਵੇ।",
+  "settings.lookup_secret.remaining": "<b>{total} ਵਿੱਚੋਂ {remaining}</b> ਕੋਡ ਬਾਕੀ ਹਨ"
 }

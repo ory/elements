@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Esi sazisi asivumelekanga ukubuyisela ii-akhawunti kuba silawulwa ngumbutho we-SSO.",
   "identities.messages.1050026": "Seta igama eliyimfihlo",
   "settings.password.set.description": "Yongeza igama eliyimfihlo kwiakhawunti yakho",
-  "settings.password.set.title": "Seta igama eliyimfihlo"
+  "settings.password.set.title": "Seta igama eliyimfihlo",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Nceda ugcwalise ubuncinane indawo enye ye-{property}.} one {Nceda ugcwalise ubuncinane indawo enye ye-{property}.} other {Nceda ugcwalise ubuncinane iindawo ezi-# ze-{property}.}}",
+  "login.lookup_secret.reminder.description": "Ushiyeke ne{remaining, plural, =0 {ekhowudi zokubuyisela zokugcina ezingekhoyo} one {khowudi enye yokubuyisela yokugcina} other {ekhowudi zokubuyisela zokugcina eziyi-#}}. Yenza ezintsha ukuze ungavalelwa ngaphandle kweakhawunti yakho.",
+  "settings.lookup_secret.remaining": "Kushiyeke iikhowudi eziyi-<b>{remaining} kweziyi-{total}</b>"
 }

@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Idéntitas ieu teu diidinan dipaké pikeun mulangkeun akun sabab diatur ku organisasi SSO.",
   "identities.messages.1050026": "Atur kecap sandi",
   "settings.password.set.description": "Tambahkeun kecap sandi kana akun anjeun",
-  "settings.password.set.title": "Atur Kecap Sandi"
+  "settings.password.set.title": "Atur Kecap Sandi",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Mangga eusian sahenteuna hiji kolom {property}.} other {Mangga eusian sahenteuna # kolom {property}.}}",
+  "login.lookup_secret.reminder.description": "Anjeun masih gaduh {remaining, plural, =0 {teu aya kode pamulihan cadangan} other {# kode pamulihan cadangan}}. Jieun kode anyar supados anjeun tetep tiasa ngaksés akun anjeun.",
+  "settings.lookup_secret.remaining": "<b>{remaining} tina {total}</b> kode nyésa"
 }

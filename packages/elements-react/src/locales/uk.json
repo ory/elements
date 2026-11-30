@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Цей обліковий запис не можна відновити, оскільки ним керує організація через SSO.",
   "identities.messages.1050026": "Установити пароль",
   "settings.password.set.description": "Додайте пароль до свого облікового запису",
-  "settings.password.set.title": "Установити пароль"
+  "settings.password.set.title": "Установити пароль",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Будь ласка, заповніть щонайменше одне поле {property}.} one {Будь ласка, заповніть щонайменше # поле {property}.} few {Будь ласка, заповніть щонайменше # поля {property}.} many {Будь ласка, заповніть щонайменше # полів {property}.} other {Будь ласка, заповніть щонайменше # поля {property}.}}",
+  "login.lookup_secret.reminder.description": "У вас залишилося {remaining, plural, =0 {жодного резервного коду відновлення} one {# резервний код відновлення} few {# резервні коди відновлення} many {# резервних кодів відновлення} other {# резервних кодів відновлення}}. Створіть нові, щоб не втратити доступ до свого облікового запису.",
+  "settings.lookup_secret.remaining": "Залишилося <b>{remaining} із {total}</b> кодів"
 }

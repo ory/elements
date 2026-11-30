@@ -287,5 +287,8 @@
   "identities.messages.4060000": "ဤအကောင့်ကို SSO အသုံးပြုသည့် အဖွဲ့အစည်းတစ်ခုက စီမံခန့်ခွဲနေသောကြောင့် ဤအထောက်အထားဖြင့် အကောင့်များကို ပြန်လည်ရယူခွင့်မပြုပါ။",
   "identities.messages.1050026": "စကားဝှက် သတ်မှတ်ရန်",
   "settings.password.set.description": "သင့်အကောင့်တွင် စကားဝှက်တစ်ခု ထည့်ပါ",
-  "settings.password.set.title": "စကားဝှက် သတ်မှတ်ရန်"
+  "settings.password.set.title": "စကားဝှက် သတ်မှတ်ရန်",
+  "identities.messages.4000048": "{min_properties, plural, =1 {ကျေးဇူးပြု၍ {property} အကွက် အနည်းဆုံး တစ်ခုကို ဖြည့်ပါ။} other {ကျေးဇူးပြု၍ {property} အကွက် အနည်းဆုံး # ခုကို ဖြည့်ပါ။}}",
+  "login.lookup_secret.reminder.description": "သင့်တွင် {remaining, plural, =0 {အရန် ပြန်လည်ရယူရန် ကုဒ် မကျန်တော့ပါ} other {အရန် ပြန်လည်ရယူရန် ကုဒ် # ခု ကျန်ရှိပါသည်}}။ သင့်အကောင့်သို့ ဝင်ရောက်ခွင့် မဆုံးရှုံးစေရန် ကုဒ်အသစ်များ ဖန်တီးပါ။",
+  "settings.lookup_secret.remaining": "ကုဒ် <b>{total} ခုအနက် {remaining} ခု</b> ကျန်ရှိပါသည်"
 }

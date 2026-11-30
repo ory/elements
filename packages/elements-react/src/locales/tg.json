@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Бо ин шахсияти корбар барқарор кардани ҳисобҳо иҷозат дода намешавад, зеро он аз ҷониби ташкилоти SSO идора мешавад.",
   "identities.messages.1050026": "Рамзи убурро таъин кунед",
   "settings.password.set.description": "Ба ҳисоби худ рамзи убур илова кунед",
-  "settings.password.set.title": "Таъин кардани рамзи убур"
+  "settings.password.set.title": "Таъин кардани рамзи убур",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Лутфан ақаллан як майдони {property}-ро пур кунед.} one {Лутфан ақаллан як майдони {property}-ро пур кунед.} other {Лутфан ақаллан # майдони {property}-ро пур кунед.}}",
+  "login.lookup_secret.reminder.description": "Шумо {remaining, plural, =0 {дигар ягон рамзи барқароркунии эҳтиётӣ надоред} one {як рамзи барқароркунии эҳтиётӣ доред} other {# рамзи барқароркунии эҳтиётӣ доред}}. Рамзҳои нав эҷод кунед, то дастрасӣ ба ҳисоби худро аз даст надиҳед.",
+  "settings.lookup_secret.remaining": "<b>{remaining} аз {total}</b> рамз боқӣ мондааст"
 }

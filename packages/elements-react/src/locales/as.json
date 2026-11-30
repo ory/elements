@@ -287,5 +287,8 @@
   "identities.messages.4060000": "এই পৰিচয়ৰ জৰিয়তে একাউণ্ট পুনৰুদ্ধাৰ কৰাৰ অনুমতি নাই, কাৰণ ইয়াক এটা SSO সংস্থাৰ জৰিয়তে পৰিচালনা কৰা হয়।",
   "identities.messages.1050026": "পাছৱৰ্ড নিৰ্ধাৰণ কৰক",
   "settings.password.set.description": "আপোনাৰ একাউণ্টত এটা পাছৱৰ্ড যোগ কৰক",
-  "settings.password.set.title": "পাছৱৰ্ড নিৰ্ধাৰণ কৰক"
+  "settings.password.set.title": "পাছৱৰ্ড নিৰ্ধাৰণ কৰক",
+  "identities.messages.4000048": "{min_properties, plural, =1 {অনুগ্ৰহ কৰি অন্ততঃ এটা {property} ক্ষেত্ৰ পূৰণ কৰক।} one {অনুগ্ৰহ কৰি অন্ততঃ #টা {property} ক্ষেত্ৰ পূৰণ কৰক।} other {অনুগ্ৰহ কৰি অন্ততঃ #টা {property} ক্ষেত্ৰ পূৰণ কৰক।}}",
+  "login.lookup_secret.reminder.description": "আপোনাৰ {remaining, plural, =0 {কোনো বেকআপ পুনৰুদ্ধাৰ ক'ড} one {#টা বেকআপ পুনৰুদ্ধাৰ ক'ড} other {#টা বেকআপ পুনৰুদ্ধাৰ ক'ড}} বাকী আছে। একাউণ্টত প্ৰৱেশ কৰিব নোৱাৰা পৰিস্থিতি এৰাবলৈ নতুন ক'ড সৃষ্টি কৰক।",
+  "settings.lookup_secret.remaining": "<b>{total}টাৰ ভিতৰত {remaining}টা</b> ক'ড বাকী আছে"
 }

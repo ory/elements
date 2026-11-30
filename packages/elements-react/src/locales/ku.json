@@ -287,5 +287,8 @@
   "identities.messages.4060000": "ئەم ناسنامەیە ڕێگەی پێنادرێت حسابەکان بگەڕێنێتەوە، چونکە لە ڕێگەی ڕێکخراوێکی SSOەوە بەڕێوە دەبرێت.",
   "identities.messages.1050026": "وشەی نهێنی دابنێ",
   "settings.password.set.description": "وشەی نهێنییەک بۆ هەژمارەکەت زیاد بکە",
-  "settings.password.set.title": "دانانی وشەی نهێنی"
+  "settings.password.set.title": "دانانی وشەی نهێنی",
+  "identities.messages.4000048": "{min_properties, plural, =1 {تکایە لانیکەم یەک خانەی {property} پڕ بکەرەوە.} one {تکایە لانیکەم یەک خانەی {property} پڕ بکەرەوە.} other {تکایە لانیکەم # خانەی {property} پڕ بکەرەوە.}}",
+  "login.lookup_secret.reminder.description": "{remaining, plural, =0 {هیچ کۆدی گەڕانەوەی پاشەکەوتت نەماوە} one {یەک کۆدی گەڕانەوەی پاشەکەوتت ماوە} other {# کۆدی گەڕانەوەی پاشەکەوتت ماوە}}. کۆدی نوێ دروست بکە تاکو دەستڕاگەیشتنت بە هەژمارەکەت لێ نەگیرێت.",
+  "settings.lookup_secret.remaining": "<b>{remaining} لە {total}</b> کۆد ماوە"
 }

@@ -287,5 +287,8 @@
   "identities.messages.4060000": "ამ იდენტობით ანგარიშების აღდგენა დაუშვებელია, რადგან ის SSO ორგანიზაციის მეშვეობით იმართება.",
   "identities.messages.1050026": "პაროლის დაყენება",
   "settings.password.set.description": "დაამატეთ პაროლი თქვენს ანგარიშს",
-  "settings.password.set.title": "პაროლის დაყენება"
+  "settings.password.set.title": "პაროლის დაყენება",
+  "identities.messages.4000048": "{min_properties, plural, =1 {გთხოვთ შეავსოთ სულ მცირე ერთი {property} ველი.} one {გთხოვთ შეავსოთ სულ მცირე ერთი {property} ველი.} other {გთხოვთ შეავსოთ სულ მცირე # {property} ველი.}}",
+  "login.lookup_secret.reminder.description": "თქვენ დაგრჩათ {remaining, plural, =0 {არცერთი სარეზერვო აღდგენის კოდი} one {ერთი სარეზერვო აღდგენის კოდი} other {# სარეზერვო აღდგენის კოდი}}. შექმენით ახალი კოდები, რათა თქვენს ანგარიშზე წვდომა არ დაკარგოთ.",
+  "settings.lookup_secret.remaining": "დარჩენილია <b>{remaining} კოდი {total}-დან</b>"
 }

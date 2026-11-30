@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Questa identità non può essere utilizzata per recuperare account perché è gestita tramite un'organizzazione SSO.",
   "identities.messages.1050026": "Imposta password",
   "settings.password.set.description": "Aggiungi una password al tuo account",
-  "settings.password.set.title": "Imposta password"
+  "settings.password.set.title": "Imposta password",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Compila almeno un campo {property}.} one {Compila almeno un campo {property}.} many {Compila almeno # campi {property}.} other {Compila almeno # campi {property}.}}",
+  "login.lookup_secret.reminder.description": "Ti rimangono {remaining, plural, =0 {nessun codice di recupero di backup} one {un codice di recupero di backup} many {# codici di recupero di backup} other {# codici di recupero di backup}}. Generane di nuovi per evitare di perdere l'accesso al tuo account.",
+  "settings.lookup_secret.remaining": "<b>{remaining} codici su {total}</b> rimasti"
 }

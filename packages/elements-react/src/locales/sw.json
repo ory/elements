@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Utambulisho huu hauwezi kutumika kurejesha akaunti kwa sababu unadhibitiwa na shirika linalotumia SSO.",
   "identities.messages.1050026": "Weka nenosiri",
   "settings.password.set.description": "Ongeza nenosiri kwenye akaunti yako",
-  "settings.password.set.title": "Weka Nenosiri"
+  "settings.password.set.title": "Weka Nenosiri",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Tafadhali jaza angalau sehemu moja ya {property}.} one {Tafadhali jaza angalau sehemu moja ya {property}.} other {Tafadhali jaza angalau sehemu # za {property}.}}",
+  "login.lookup_secret.reminder.description": "{remaining, plural, =0 {Huna nambari za kurejesha za hifadhi zilizobaki} one {Umebakiza nambari moja ya kurejesha ya hifadhi} other {Umebakiza nambari # za kurejesha za hifadhi}}. Tengeneza mpya ili usipoteze ufikiaji wa akaunti yako.",
+  "settings.lookup_secret.remaining": "Zimebaki nambari <b>{remaining} kati ya {total}</b>"
 }

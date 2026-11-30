@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Wɔmma saa onipa yi kwan sɛ ɔnsan nya akawnt no, efisɛ SSO ahyehyɛde bi na ɛhwɛ so.",
   "identities.messages.1050026": "Hyehyɛ asɛmfua",
   "settings.password.set.description": "Fa asɛmfua ka wo akɔnt ho",
-  "settings.password.set.title": "Hyehyɛ Asɛmfua"
+  "settings.password.set.title": "Hyehyɛ Asɛmfua",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Yɛsrɛ wo hyɛ {property} afuw no mu baako koraa.} one {Yɛsrɛ wo hyɛ {property} afuw no mu # koraa.} other {Yɛsrɛ wo hyɛ {property} afuw no mu # koraa.}}",
+  "login.lookup_secret.reminder.description": "{remaining, plural, =0 {backup recovery koodu biara nkaa wo} one {backup recovery koodu # na aka wo} other {backup recovery koodu # na aka wo}}. Yɛ afoforo na wɔansi wo kwan wɔ wo akɔnt mu.",
+  "settings.lookup_secret.remaining": "Koodu <b>{total} no mu {remaining}</b> na aka"
 }

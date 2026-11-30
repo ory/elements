@@ -287,5 +287,8 @@
   "identities.messages.4060000": "এই পরিচয় ব্যবহার করে অ্যাকাউন্ট পুনরুদ্ধার করা যাবে না, কারণ এটি একটি SSO সংস্থার মাধ্যমে পরিচালিত হয়।",
   "identities.messages.1050026": "পাসওয়ার্ড সেট করুন",
   "settings.password.set.description": "আপনার অ্যাকাউন্টে একটি পাসওয়ার্ড যোগ করুন",
-  "settings.password.set.title": "পাসওয়ার্ড সেট করুন"
+  "settings.password.set.title": "পাসওয়ার্ড সেট করুন",
+  "identities.messages.4000048": "{min_properties, plural, =1 {অনুগ্রহ করে অন্তত একটি {property} ঘর পূরণ করুন।} one {অনুগ্রহ করে অন্তত #টি {property} ঘর পূরণ করুন।} other {অনুগ্রহ করে অন্তত #টি {property} ঘর পূরণ করুন।}}",
+  "login.lookup_secret.reminder.description": "আপনার {remaining, plural, =0 {কোনো ব্যাকআপ পুনরুদ্ধার কোড} one {#টি ব্যাকআপ পুনরুদ্ধার কোড} other {#টি ব্যাকআপ পুনরুদ্ধার কোড}} অবশিষ্ট আছে। অ্যাকাউন্টে প্রবেশাধিকার হারানো এড়াতে নতুন কোড তৈরি করুন।",
+  "settings.lookup_secret.remaining": "<b>{total}টির মধ্যে {remaining}টি</b> কোড অবশিষ্ট আছে"
 }

@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Ba a yarda a yi amfani da wannan shaidar ainihi don dawo da asusun ba, saboda ƙungiyar SSO ce ke kula da ita.",
   "identities.messages.1050026": "Saita kalmar wucewa",
   "settings.password.set.description": "Ƙara kalmar sirri ga asusunka",
-  "settings.password.set.title": "Saita Kalmar Wucewa"
+  "settings.password.set.title": "Saita Kalmar Wucewa",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Don Allah, cika aƙalla filin {property} guda ɗaya.} one {Don Allah, cika aƙalla filin {property} guda ɗaya.} other {Don Allah, cika aƙalla filayen {property} guda #.}}",
+  "login.lookup_secret.reminder.description": "Kana da sauran {remaining, plural, =0 {babu lambar dawo da asusu ta madadin} one {lambar dawo da asusu ta madadin guda ɗaya} other {lambobin dawo da asusu na madadin guda #}}. Ƙirƙiri sababbi don kada a hana ka shiga asusunka.",
+  "settings.lookup_secret.remaining": "Sauran lambobi <b>{remaining} cikin {total}</b>"
 }

@@ -287,5 +287,8 @@
   "identities.messages.4060000": "بۇ كىملىك ئارقىلىق ھېساباتنى ئەسلىگە كەلتۈرۈشكە بولمايدۇ، چۈنكى ئۇ SSO تەشكىلاتى تەرىپىدىن باشقۇرۇلىدۇ.",
   "identities.messages.1050026": "پارول بەلگىلەش",
   "settings.password.set.description": "ھېساباتىڭىزغا پارول قوشۇڭ",
-  "settings.password.set.title": "پارول بەلگىلەش"
+  "settings.password.set.title": "پارول بەلگىلەش",
+  "identities.messages.4000048": "{min_properties, plural, =1 {كەم دېگەندە بىر {property} بۆلىكىنى تولدۇرۇڭ.} one {كەم دېگەندە بىر {property} بۆلىكىنى تولدۇرۇڭ.} other {كەم دېگەندە # {property} بۆلىكىنى تولدۇرۇڭ.}}",
+  "login.lookup_secret.reminder.description": "سىزدە {remaining, plural, =0 {زاپاس ئەسلىگە كەلتۈرۈش كودى قالمىدى} one {بىر زاپاس ئەسلىگە كەلتۈرۈش كودى} other {# زاپاس ئەسلىگە كەلتۈرۈش كودى}} قالدى. ھېسابىڭىزغا كىرەلمەي قېلىشنىڭ ئالدىنى ئېلىش ئۈچۈن يېڭى كودلارنى ھاسىل قىلىڭ.",
+  "settings.lookup_secret.remaining": "<b>{total} كودنىڭ {remaining} سى</b> قالدى"
 }

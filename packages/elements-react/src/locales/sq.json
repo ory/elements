@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Ky identitet nuk lejohet të përdoret për rikuperimin e llogarive, sepse menaxhohet nga një organizatë SSO.",
   "identities.messages.1050026": "Vendos fjalëkalimin",
   "settings.password.set.description": "Shtoni një fjalëkalim në llogarinë tuaj",
-  "settings.password.set.title": "Vendos fjalëkalimin"
+  "settings.password.set.title": "Vendos fjalëkalimin",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Ju lutemi plotësoni të paktën një fushë {property}.} one {Ju lutemi plotësoni të paktën një fushë {property}.} other {Ju lutemi plotësoni të paktën # fusha {property}.}}",
+  "login.lookup_secret.reminder.description": "Ju kanë mbetur {remaining, plural, =0 {0 kode rezervë rikuperimi} one {një kod rezervë rikuperimi} other {# kode rezervë rikuperimi}}. Gjeneroni kode të reja që të mos humbni qasjen në llogarinë tuaj.",
+  "settings.lookup_secret.remaining": "Kanë mbetur <b>{remaining} nga {total}</b> kode"
 }

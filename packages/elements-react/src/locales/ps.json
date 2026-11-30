@@ -287,5 +287,8 @@
   "identities.messages.4060000": "دا هویت د حسابونو د بېرته ترلاسه کولو اجازه نه لري، ځکه چې د SSO سازمان له لارې اداره کېږي.",
   "identities.messages.1050026": "پټنوم وټاکئ",
   "settings.password.set.description": "خپل حساب ته پټنوم اضافه کړئ",
-  "settings.password.set.title": "پټنوم ټاکل"
+  "settings.password.set.title": "پټنوم ټاکل",
+  "identities.messages.4000048": "{min_properties, plural, =1 {مهرباني وکړئ لږ تر لږه د {property} یوه خانه ډکه کړئ.} one {مهرباني وکړئ لږ تر لږه د {property} یوه خانه ډکه کړئ.} other {مهرباني وکړئ لږ تر لږه د {property} # خانې ډکې کړئ.}}",
+  "login.lookup_secret.reminder.description": "ستاسو {remaining, plural, =0 {د بیک اپ بیارغونې هېڅ کوډ نه دی} one {یو د بیک اپ بیارغونې کوډ دی} other {د بیک اپ بیارغونې # کوډونه دي}} پاتې. نوي کوډونه جوړ کړئ، څو خپل حساب ته لاسرسی له لاسه ورنه کړئ.",
+  "settings.lookup_secret.remaining": "<b>له {total} څخه {remaining}</b> کوډونه پاتې دي"
 }

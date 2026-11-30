@@ -287,5 +287,8 @@
   "identities.messages.4060000": "इस पहचान का उपयोग करके खाता रिकवर नहीं किया जा सकता, क्योंकि इसे SSO संगठन के माध्यम से प्रबंधित किया जाता है।",
   "identities.messages.1050026": "पासवर्ड सेट करें",
   "settings.password.set.description": "अपने खाते में एक पासवर्ड जोड़ें",
-  "settings.password.set.title": "पासवर्ड सेट करें"
+  "settings.password.set.title": "पासवर्ड सेट करें",
+  "identities.messages.4000048": "{min_properties, plural, =1 {कृपया कम से कम एक {property} फ़ील्ड भरें।} one {कृपया कम से कम # {property} फ़ील्ड भरें।} other {कृपया कम से कम # {property} फ़ील्ड भरें।}}",
+  "login.lookup_secret.reminder.description": "आपके पास {remaining, plural, =0 {कोई बैकअप पुनर्प्राप्ति कोड नहीं बचा है} one {# बैकअप पुनर्प्राप्ति कोड बचा है} other {# बैकअप पुनर्प्राप्ति कोड बचे हैं}}। नए कोड बनाएँ ताकि आप अपने खाते का एक्सेस न खो दें।",
+  "settings.lookup_secret.remaining": "<b>{total} में से {remaining}</b> कोड शेष हैं"
 }

@@ -287,5 +287,8 @@
   "identities.messages.4060000": "U kunt met deze identiteit geen accounts herstellen, omdat deze wordt beheerd door een organisatie die SSO gebruikt.",
   "identities.messages.1050026": "Wachtwoord instellen",
   "settings.password.set.description": "Voeg een wachtwoord toe aan uw account",
-  "settings.password.set.title": "Wachtwoord instellen"
+  "settings.password.set.title": "Wachtwoord instellen",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Vul ten minste één veld voor {property} in.} one {Vul ten minste één veld voor {property} in.} other {Vul ten minste # velden voor {property} in.}}",
+  "login.lookup_secret.reminder.description": "Je hebt nog {remaining, plural, =0 {geen back-upherstelcodes} one {één back-upherstelcode} other {# back-upherstelcodes}} over. Genereer nieuwe codes om te voorkomen dat je geen toegang meer hebt tot je account.",
+  "settings.lookup_secret.remaining": "Nog <b>{remaining} van de {total}</b> codes over"
 }

@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Ezzel az azonosítóval nem állíthatók helyre fiókok, mert egy SSO-szervezet kezeli.",
   "identities.messages.1050026": "Jelszó beállítása",
   "settings.password.set.description": "Adjon meg jelszót a fiókjához",
-  "settings.password.set.title": "Jelszó beállítása"
+  "settings.password.set.title": "Jelszó beállítása",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Kérjük, töltsön ki legalább egy {property} mezőt.} one {Kérjük, töltsön ki legalább egy {property} mezőt.} other {Kérjük, töltsön ki legalább # {property} mezőt.}}",
+  "login.lookup_secret.reminder.description": "{remaining, plural, =0 {Nem maradt biztonsági mentési helyreállítási kódja} one {Még egy biztonsági mentési helyreállítási kódja van} other {Még # biztonsági mentési helyreállítási kódja van}}. Hozzon létre újakat, hogy ne veszítse el a hozzáférést a fiókjához.",
+  "settings.lookup_secret.remaining": "<b>{remaining} / {total}</b> kód maradt"
 }

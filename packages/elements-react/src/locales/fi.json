@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Tällä tunnuksella ei voi palauttaa tilejä, koska sitä hallinnoidaan SSO-organisaation kautta.",
   "identities.messages.1050026": "Aseta salasana",
   "settings.password.set.description": "Lisää tilillesi salasana",
-  "settings.password.set.title": "Aseta salasana"
+  "settings.password.set.title": "Aseta salasana",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Täytä vähintään yksi {property}-kenttä.} one {Täytä vähintään yksi {property}-kenttä.} other {Täytä vähintään # {property}-kenttää.}}",
+  "login.lookup_secret.reminder.description": "Sinulla on jäljellä {remaining, plural, =0 {ei yhtään varmuuskoodia} one {yksi varmuuskoodi} other {# varmuuskoodia}}. Luo uusia koodeja, jotta et menetä pääsyä tiliisi.",
+  "settings.lookup_secret.remaining": "<b>{remaining}/{total}</b> koodia jäljellä"
 }

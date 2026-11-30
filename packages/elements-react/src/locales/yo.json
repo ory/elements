@@ -287,5 +287,8 @@
   "identities.messages.4060000": "A kò gba ìdánimọ̀ yìí láyè láti mú àwọn àkọ́ọ́ntì padà bọ̀ sípò nítorí pé àjọ SSO kan ni ń ṣàkóso rẹ̀.",
   "identities.messages.1050026": "Ṣètò ọ̀rọ̀ aṣínà",
   "settings.password.set.description": "Fi ọ̀rọ̀ aṣínà kún àkọ́ọ̀lẹ̀ rẹ",
-  "settings.password.set.title": "Ṣètò Ọ̀rọ̀ Aṣínà"
+  "settings.password.set.title": "Ṣètò Ọ̀rọ̀ Aṣínà",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Jọ̀wọ́, kún ó kéré tán ààyè {property} kan.} other {Jọ̀wọ́, kún ó kéré tán ààyè {property} #.}}",
+  "login.lookup_secret.reminder.description": "Iye àwọn kóòdù ìgbàpadà àfikún tó kù fún ọ ni {remaining, plural, =0 {òdo} other {#}}. Ṣẹ̀dá àwọn tuntun kí o má bà a pàdánù àǹfààní láti wọlé sí àkọ́ọ̀lẹ̀ rẹ.",
+  "settings.lookup_secret.remaining": "Àwọn kóòdù <b>{remaining} nínú {total}</b> ló kù"
 }

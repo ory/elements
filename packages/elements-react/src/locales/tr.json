@@ -287,5 +287,8 @@
   "identities.messages.4060000": "Bu kimlik, bir SSO kuruluşu tarafından yönetildiği için hesap kurtarma işlemlerinde kullanılamaz.",
   "identities.messages.1050026": "Şifre belirle",
   "settings.password.set.description": "Hesabınıza şifre ekleyin",
-  "settings.password.set.title": "Şifre Belirle"
+  "settings.password.set.title": "Şifre Belirle",
+  "identities.messages.4000048": "{min_properties, plural, =1 {Lütfen en az bir {property} alanını doldurun.} one {Lütfen en az bir {property} alanını doldurun.} other {Lütfen en az # {property} alanını doldurun.}}",
+  "login.lookup_secret.reminder.description": "{remaining, plural, =0 {Hiç yedek kurtarma kodunuz kalmadı} one {Bir yedek kurtarma kodunuz kaldı} other {# yedek kurtarma kodunuz kaldı}}. Hesabınıza erişiminizi kaybetmemek için yeni kodlar oluşturun.",
+  "settings.lookup_secret.remaining": "<b>{total} koddan {remaining} kod</b> kaldı"
 }
