@@ -1,3 +1,53 @@
+## 1.5.0
+
+### Minor Changes
+
+- **Forget the remembered identifier.** Ory Elements remembers the identifier from the first login step to pre-fill the recovery form. It now removes it once the user signs in, and the new `forgetLastIdentifier()` export lets apps remove it themselves, for example on logout.
+- **Last used sign-in method.** The login screen can mark the social sign-in or SSO button that the user chose last time on this device with a "Last used" badge. Turn it on with `show_last_used_method: true` in `config.project`. It is off by default. The badge shows only in login flows and never on second-factor screens. On a login screen that doesn't show an identifier yet, the badge marks the provider last used by anyone on this device. Once the screen shows an identifier, for example after the user submits it, the badge marks only the provider last used with that identifier, so a person never sees another person's choice for their own identifier.
+  
+  Login and registration record the method the user chooses. By default, the record is kept in one `localStorage` key, `ory_elements_last_used_method`. It holds a random per-device salt, the last method, and up to five salted, truncated SHA-256 fingerprints of identifiers with their methods. The identifier itself is never stored. While the setting is off, nothing is read or written, and the key is removed unless `lastUsedMethodStorage` is set. If storage or crypto fails, no badge shows and the form works as before.
+  
+  - `OryProvider`, `Login`, and `Registration` accept `lastUsedMethodStorage`, a `LastUsedMethodStorage` with async `get` and `set`, to keep the record elsewhere. Pass the same object to both `Login` and `Registration`, or to every `OryProvider` that renders a login or registration flow. A flow without it uses `localStorage`.
+  - `useLastUsedMethod()` returns the `LastUsedMethod` (a `LastUsedMethodName` and, for `oidc` and `saml`, the provider) for the current login screen.
+  - `OryNodeSsoButtonProps.isLastUsed` is `true` on the button of the last used provider, so a custom `Node.SsoButton` can show its own badge.
+  - `OnSubmitHandlerProps.onRecordLastUsedMethod` lets a custom submit handler record the chosen method.
+- Backup recovery codes show how many are left, and users are reminded to generate new codes when they run low.
+  
+  - **Used codes.** After the user reveals their recovery codes in the settings flow, each used code shows "Used" and a short date, such as "Used Aug 18", instead of the raw text that Ory Kratos Identities sends. The downloaded file contains only unused codes.
+  - **Remaining codes.** The recovery codes section in the settings flow shows how many codes are left, such as "9 of 12 codes left".
+  - **Reminder after a backup code login.** When a login with a backup recovery code leaves 3 or fewer codes, `OrySelfServiceFlowCard` shows a reminder before it follows the login's redirect, except for logins that continue an OAuth2 login challenge. **Generate new codes** opens the settings UI, and **Continue** follows the redirect. The reminder is the new `recovery_codes_reminder` form state (`FormStateRecoveryCodesReminder`), entered through the `action_show_recovery_codes_reminder` action. If you pass `<Login>` your own children that don't render `OrySelfServiceFlowCard`, no reminder appears, and the login redirects as before.
+  - **Custom recovery codes components.** `OrySettingsRecoveryCodesProps` has two new props: `recoveryCodes` lists each code, whether and when it was used, and the label to show for it, and `usage` holds how many codes are left. `codes` is deprecated in favor of the labels in `recoveryCodes`. It still has one entry per code, but entries can repeat, because codes used on the same day share a label. If your component uses `codes` entries as React keys, key them by index instead. If your component offers a download, build the file from the unused entries in `recoveryCodes`, not from `codes`, which now contains labels such as "Used Aug 18".
+  - **Button intent.** `OryNodeButtonProps` has a new optional `intent` prop, `"primary"` or `"secondary"`, that says which action a button is. The reminder's buttons set it. If you replace `Node.Button`, style the button by `intent` when it is set.
+  - **Recovery code helpers.** `parseRecoveryCodes` reads the codes from the `lookup_secret_codes` node, and `recoveryCodesUsage` returns how many codes are left. Use them to build your own recovery codes component.
+  - **Custom card headers and form state handling.** The reminder card takes its title and text from `Card.Header`. If you replace `Card.Header`, render a title and text for the `recovery_codes_reminder` form state, or the card shows only its two buttons. If your code switches over every value of `formState.current`, add a case for `recovery_codes_reminder`.
+  
+  The reminder, and the count before the user reveals the codes, need an Ory Kratos Identities version that reports the count. With an older version, the section shows "Reveal recovery codes" as before until the user reveals the codes, and no reminder appears. See [Remaining codes](https://www.ory.com/docs/network/kratos/mfa/lookup-secrets#remaining-codes).
+- One-time code screens confirm that a code was resent.
+  
+  On screens where users enter a one-time code, the **Resend code** link now shows
+  that a new code was sent. While the request is in progress, the link is dimmed.
+  After Ory sends the new code, the link reads "Code sent" with a check mark for
+  five seconds, and screen readers announce it. Then it reads **Resend code**
+  again. Clicks on the link do nothing while it is dimmed or reads "Code sent".
+  
+  Verification screens that Ory opens for a phone number, such as after sign-up or
+  after a user changes their phone number, now have a working **Resend code**
+  link. Before, users on these screens could not request a new code.
+  
+  Custom components can read the same state from `useResendCode()`. Its new
+  `resendCodeStatus` value is `"sending"` while a resend is in progress, `"sent"`
+  once Ory has confirmed it, and `"idle"` otherwise. Code that uses `resendCode`
+  and `resendCodeNode` keeps working without changes.
+  
+  When a resend request fails, the error is logged to the console with the
+  `[@ory/elements-react]` prefix. It no longer surfaces as an unhandled promise
+  rejection.
+
+### Patch Changes
+
+- Passkey sign-in no longer submits the login form twice. When a user started a passkey login before Ory's WebAuthn script had finished loading, passkey autocomplete still started afterwards and submitted the form a second time, which left the user on an error page or without a session. A passkey login now cancels any passkey autocomplete that was requested before it. If passkey autocomplete fails to start, Ory Elements logs an error to the browser console instead of throwing, and the passkey button keeps working.
+- `@ory/elements-react/theme/tailwind` can be imported again. Earlier releases declared the entry point but left its files out of the package, so importing it failed with a "module not found" error. It exports the Tailwind theme values, such as `colors`, `backgroundColor`, and `borderRadius`, that reference the default theme's CSS variables.
+
 ## 1.4.0
 
 ### Minor Changes
